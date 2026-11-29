@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-11-28T10:11:42.069Z",
+  "lastSynced": "2026-11-29T10:10:18.840Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217534,6 +217534,7 @@
       "tags": [
         "binary search",
         "bitmasks",
+        "greedy",
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2292/E"
@@ -231219,6 +231220,17 @@
       "url": "https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/"
     },
     {
+      "id": "lc-count-valid-k-distance-strings",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Count Valid K-Distance Strings",
+      "index": "4126",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/count-valid-k-distance-strings/"
+    },
+    {
       "id": "lc-count-valid-paths-in-a-tree",
       "platform": "LeetCode",
       "contestId": null,
@@ -240156,6 +240168,17 @@
         "Greedy"
       ],
       "url": "https://leetcode.com/problems/find-the-minimum-possible-sum-of-a-beautiful-array/"
+    },
+    {
+      "id": "lc-find-the-mirror-exception",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Find the Mirror Exception",
+      "index": "4125",
+      "rating": null,
+      "difficulty": "Easy",
+      "tags": [],
+      "url": "https://leetcode.com/problems/find-the-mirror-exception/"
     },
     {
       "id": "lc-find-the-missing-ids",
@@ -250885,6 +250908,17 @@
         "Sorting"
       ],
       "url": "https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/"
+    },
+    {
+      "id": "lc-maximum-billboard-revenue",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Maximum Billboard Revenue",
+      "index": "4127",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/maximum-billboard-revenue/"
     },
     {
       "id": "lc-maximum-binary-string-after-change",
@@ -282117,6 +282151,17 @@
       "url": "https://leetcode.com/problems/web-crawler-multithreaded/"
     },
     {
+      "id": "lc-weighted-range-sum-queries",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Weighted Range Sum Queries",
+      "index": "4128",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/weighted-range-sum-queries/"
+    },
+    {
       "id": "lc-weighted-sum-of-a-tree",
       "platform": "LeetCode",
       "contestId": null,
@@ -282756,6 +282801,6 @@
   "sourceCounts": {
     "CodeChef": 21710,
     "Codeforces": 229,
-    "LeetCode": 4124
+    "LeetCode": 4128
   }
 }

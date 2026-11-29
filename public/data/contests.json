@@ -1,17 +1,7 @@
 {
-  "lastSynced": "2026-11-28T10:11:42.069Z",
+  "lastSynced": "2026-11-29T10:10:18.840Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
-    {
-      "id": "cc-START271",
-      "platform": "CodeChef",
-      "name": "Starters 271",
-      "startTimeSeconds": 1798641000,
-      "phase": "BEFORE",
-      "durationSeconds": 7200,
-      "division": "",
-      "url": "https://www.codechef.com/START271"
-    },
     {
       "id": "cc-START270",
       "platform": "CodeChef",
@@ -113,11 +103,21 @@
       "url": "https://codeforces.com/contest/2286"
     },
     {
+      "id": "cc-DSAMONDAY031",
+      "platform": "CodeChef",
+      "name": "Monday Munch - DSA Challenge 030 (Rated)",
+      "startTimeSeconds": 1796045400,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "",
+      "url": "https://www.codechef.com/DSAMONDAY031"
+    },
+    {
       "id": "lc-weekly-contest-530",
       "platform": "LeetCode",
       "name": "Weekly Contest 530",
       "startTimeSeconds": 1795919400,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/weekly-contest-530/"
