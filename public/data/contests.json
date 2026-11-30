@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-11-29T10:10:18.840Z",
+  "lastSynced": "2026-11-30T11:26:52.231Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -11,6 +11,16 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START270"
+    },
+    {
+      "id": "lc-biweekly-contest-198",
+      "platform": "LeetCode",
+      "name": "Biweekly Contest 198",
+      "startTimeSeconds": 1797690600,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/biweekly-contest-198/"
     },
     {
       "id": "cc-START269",
@@ -31,6 +41,16 @@
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2293"
+    },
+    {
+      "id": "lc-weekly-contest-532",
+      "platform": "LeetCode",
+      "name": "Weekly Contest 532",
+      "startTimeSeconds": 1797129000,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/weekly-contest-532/"
     },
     {
       "id": "cc-START268",
@@ -1215,8 +1235,8 @@
   ],
   "sourceCounts": {
     "CodeChef": 51,
-    "Codeforces": 41,
-    "LeetCode": 29
+    "LeetCode": 31,
+    "Codeforces": 41
   },
   "sourceErrors": []
 }
