@@ -1,7 +1,17 @@
 {
-  "lastSynced": "2026-11-30T11:26:52.231Z",
+  "lastSynced": "2026-12-01T19:04:39.982Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
+    {
+      "id": "cc-START271",
+      "platform": "CodeChef",
+      "name": "Starters 271",
+      "startTimeSeconds": 1798641000,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "",
+      "url": "https://www.codechef.com/START271"
+    },
     {
       "id": "cc-START270",
       "platform": "CodeChef",
@@ -93,6 +103,16 @@
       "url": "https://leetcode.com/contest/weekly-contest-531/"
     },
     {
+      "id": "2294",
+      "platform": "Codeforces",
+      "name": "Codeforces Round 1139 (Div. 2)",
+      "startTimeSeconds": 1796481300,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2294"
+    },
+    {
       "id": "lc-biweekly-contest-197",
       "platform": "LeetCode",
       "name": "Biweekly Contest 197",
@@ -117,7 +137,7 @@
       "platform": "Codeforces",
       "name": "Kotlin Heroes: Practice 15",
       "startTimeSeconds": 1796135400,
-      "phase": "BEFORE",
+      "phase": "CODING",
       "durationSeconds": 604800,
       "division": "",
       "url": "https://codeforces.com/contest/2286"
@@ -125,9 +145,9 @@
     {
       "id": "cc-DSAMONDAY031",
       "platform": "CodeChef",
-      "name": "Monday Munch - DSA Challenge 030 (Rated)",
+      "name": "Monday Munch - DSA Challenge 031 (Rated)",
       "startTimeSeconds": 1796045400,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 10800,
       "division": "",
       "url": "https://www.codechef.com/DSAMONDAY031"
@@ -1234,9 +1254,9 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 51,
+    "CodeChef": 52,
     "LeetCode": 31,
-    "Codeforces": 41
+    "Codeforces": 42
   },
   "sourceErrors": []
 }
