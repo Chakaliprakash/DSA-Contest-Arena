@@ -367,3 +367,15 @@ footer{padding:22px 0 5px}
 .archive-search input{font-size:11px;min-width:0}
 .archive-search kbd{font-size:9px;padding:2px 5px}
 @media(max-width:700px){.archive-search{width:100%;height:36px;margin:9px 0 10px}}
+
+
+/* Compact metrics integrated into the welcome banner. */
+.welcome{align-items:center;gap:20px}
+.welcome-metrics{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:14px}
+.welcome-metrics>span{display:inline-flex;align-items:center;gap:6px;color:#647084;white-space:nowrap}
+.welcome-metrics>span svg{color:#7773d8;flex:0 0 auto}
+.welcome-metrics b{font-size:12px;font-weight:750;color:#252d40}
+.welcome-metrics small{font-size:9px;color:#778196}
+.welcome-metrics>i{height:16px;width:1px;background:#e4e7ef;display:block}
+.welcome-metrics .sync-value{font-size:11px}
+@media(max-width:700px){.welcome{gap:10px}.welcome-metrics{gap:8px 10px;margin-top:11px}.welcome-metrics>span{gap:4px}.welcome-metrics b{font-size:11px}.welcome-metrics small{font-size:8px}.welcome-metrics>i{height:13px}}
