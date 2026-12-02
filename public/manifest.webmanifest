@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "DSA Contest Arena",
+  "short_name": "Contest Arena",
+  "description": "Prakash Daily Practice Space",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f8fafc",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
