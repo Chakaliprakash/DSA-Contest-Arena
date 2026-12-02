@@ -3,8 +3,9 @@ const PLATFORMS=['All platforms','Codeforces','CodeChef','LeetCode'];
 const DIVS=['All divisions','Div. 1','Div. 2','Div. 3','Div. 4','Div. 1 + Div. 2'];
 const initial=[];
 const readStorage=(key,fallback)=>{try{const raw=localStorage.getItem(key);return raw===null?fallback:JSON.parse(raw)}catch{return fallback}};
-const writeStorage=(key,value)=>{try{writeStorage(key,value)}catch{}};
+const writeStorage=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
 function ProgressPanel({solved,solvedAt,problems,onLoadProblems,problemsLoading}){
+ const solvedSet=useMemo(()=>new Set(solved),[solved]);
  const activity=useMemo(()=>{const counts=new Map(),now=new Date();for(const stamp of Object.values(solvedAt||{})){const d=new Date(stamp);if(Number.isNaN(d.getTime()))continue;const key=[d.getFullYear(),d.getMonth(),d.getDate()].join('-');counts.set(key,(counts.get(key)||0)+1)}return Array.from({length:7},(_,i)=>{const d=new Date(now);d.setHours(0,0,0,0);d.setDate(d.getDate()-(6-i));const key=[d.getFullYear(),d.getMonth(),d.getDate()].join('-');return{label:d.toLocaleDateString(undefined,{weekday:'short'}),count:counts.get(key)||0}})},[solvedAt]);
  const topics=useMemo(()=>{const map=new Map();for(const p of problems){for(const raw of Array.isArray(p.tags)?p.tags:[]){const tag=String(raw).trim();if(!tag)continue;const key=tag.toLowerCase();const row=map.get(key)||{name:tag,total:0,done:0};row.total++;if(solvedSet.has(p.id))row.done++;map.set(key,row)}}return [...map.values()].filter(x=>x.total>=4).map(x=>({...x,ratio:x.done/x.total})).sort((a,b)=>a.ratio-b.ratio||b.total-a.total).slice(0,4)},[problems,solved]);
  const recommendations=useMemo(()=>{if(!problems.length)return [];const ratios=new Map(topics.map(t=>[t.name.toLowerCase(),t.ratio]));return problems.filter(p=>!solved.includes(p.id)&&Array.isArray(p.tags)&&p.tags.length).map(p=>({...p,_focus:p.tags.reduce((best,t)=>Math.max(best,1-(ratios.get(String(t).toLowerCase())??0.5)),0)})).sort((a,b)=>b._focus-a._focus).slice(0,5)},[problems,solved,topics]);
@@ -17,6 +18,7 @@ function ProgressPanel({solved,solvedAt,problems,onLoadProblems,problemsLoading}
 }
 
 function RecommendationWorkspace({problems,solved,onLoad,loading}){
+ const solvedSet=useMemo(()=>new Set(solved),[solved]);
  const data=useMemo(()=>{
   const topicStats=new Map();
   for(const p of problems){for(const tag of Array.isArray(p.tags)?p.tags:[]){const key=String(tag).toLowerCase();const row=topicStats.get(key)||{name:String(tag),total:0,done:0};row.total++;if(solved.includes(p.id))row.done++;topicStats.set(key,row)}}
