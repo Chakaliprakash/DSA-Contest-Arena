@@ -407,3 +407,69 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Centered desktop canvas: avoid an over-wide, stretched dashboard on large displays. */
+@media (min-width: 821px) {
+  .content {
+    width: min(100% - 48px, 1000px);
+    max-width: 1000px;
+    margin-inline: auto;
+    padding: 24px 0 22px;
+  }
+  .welcome {
+    min-height: 0;
+    padding: 22px 24px;
+    gap: 18px;
+    border-radius: 14px;
+  }
+  .welcome>div:first-child {
+    max-width: 760px;
+  }
+  .welcome h1 {
+    font-size: 24px;
+    line-height: 1.18;
+    margin: 8px 0 7px;
+  }
+  .welcome p {
+    max-width: 520px;
+    font-size: 11px;
+  }
+  .welcome-art {
+    width: 145px;
+    flex: 0 0 145px;
+    transform: scale(.78);
+    transform-origin: center right;
+  }
+  .welcome-metrics {
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .section-head {
+    margin-bottom: 12px;
+  }
+  .contest-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .contest-card {
+    padding: 14px;
+  }
+}
+@media (min-width: 821px) and (max-width: 1100px) {
+  .content {
+    width: calc(100% - 40px);
+    max-width: 900px;
+    padding-top: 20px;
+  }
+  .welcome-art {
+    display: none;
+  }
+}
+@media (max-width: 820px) {
+  .content {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}
