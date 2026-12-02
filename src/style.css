@@ -371,3 +371,39 @@ footer{padding:22px 0 5px}
 .welcome-metrics>i{height:16px;width:1px;background:#e4e7ef;display:block}
 .welcome-metrics .sync-value{font-size:11px}
 @media(max-width:700px){.welcome{gap:10px}.welcome-metrics{gap:8px 10px;margin-top:11px}.welcome-metrics>span{gap:4px}.welcome-metrics b{font-size:11px}.welcome-metrics small{font-size:8px}.welcome-metrics>i{height:13px}}
+
+
+/* Refined visual layer: subtle depth, crisp states, and accessible focus. */
+:root{
+ color-scheme:light;
+ --arena-ink:#172033;
+ --arena-muted:#788397;
+ --arena-line:#e8ebf2;
+ --arena-accent:#5b58c9;
+ --arena-accent-soft:#f0f0ff;
+}
+body{background:#f7f8fc;color:var(--arena-ink)}
+.sidebar{box-shadow:5px 0 24px rgba(28,36,62,.035);border-right-color:#e9ecf3}
+.brandmark{background:linear-gradient(145deg,#f0f1ff,#e8eaff);box-shadow:inset 0 0 0 1px rgba(91,88,201,.07)}
+.nav,.platform-link,.hamb,.icon-btn,.refresh,.progress-action{transition:background-color .16s ease,color .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease}
+.nav:not(.active):hover,.platform-link:not(.active):hover{background:#f7f8fc;color:#343d55}
+.nav.active{box-shadow:inset 3px 0 0 var(--arena-accent)}
+.topbar{background:rgba(255,255,255,.94);backdrop-filter:saturate(150%) blur(12px)}
+.welcome{box-shadow:0 8px 28px rgba(40,47,86,.045)}
+.welcome-art .art-ring{box-shadow:0 12px 30px rgba(91,88,201,.12)}
+.stat,.contest-card,.feature-card,.progress-card{border:1px solid var(--arena-line);box-shadow:0 3px 14px rgba(30,40,70,.025)}
+.contest-card{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.contest-card:hover{transform:translateY(-2px);border-color:#d9daf5;box-shadow:0 10px 24px rgba(43,49,92,.075)}
+.stat,.feature-card,.progress-card{transition:border-color .16s ease,box-shadow .16s ease}
+.stat:hover,.feature-card:hover,.progress-card:hover{border-color:#dedff2;box-shadow:0 7px 20px rgba(43,49,92,.05)}
+.refresh:hover:not(:disabled),.progress-action:hover:not(:disabled){border-color:#d6d5f5;background:#f7f7ff;color:var(--arena-accent)}
+.refresh:active:not(:disabled),.progress-action:active:not(:disabled){transform:translateY(1px)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(91,88,201,.28);outline-offset:2px}
+.empty,.feature-card,.progress-panel{border-radius:14px}
+@media(max-width:700px){
+ .welcome{box-shadow:0 5px 18px rgba(40,47,86,.04)}
+ .contest-card:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
