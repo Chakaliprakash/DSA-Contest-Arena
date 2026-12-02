@@ -157,3 +157,46 @@ footer span{min-width:0;overflow-wrap:anywhere}
 .topic-suggestions button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;border:0;border-radius:7px;background:#fff;padding:10px 11px;text-align:left;color:#30394d;font:600 12px ui-sans-serif,system-ui,sans-serif;cursor:pointer}
 .topic-suggestions button:hover,.topic-suggestions button:focus-visible{background:#f2f2ff;color:#5754c7;outline:none}
 .topic-suggestions button small{color:#929aaa;font-size:9px;font-weight:500}
+
+/* Lightweight personal progress and sync diagnostics. Kept below the fold to protect first paint. */
+.progress-panel{margin:0 0 20px;padding:19px;background:#fff;border:1px solid #e9edf3;border-radius:13px}
+.progress-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:15px}
+.progress-heading h2{font:800 17px Manrope;margin:5px 0;color:#202b40}
+.progress-heading p{font-size:11px;color:#8992a1;margin:0;line-height:1.5}
+.progress-action{min-height:36px;padding:8px 12px;border:1px solid #deddf5;border-radius:8px;background:#f5f4ff;color:#5956c5;font:700 10px ui-sans-serif,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.progress-action:disabled{opacity:.6;cursor:wait}
+.progress-grid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:11px}
+.progress-card{min-width:0;padding:13px;border:1px solid #edf0f5;border-radius:10px;background:#fcfcfe}
+.progress-card-label{display:block;color:#929aaa;font-size:9px;font-weight:800;letter-spacing:.09em}
+.progress-number{margin-top:7px;color:#252f43;font:800 25px Manrope}
+.progress-number small{font:500 10px ui-sans-serif,system-ui,sans-serif;color:#8992a1}
+.activity-bars{height:68px;display:flex;align-items:flex-end;justify-content:space-around;gap:8px;margin-top:4px}
+.activity-day{height:100%;display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px}
+.activity-track{height:50px;width:100%;display:flex;align-items:flex-end;justify-content:center}
+.activity-track span{display:block;width:min(22px,75%);min-height:4px;border-radius:5px 5px 2px 2px;background:#7774d2}
+.activity-day small{font-size:9px;color:#929aaa}
+.progress-foot{margin-top:8px;color:#929aaa;font-size:9px}
+.topic-progress{margin-top:12px}
+.topic-progress>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+.topic-progress b{font-size:10px;color:#465168;font-weight:650}
+.topic-progress span{font-size:9px;color:#929aaa}
+.topic-track{height:5px;background:#eceef5;border-radius:9px;overflow:hidden}
+.topic-track span{display:block;height:100%;border-radius:9px;background:#7774d2}
+.progress-placeholder{margin-top:13px;color:#929aaa;font-size:10px;line-height:1.6}
+.recommendation{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #edf0f5;color:#39445a;text-decoration:none}
+.recommendation:last-child{border-bottom:0}
+.recommendation>span:first-child{display:flex;min-width:0;flex-direction:column;gap:3px}
+.recommendation b{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recommendation small{font-size:9px;color:#929aaa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recommendation-arrow{color:#7774d2;font-size:15px}
+.sync-monitor{display:flex;align-items:center;gap:18px;margin:0 0 27px;padding:13px 15px;border:1px solid #e9edf3;border-radius:11px;background:#fff}
+.sync-monitor-main{display:flex;min-width:180px;flex-direction:column;gap:4px}
+.sync-monitor-main>b{font-size:12px}
+.sync-monitor-main>small{font-size:9px;color:#929aaa}
+.sync-healthy{color:#25865c}.sync-degraded{color:#bd514a}.sync-stale{color:#b17a28}
+.sync-platform-counts{display:flex;align-items:center;gap:18px;margin-left:auto}
+.sync-platform-counts>span{display:flex;flex-direction:column;gap:2px;text-align:center}
+.sync-platform-counts b{font:800 14px Manrope;color:#354056}
+.sync-platform-counts small{font-size:8px;color:#929aaa}
+@media(max-width:1000px){.progress-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-card:last-child{grid-column:1/-1}}
+@media(max-width:700px){.progress-panel{padding:14px}.progress-heading{align-items:flex-start;flex-direction:column}.progress-grid{grid-template-columns:1fr}.progress-card:last-child{grid-column:auto}.sync-monitor{align-items:flex-start;flex-wrap:wrap;gap:12px}.sync-monitor-main{min-width:0;flex:1 1 100%}.sync-platform-counts{margin:0 auto 0 0;gap:15px}.sync-monitor>.progress-action{margin-left:auto}}
