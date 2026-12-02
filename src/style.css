@@ -354,3 +354,8 @@ footer{padding:22px 0 5px}
  .sidebar.collapsed .nav svg{width:18px;height:18px}
  .sidebar.collapsed .platform-link .dot{width:8px;height:8px}
 }
+
+/* Smaller, quieter sidebar toggle. */
+.hamb{width:30px!important;height:30px!important;min-width:30px!important;padding:5px!important;border-radius:7px!important}
+.hamb svg{width:16px!important;height:16px!important;stroke-width:1.8}
+@media(max-width:820px){.hamb{width:30px!important;height:30px!important}}
