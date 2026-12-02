@@ -320,3 +320,24 @@ footer{padding:22px 0 5px}
  .results-line span{display:block;margin:4px 0 0}
 }
 @media(min-width:821px) and (max-width:1100px){.sidebar{width:210px}.main{margin-left:210px}.content{padding-left:22px;padding-right:22px}.topbar{padding-left:22px;padding-right:22px}.contest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Desktop workspace sidebar: compact icon rail with one-click expand/collapse. */
+@media(min-width:821px){
+ .hamb{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border:1px solid #e8ebf1;border-radius:8px;background:#fff;color:#596273}
+ .hamb:hover{background:#f5f6fb;color:#5754c7}
+ .sidebar{transition:width .2s ease,padding .2s ease}
+ .main{transition:margin-left .2s ease}
+ .sidebar.collapsed{width:68px;padding:22px 9px}
+ .main:has(+ .sidebar.collapsed){margin-left:68px}
+ .app:has(.sidebar.collapsed) .main{margin-left:68px}
+ .sidebar.collapsed .brand{justify-content:center;padding:0 0 27px}
+ .sidebar.collapsed .brand>div:not(.brandmark),.sidebar.collapsed .side-label,
+ .sidebar.collapsed .nav span,.sidebar.collapsed .nav em,
+ .sidebar.collapsed .platform-name,.sidebar.collapsed .platform-count,
+ .sidebar.collapsed .sidebar-bottom{display:none}
+ .sidebar.collapsed .nav,.sidebar.collapsed .platform-link{justify-content:center;padding-left:0;padding-right:0}
+ .sidebar.collapsed .platform-link{gap:0}
+ .sidebar.collapsed .nav svg{width:19px;height:19px;flex:0 0 auto}
+ .sidebar.collapsed .platform-link .dot{margin:0}
+ .sidebar.collapsed .brandmark{flex:0 0 35px}
+}
