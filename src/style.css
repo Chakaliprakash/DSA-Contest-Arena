@@ -341,3 +341,16 @@ footer{padding:22px 0 5px}
  .sidebar.collapsed .platform-link .dot{margin:0}
  .sidebar.collapsed .brandmark{flex:0 0 35px}
 }
+
+/* Extra-compact collapsed rail and tighter expanded workspace. */
+@media(min-width:821px){
+ .sidebar{width:210px;padding:19px 12px}
+ .main{margin-left:210px}
+ .sidebar.collapsed{width:58px;padding:18px 6px}
+ .app:has(.sidebar.collapsed) .main{margin-left:58px}
+ .sidebar.collapsed .brand{padding-bottom:22px}
+ .sidebar.collapsed .brandmark{width:34px;height:34px}
+ .sidebar.collapsed .nav,.sidebar.collapsed .platform-link{height:36px;min-height:36px;margin-bottom:2px}
+ .sidebar.collapsed .nav svg{width:18px;height:18px}
+ .sidebar.collapsed .platform-link .dot{width:8px;height:8px}
+}
