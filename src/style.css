@@ -244,3 +244,6 @@ footer span{min-width:0;overflow-wrap:anywhere}
 .theme-dark .activity-track span,.theme-dark .topic-track span{background:#918ef0}
 @media(max-width:850px){.recommendation-workspace{grid-template-columns:1fr}.feature-page .progress-grid{grid-template-columns:1fr}.feature-page .progress-card:last-child{grid-column:auto}}
 @media(max-width:600px){.feature-page-head h1{font-size:23px}.feature-card{padding:15px}.theme-preview-row{align-items:flex-start;flex-direction:column}}
+
+/* Keep the expanded workspace navigation reachable on short screens. */
+.sidebar{overflow-y:auto;overscroll-behavior:contain}.sidebar-bottom{margin-top:24px;flex-shrink:0}
