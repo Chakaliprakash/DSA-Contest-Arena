@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-01T19:04:39.982Z",
+  "lastSynced": "2026-12-03T00:17:32.224Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -9238,7 +9238,7 @@
       "contestId": "cc-DSAMONDAY017",
       "name": "Anagram Occurrences",
       "index": "FAOCU",
-      "rating": null,
+      "rating": 1350,
       "tags": [],
       "url": "https://www.codechef.com/problems/FAOCU"
     },
@@ -13118,7 +13118,7 @@
       "contestId": "cc-DSAMONDAY004",
       "name": "Articulation Points in an Undirected Graph",
       "index": "KOSARAJUS",
-      "rating": null,
+      "rating": 1750,
       "tags": [],
       "url": "https://www.codechef.com/problems/KOSARAJUS"
     },
@@ -16158,7 +16158,7 @@
       "contestId": "cc-DSAMONDAY019",
       "name": "Balance the Towers",
       "index": "BTTOW",
-      "rating": null,
+      "rating": 1450,
       "tags": [],
       "url": "https://www.codechef.com/problems/BTTOW"
     },
@@ -30921,6 +30921,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/AI_MEET_03"
+    },
+    {
+      "id": "cc-CHSWTCH",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Channel Switching",
+      "index": "CHSWTCH",
+      "rating": 1651,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CHSWTCH"
     },
     {
       "id": "cc-RBX1103",
@@ -56298,7 +56308,7 @@
       "contestId": null,
       "name": "Cultural Programme",
       "index": "CULPRO",
-      "rating": null,
+      "rating": 1150,
       "tags": [],
       "url": "https://www.codechef.com/problems/CULPRO"
     },
@@ -60578,7 +60588,7 @@
       "contestId": null,
       "name": "Devu and his mouse Jerry",
       "index": "DEVJERRY",
-      "rating": null,
+      "rating": 1250,
       "tags": [],
       "url": "https://www.codechef.com/problems/DEVJERRY"
     },
@@ -64743,6 +64753,16 @@
       "url": "https://www.codechef.com/problems/DDILEMMA"
     },
     {
+      "id": "cc-DOMSWAP",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Dominance Swap",
+      "index": "DOMSWAP",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DOMSWAP"
+    },
+    {
       "id": "cc-DOMINANT",
       "platform": "CodeChef",
       "contestId": "cc-START38",
@@ -65218,7 +65238,7 @@
       "contestId": null,
       "name": "DOUBLE AND MISSING",
       "index": "ENCJMAY3",
-      "rating": null,
+      "rating": 850,
       "tags": [],
       "url": "https://www.codechef.com/problems/ENCJMAY3"
     },
@@ -71563,6 +71583,16 @@
       "url": "https://www.codechef.com/problems/SPMN"
     },
     {
+      "id": "cc-EXAMRES",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Exam Result",
+      "index": "EXAMRES",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/EXAMRES"
+    },
+    {
       "id": "cc-EXMRS",
       "platform": "CodeChef",
       "contestId": "cc-DSAMONDAY022",
@@ -74771,6 +74801,16 @@
       "rating": 1820,
       "tags": [],
       "url": "https://www.codechef.com/problems/FENWITER"
+    },
+    {
+      "id": "cc-CHRIDE",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Ferris Wheel Rides",
+      "index": "CHRIDE",
+      "rating": 432,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CHRIDE"
     },
     {
       "id": "cc-BYCO17D",
@@ -78593,6 +78633,16 @@
       "url": "https://www.codechef.com/problems/FIXSUM"
     },
     {
+      "id": "cc-DPNMAO22",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Fixed Vowel Permutations",
+      "index": "DPNMAO22",
+      "rating": 750,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DPNMAO22"
+    },
+    {
       "id": "cc-FIXWEIGHT",
       "platform": "CodeChef",
       "contestId": "cc-COOK139",
@@ -78858,7 +78908,7 @@
       "contestId": null,
       "name": "Flight Tickets",
       "index": "FLITKT",
-      "rating": null,
+      "rating": 1150,
       "tags": [],
       "url": "https://www.codechef.com/problems/FLITKT"
     },
@@ -79721,6 +79771,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/JUTHB"
+    },
+    {
+      "id": "cc-DOOMSHIFT",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "For I am Doom",
+      "index": "DOOMSHIFT",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DOOMSHIFT"
     },
     {
       "id": "cc-SOPC003A",
@@ -84031,6 +84091,16 @@
       "rating": 1905,
       "tags": [],
       "url": "https://www.codechef.com/problems/GCDISCOUNT"
+    },
+    {
+      "id": "cc-GCDDUEL",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "GCD Duel",
+      "index": "GCDDUEL",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GCDDUEL"
     },
     {
       "id": "cc-GCDEQMEX",
@@ -95191,6 +95261,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/QUEFNX"
+    },
+    {
+      "id": "cc-HOSTLAMPS",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Hostel Lamps",
+      "index": "HOSTLAMPS",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/HOSTLAMPS"
     },
     {
       "id": "cc-ENCD11",
@@ -108463,6 +108543,16 @@
       "url": "https://www.codechef.com/problems/LFTOVR"
     },
     {
+      "id": "cc-BEASEG",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Leftover Candies",
+      "index": "BEASEG",
+      "rating": 2280,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BEASEG"
+    },
+    {
       "id": "cc-LEGSP",
       "platform": "CodeChef",
       "contestId": "cc-START121",
@@ -109613,6 +109703,16 @@
       "url": "https://www.codechef.com/problems/EX"
     },
     {
+      "id": "cc-LIGHTSOUT",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Lights Out",
+      "index": "LIGHTSOUT",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LIGHTSOUT"
+    },
+    {
       "id": "cc-DORADM01",
       "platform": "CodeChef",
       "contestId": "cc-MAY10",
@@ -109631,6 +109731,16 @@
       "rating": 2342,
       "tags": [],
       "url": "https://www.codechef.com/problems/LTSOUT"
+    },
+    {
+      "id": "cc-LIGHTSOUT2",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Lights Out (Hard)",
+      "index": "LIGHTSOUT2",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LIGHTSOUT2"
     },
     {
       "id": "cc-LTSOUTHD",
@@ -119683,6 +119793,16 @@
       "url": "https://www.codechef.com/problems/BC105"
     },
     {
+      "id": "cc-MAXREC1",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Maximum Area",
+      "index": "MAXREC1",
+      "rating": 1830,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXREC1"
+    },
+    {
       "id": "cc-MAXARXOR",
       "platform": "CodeChef",
       "contestId": "cc-START7",
@@ -125728,7 +125848,7 @@
       "contestId": "cc-DSAMONDAY018",
       "name": "Minimum Potions",
       "index": "MPTDE",
-      "rating": null,
+      "rating": 1650,
       "tags": [],
       "url": "https://www.codechef.com/problems/MPTDE"
     },
@@ -125848,7 +125968,7 @@
       "contestId": "cc-DSAMONDAY018",
       "name": "Minimum Smoke",
       "index": "MISMO",
-      "rating": null,
+      "rating": 1650,
       "tags": [],
       "url": "https://www.codechef.com/problems/MISMO"
     },
@@ -128351,6 +128471,16 @@
       "rating": 2605,
       "tags": [],
       "url": "https://www.codechef.com/problems/MONMED2"
+    },
+    {
+      "id": "cc-MONSOONK",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Monsoon Rescue",
+      "index": "MONSOONK",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MONSOONK"
     },
     {
       "id": "cc-QLK01",
@@ -145073,6 +145203,16 @@
       "url": "https://www.codechef.com/problems/PHOTOGENIC"
     },
     {
+      "id": "cc-PHOTOSHT",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Photoshoot",
+      "index": "PHOTOSHT",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PHOTOSHT"
+    },
+    {
       "id": "cc-PSHOOT",
       "platform": "CodeChef",
       "contestId": null,
@@ -150048,7 +150188,7 @@
       "contestId": "cc-DSAMONDAY030",
       "name": "Prefix-Suffix Pairs",
       "index": "PRESUF",
-      "rating": null,
+      "rating": 2050,
       "tags": [],
       "url": "https://www.codechef.com/problems/PRESUF"
     },
@@ -160208,7 +160348,7 @@
       "contestId": "cc-DSAMONDAY016",
       "name": "Red-Green Tower",
       "index": "RGTWR",
-      "rating": null,
+      "rating": 1750,
       "tags": [],
       "url": "https://www.codechef.com/problems/RGTWR"
     },
@@ -162568,7 +162708,7 @@
       "contestId": "cc-DSAMONDAY017",
       "name": "Reverse to Match",
       "index": "RVTM",
-      "rating": null,
+      "rating": 1620,
       "tags": [],
       "url": "https://www.codechef.com/problems/RVTM"
     },
@@ -175738,7 +175878,7 @@
       "contestId": null,
       "name": "Snakes and Graph",
       "index": "SNGRAPH",
-      "rating": null,
+      "rating": 1850,
       "tags": [],
       "url": "https://www.codechef.com/problems/SNGRAPH"
     },
@@ -178598,7 +178738,7 @@
       "contestId": null,
       "name": "Sphere in a tetrahedron",
       "index": "TETRA",
-      "rating": null,
+      "rating": 1690,
       "tags": [],
       "url": "https://www.codechef.com/problems/TETRA"
     },
@@ -182223,6 +182363,16 @@
       "url": "https://www.codechef.com/problems/CWAM4003"
     },
     {
+      "id": "cc-SFFES",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY031",
+      "name": "Street Food Festival",
+      "index": "SFFES",
+      "rating": 1692,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SFFES"
+    },
+    {
       "id": "cc-COWA3",
       "platform": "CodeChef",
       "contestId": null,
@@ -183411,6 +183561,16 @@
       "rating": 1291,
       "tags": [],
       "url": "https://www.codechef.com/problems/SSCRIPT"
+    },
+    {
+      "id": "cc-STRONGPWD",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Strong Password",
+      "index": "STRONGPWD",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/STRONGPWD"
     },
     {
       "id": "cc-KCE_0001",
@@ -184778,7 +184938,7 @@
       "contestId": "cc-DSAMONDAY020",
       "name": "Subtree Maximum Queries",
       "index": "SBMQ",
-      "rating": null,
+      "rating": 2050,
       "tags": [],
       "url": "https://www.codechef.com/problems/SBMQ"
     },
@@ -206168,7 +206328,7 @@
       "contestId": "cc-DSAMONDAY030",
       "name": "Undo the Typos",
       "index": "UNTTY",
-      "rating": null,
+      "rating": 850,
       "tags": [],
       "url": "https://www.codechef.com/problems/UNTTY"
     },
@@ -220778,7 +220938,7 @@
       "name": "Add Binary",
       "index": "67",
       "rating": null,
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "tags": [
         "Math",
         "String",
@@ -282811,7 +282971,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21710,
+    "CodeChef": 21726,
     "Codeforces": 229,
     "LeetCode": 4129
   }

@@ -1,7 +1,17 @@
 {
-  "lastSynced": "2026-12-01T19:04:39.982Z",
+  "lastSynced": "2026-12-03T00:17:32.224Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
+    {
+      "id": "cc-START272",
+      "platform": "CodeChef",
+      "name": "Starters 272",
+      "startTimeSeconds": 1799245800,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "",
+      "url": "https://www.codechef.com/START272"
+    },
     {
       "id": "cc-START271",
       "platform": "CodeChef",
@@ -125,9 +135,9 @@
     {
       "id": "cc-START267",
       "platform": "CodeChef",
-      "name": "Starters 267",
+      "name": "Starters 267 (Rated till 6 Star)",
       "startTimeSeconds": 1796221800,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START267"
@@ -1254,7 +1264,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 52,
+    "CodeChef": 53,
     "LeetCode": 31,
     "Codeforces": 42
   },
