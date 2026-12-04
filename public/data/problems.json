@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-03T00:17:32.224Z",
+  "lastSynced": "2026-12-04T03:04:05.775Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -64758,7 +64758,7 @@
       "contestId": "cc-START267",
       "name": "Dominance Swap",
       "index": "DOMSWAP",
-      "rating": null,
+      "rating": 1291,
       "tags": [],
       "url": "https://www.codechef.com/problems/DOMSWAP"
     },
@@ -71588,7 +71588,7 @@
       "contestId": "cc-START267",
       "name": "Exam Result",
       "index": "EXAMRES",
-      "rating": null,
+      "rating": 193,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXAMRES"
     },
@@ -79778,7 +79778,7 @@
       "contestId": "cc-START267",
       "name": "For I am Doom",
       "index": "DOOMSHIFT",
-      "rating": null,
+      "rating": 1857,
       "tags": [],
       "url": "https://www.codechef.com/problems/DOOMSHIFT"
     },
@@ -84098,7 +84098,7 @@
       "contestId": "cc-START267",
       "name": "GCD Duel",
       "index": "GCDDUEL",
-      "rating": null,
+      "rating": 1647,
       "tags": [],
       "url": "https://www.codechef.com/problems/GCDDUEL"
     },
@@ -95268,7 +95268,7 @@
       "contestId": "cc-START267",
       "name": "Hostel Lamps",
       "index": "HOSTLAMPS",
-      "rating": null,
+      "rating": 869,
       "tags": [],
       "url": "https://www.codechef.com/problems/HOSTLAMPS"
     },
@@ -109708,7 +109708,7 @@
       "contestId": "cc-START267",
       "name": "Lights Out",
       "index": "LIGHTSOUT",
-      "rating": null,
+      "rating": 1952,
       "tags": [],
       "url": "https://www.codechef.com/problems/LIGHTSOUT"
     },
@@ -109738,7 +109738,7 @@
       "contestId": "cc-START267",
       "name": "Lights Out (Hard)",
       "index": "LIGHTSOUT2",
-      "rating": null,
+      "rating": 2209,
       "tags": [],
       "url": "https://www.codechef.com/problems/LIGHTSOUT2"
     },
@@ -128478,7 +128478,7 @@
       "contestId": "cc-START267",
       "name": "Monsoon Rescue",
       "index": "MONSOONK",
-      "rating": null,
+      "rating": 1961,
       "tags": [],
       "url": "https://www.codechef.com/problems/MONSOONK"
     },
@@ -145203,16 +145203,6 @@
       "url": "https://www.codechef.com/problems/PHOTOGENIC"
     },
     {
-      "id": "cc-PHOTOSHT",
-      "platform": "CodeChef",
-      "contestId": "cc-START267",
-      "name": "Photoshoot",
-      "index": "PHOTOSHT",
-      "rating": null,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/PHOTOSHT"
-    },
-    {
       "id": "cc-PSHOOT",
       "platform": "CodeChef",
       "contestId": null,
@@ -145231,6 +145221,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/PHTSHT"
+    },
+    {
+      "id": "cc-PHOTOSHT",
+      "platform": "CodeChef",
+      "contestId": "cc-START267",
+      "name": "Photoshoot",
+      "index": "PHOTOSHT",
+      "rating": 1712,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PHOTOSHT"
     },
     {
       "id": "cc-MRIU3",
@@ -183568,7 +183568,7 @@
       "contestId": "cc-START267",
       "name": "Strong Password",
       "index": "STRONGPWD",
-      "rating": null,
+      "rating": 976,
       "tags": [],
       "url": "https://www.codechef.com/problems/STRONGPWD"
     },
