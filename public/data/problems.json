@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-05T10:30:06.089Z",
+  "lastSynced": "2026-12-06T10:13:11.981Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -218086,6 +218086,18 @@
       "url": "https://codeforces.com/problemset/problem/2258/E"
     },
     {
+      "id": "cf-2294-A-Domino String",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Domino String",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/A"
+    },
+    {
       "id": "cf-2256-B-Domino Tiles",
       "platform": "Codeforces",
       "contestId": "2256",
@@ -218097,6 +218109,20 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2256/B"
+    },
+    {
+      "id": "cf-2294-C-Double Split Experiment",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Double Split Experiment",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/C"
     },
     {
       "id": "cf-2264-D-Dr. Agos's Dark Mode",
@@ -218113,6 +218139,21 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2264/D"
+    },
+    {
+      "id": "cf-2294-D-Drama",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Drama",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/D"
     },
     {
       "id": "cf-2277-C-Edge Addeleting",
@@ -218472,6 +218513,21 @@
       "url": "https://codeforces.com/problemset/problem/2261/A"
     },
     {
+      "id": "cf-2294-F-Homecoming",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Homecoming",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/F"
+    },
+    {
       "id": "cf-2255-A-Hot Potatoes at the Fairy Ware",
       "platform": "Codeforces",
       "contestId": "2255",
@@ -218662,6 +218718,19 @@
       "url": "https://codeforces.com/problemset/problem/2264/B"
     },
     {
+      "id": "cf-2294-B-Koshary II",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Koshary II",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/B"
+    },
+    {
       "id": "cf-2290-G1-Lakeside Trail (Easy Version)",
       "platform": "Codeforces",
       "contestId": "2290",
@@ -218760,6 +218829,24 @@
         "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2258/D"
+    },
+    {
+      "id": "cf-2294-E-Magnetic",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Magnetic",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/E"
     },
     {
       "id": "cf-2254-C1-Marenol (easy version)",
@@ -232687,6 +232774,17 @@
       "url": "https://leetcode.com/problems/decrypt-string-from-alphabet-to-integer-mapping/"
     },
     {
+      "id": "lc-decrypt-the-message",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Decrypt the Message",
+      "index": "4131",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/decrypt-the-message/"
+    },
+    {
       "id": "lc-deep-merge-of-two-objects",
       "platform": "LeetCode",
       "contestId": null,
@@ -245174,6 +245272,17 @@
       "url": "https://leetcode.com/problems/k-similar-strings/"
     },
     {
+      "id": "lc-k-step-array-simulation",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "K-Step Array Simulation",
+      "index": "4134",
+      "rating": null,
+      "difficulty": "Easy",
+      "tags": [],
+      "url": "https://leetcode.com/problems/k-step-array-simulation/"
+    },
+    {
       "id": "lc-k-th-digit-in-infinite-string",
       "platform": "LeetCode",
       "contestId": null,
@@ -247797,6 +247906,17 @@
         "Matrix"
       ],
       "url": "https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/"
+    },
+    {
+      "id": "lc-longest-mirror-subsequence",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Longest Mirror Subsequence",
+      "index": "4133",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/longest-mirror-subsequence/"
     },
     {
       "id": "lc-longest-mountain-in-array",
@@ -260917,6 +261037,17 @@
       "url": "https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/"
     },
     {
+      "id": "lc-minimum-operations-to-make-array-palindromic",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Minimum Operations to Make Array Palindromic",
+      "index": "4136",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/"
+    },
+    {
       "id": "lc-minimum-operations-to-make-array-parity-alternating",
       "platform": "LeetCode",
       "contestId": null,
@@ -262112,6 +262243,17 @@
         "Dynamic Programming"
       ],
       "url": "https://leetcode.com/problems/minimum-steps-to-convert-string-with-operations/"
+    },
+    {
+      "id": "lc-minimum-steps-to-target-cell",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Minimum Steps to Target Cell",
+      "index": "4135",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/minimum-steps-to-target-cell/"
     },
     {
       "id": "lc-minimum-string-length-after-balanced-removals",
@@ -275546,6 +275688,17 @@
       "url": "https://leetcode.com/problems/sort-array-using-prefix-reversals/"
     },
     {
+      "id": "lc-sort-array-using-prefix-reversals-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Sort Array Using Prefix Reversals II",
+      "index": "4137",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/"
+    },
+    {
       "id": "lc-sort-by",
       "platform": "LeetCode",
       "contestId": null,
@@ -279875,6 +280028,17 @@
       "url": "https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string/"
     },
     {
+      "id": "lc-time-needed-to-receive-candy",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Time Needed to Receive Candy",
+      "index": "4130",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/time-needed-to-receive-candy/"
+    },
+    {
       "id": "lc-time-taken-to-cross-the-door",
       "platform": "LeetCode",
       "contestId": null,
@@ -281691,6 +281855,17 @@
       "url": "https://leetcode.com/problems/valid-phone-numbers/"
     },
     {
+      "id": "lc-valid-prefix-sum-rearrangement",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Valid Prefix Sum Rearrangement",
+      "index": "4132",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/valid-prefix-sum-rearrangement/"
+    },
+    {
       "id": "lc-valid-square",
       "platform": "LeetCode",
       "contestId": null,
@@ -282972,7 +283147,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21726,
-    "Codeforces": 229,
-    "LeetCode": 4129
+    "Codeforces": 235,
+    "LeetCode": 4137
   }
 }

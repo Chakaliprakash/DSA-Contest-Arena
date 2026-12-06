@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-05T10:30:06.089Z",
+  "lastSynced": "2026-12-06T10:13:11.981Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -63,6 +63,16 @@
       "url": "https://leetcode.com/contest/weekly-contest-532/"
     },
     {
+      "id": "2295",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1796999700,
+      "phase": "BEFORE",
+      "durationSeconds": 8100,
+      "division": "Div. 3",
+      "url": "https://codeforces.com/contest/2295"
+    },
+    {
       "id": "cc-START268",
       "platform": "CodeChef",
       "name": "Starters 268",
@@ -107,7 +117,7 @@
       "platform": "LeetCode",
       "name": "Weekly Contest 531",
       "startTimeSeconds": 1796524200,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/weekly-contest-531/"
@@ -117,7 +127,7 @@
       "platform": "Codeforces",
       "name": "Codeforces Round 1139 (Div. 2)",
       "startTimeSeconds": 1796481300,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2294"
@@ -127,7 +137,7 @@
       "platform": "LeetCode",
       "name": "Biweekly Contest 197",
       "startTimeSeconds": 1796481000,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/biweekly-contest-197/"
@@ -1266,7 +1276,7 @@
   "sourceCounts": {
     "CodeChef": 53,
     "LeetCode": 31,
-    "Codeforces": 42
+    "Codeforces": 43
   },
   "sourceErrors": []
 }
