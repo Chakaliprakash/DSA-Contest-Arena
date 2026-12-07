@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-06T10:13:11.981Z",
+  "lastSynced": "2026-12-07T11:20:39.229Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -53,6 +53,16 @@
       "url": "https://codeforces.com/contest/2293"
     },
     {
+      "id": "2296",
+      "platform": "Codeforces",
+      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "startTimeSeconds": 1797149100,
+      "phase": "BEFORE",
+      "durationSeconds": 18000,
+      "division": "",
+      "url": "https://codeforces.com/contest/2296"
+    },
+    {
       "id": "lc-weekly-contest-532",
       "platform": "LeetCode",
       "name": "Weekly Contest 532",
@@ -65,7 +75,7 @@
     {
       "id": "2295",
       "platform": "Codeforces",
-      "name": "Codeforces Round (Div. 3)",
+      "name": "Codeforces Round 1140 (Div. 3)",
       "startTimeSeconds": 1796999700,
       "phase": "BEFORE",
       "durationSeconds": 8100,
@@ -1276,7 +1286,7 @@
   "sourceCounts": {
     "CodeChef": 53,
     "LeetCode": 31,
-    "Codeforces": 43
+    "Codeforces": 44
   },
   "sourceErrors": []
 }
