@@ -1,7 +1,17 @@
 {
-  "lastSynced": "2026-12-07T11:20:39.229Z",
+  "lastSynced": "2026-12-08T13:03:58.013Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
+    {
+      "id": "cc-START272",
+      "platform": "CodeChef",
+      "name": "Starters 272",
+      "startTimeSeconds": 1799245800,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "",
+      "url": "https://www.codechef.com/START272"
+    },
     {
       "id": "cc-START271",
       "platform": "CodeChef",
@@ -41,6 +51,16 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START269"
+    },
+    {
+      "id": "2297",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1797345300,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2297"
     },
     {
       "id": "2293",
@@ -107,7 +127,7 @@
       "platform": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "startTimeSeconds": 1796727600,
-      "phase": "BEFORE",
+      "phase": "CODING",
       "durationSeconds": 1209600,
       "division": "",
       "url": "https://codeforces.com/contest/2291"
@@ -117,7 +137,7 @@
       "platform": "CodeChef",
       "name": "Monday Munch - DSA Challenge 032 (Rated)",
       "startTimeSeconds": 1796650200,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 10800,
       "division": "",
       "url": "https://www.codechef.com/DSAMONDAY032"
@@ -1284,9 +1304,9 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 53,
+    "CodeChef": 54,
     "LeetCode": 31,
-    "Codeforces": 44
+    "Codeforces": 45
   },
   "sourceErrors": []
 }

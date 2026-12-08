@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-07T11:20:39.229Z",
+  "lastSynced": "2026-12-08T13:03:58.013Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -91633,16 +91633,6 @@
       "url": "https://www.codechef.com/problems/DS2203"
     },
     {
-      "id": "cc-PREP51",
-      "platform": "CodeChef",
-      "contestId": null,
-      "name": "Hashing - Minimum Window Substring",
-      "index": "PREP51",
-      "rating": 1940,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/PREP51"
-    },
-    {
       "id": "cc-HASH03",
       "platform": "CodeChef",
       "contestId": null,
@@ -126231,6 +126221,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/MINWT"
+    },
+    {
+      "id": "cc-PREP51",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Minimum Window Substring",
+      "index": "PREP51",
+      "rating": 1940,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PREP51"
     },
     {
       "id": "cc-BTSTRT3",
@@ -260626,6 +260626,17 @@
       "url": "https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks/"
     },
     {
+      "id": "lc-minimum-operations-to-achieve-at-least-k-peaks-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Minimum Operations to Achieve at Least K Peaks II",
+      "index": "4138",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks-ii/"
+    },
+    {
       "id": "lc-minimum-operations-to-collect-elements",
       "platform": "LeetCode",
       "contestId": null,
@@ -283148,6 +283159,6 @@
   "sourceCounts": {
     "CodeChef": 21726,
     "Codeforces": 235,
-    "LeetCode": 4137
+    "LeetCode": 4138
   }
 }
