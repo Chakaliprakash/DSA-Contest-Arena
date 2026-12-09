@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-09T14:39:47.174Z",
+  "lastSynced": "2026-12-09T18:46:30.439Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -27551,6 +27551,16 @@
       "rating": 3012,
       "tags": [],
       "url": "https://www.codechef.com/problems/CAKES"
+    },
+    {
+      "id": "cc-CAKEQUEUE",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Cake Queue",
+      "index": "CAKEQUEUE",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CAKEQUEUE"
     },
     {
       "id": "cc-CF2",
@@ -58983,6 +58993,26 @@
       "url": "https://www.codechef.com/problems/QCJ04"
     },
     {
+      "id": "cc-DECMEX",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Decreasing Max (Easy)",
+      "index": "DECMEX",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DECMEX"
+    },
+    {
+      "id": "cc-DECMEX2",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Decreasing Max (Hard)",
+      "index": "DECMEX2",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DECMEX2"
+    },
+    {
       "id": "cc-DECPERI",
       "platform": "CodeChef",
       "contestId": "cc-START204",
@@ -72371,6 +72401,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/CURR1"
+    },
+    {
+      "id": "cc-EXPLOSIVES",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Explosives",
+      "index": "EXPLOSIVES",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/EXPLOSIVES"
     },
     {
       "id": "cc-CD1IT2",
@@ -97793,6 +97833,16 @@
       "url": "https://www.codechef.com/problems/BVPCSI28"
     },
     {
+      "id": "cc-INCMEX",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Increasing Max",
+      "index": "INCMEX",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/INCMEX"
+    },
+    {
       "id": "cc-INCDERC",
       "platform": "CodeChef",
       "contestId": null,
@@ -116533,6 +116583,16 @@
       "url": "https://www.codechef.com/problems/DMRANGE"
     },
     {
+      "id": "cc-MARBLECOLL",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Marble Collection",
+      "index": "MARBLECOLL",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MARBLECOLL"
+    },
+    {
       "id": "cc-MARBCOLL",
       "platform": "CodeChef",
       "contestId": "cc-START195",
@@ -118921,6 +118981,16 @@
       "rating": 2098,
       "tags": [],
       "url": "https://www.codechef.com/problems/MAXPR"
+    },
+    {
+      "id": "cc-MAXIMAOP",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Maxima Operation",
+      "index": "MAXIMAOP",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXIMAOP"
     },
     {
       "id": "cc-D22003",
@@ -130531,6 +130601,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/PR032"
+    },
+    {
+      "id": "cc-MUSEUMTICKET",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Museum Tickets",
+      "index": "MUSEUMTICKET",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MUSEUMTICKET"
     },
     {
       "id": "cc-CAVE",
@@ -201751,6 +201831,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/RDC4"
+    },
+    {
+      "id": "cc-TRAFFICLIGHT",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Traffic Light",
+      "index": "TRAFFICLIGHT",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TRAFFICLIGHT"
     },
     {
       "id": "cc-TRAFFIC",
@@ -283349,7 +283439,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21732,
+    "CodeChef": 21741,
     "Codeforces": 245,
     "LeetCode": 4138
   }
