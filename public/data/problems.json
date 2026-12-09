@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-08T13:03:58.013Z",
+  "lastSynced": "2026-12-09T14:39:47.174Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -31243,6 +31243,16 @@
       "url": "https://www.codechef.com/problems/BC20R205"
     },
     {
+      "id": "cc-CHDATA",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Cheaper Plan",
+      "index": "CHDATA",
+      "rating": 432,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CHDATA"
+    },
+    {
       "id": "cc-DDDD123",
       "platform": "CodeChef",
       "contestId": null,
@@ -59701,6 +59711,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/COUP"
+    },
+    {
+      "id": "cc-DEDET",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Delivery Detour",
+      "index": "DEDET",
+      "rating": 1250,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DEDET"
     },
     {
       "id": "cc-DLFEE",
@@ -143533,6 +143553,16 @@
       "url": "https://www.codechef.com/problems/ACT01"
     },
     {
+      "id": "cc-GEVILY19",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Pen Switch",
+      "index": "GEVILY19",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GEVILY19"
+    },
+    {
       "id": "cc-PENALTYSHOOT",
       "platform": "CodeChef",
       "contestId": "cc-START142",
@@ -159523,6 +159553,16 @@
       "url": "https://www.codechef.com/problems/FOODIE"
     },
     {
+      "id": "cc-RSTRR",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Rearrange the String",
+      "index": "RSTRR",
+      "rating": 1938,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/RSTRR"
+    },
+    {
       "id": "cc-RTFP",
       "platform": "CodeChef",
       "contestId": null,
@@ -173983,6 +174023,16 @@
       "url": "https://www.codechef.com/problems/CLNAR"
     },
     {
+      "id": "cc-SIGTOW",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Signal Towers",
+      "index": "SIGTOW",
+      "rating": 1793,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SIGTOW"
+    },
+    {
       "id": "cc-SIGNTURE",
       "platform": "CodeChef",
       "contestId": "cc-COOK112",
@@ -184961,6 +185011,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/TSECAU04"
+    },
+    {
+      "id": "cc-STSUM",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY032",
+      "name": "Subtree Sum",
+      "index": "STSUM",
+      "rating": 1450,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/STSUM"
     },
     {
       "id": "cc-CODEFT07",
@@ -217583,6 +217643,20 @@
       "url": "https://codeforces.com/problemset/problem/2279/B"
     },
     {
+      "id": "cf-2282-F-Beacons",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Beacons",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "*special",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/F"
+    },
+    {
       "id": "cf-2271-F-Beautiful Pillers",
       "platform": "Codeforces",
       "contestId": "2271",
@@ -217994,6 +218068,18 @@
       "url": "https://codeforces.com/problemset/problem/2264/F"
     },
     {
+      "id": "cf-2282-I-Devices on a Circle",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Devices on a Circle",
+      "index": "I",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/I"
+    },
+    {
       "id": "cf-2253-E-Diameter Intersections",
       "platform": "Codeforces",
       "contestId": "2253",
@@ -218230,6 +218316,33 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2255/C"
+    },
+    {
+      "id": "cf-2282-G-Exam Preparation",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Exam Preparation",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "*special",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/G"
+    },
+    {
+      "id": "cf-2282-D-Exchange Log",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Exchange Log",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "*special",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/D"
     },
     {
       "id": "cf-2248-E-Excuse for Breaks",
@@ -219121,6 +219234,18 @@
       "url": "https://codeforces.com/problemset/problem/2283/F"
     },
     {
+      "id": "cf-2282-H-Minimum Initial String",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Minimum Initial String",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/H"
+    },
+    {
       "id": "cf-2259-B-Minus Two",
       "platform": "Codeforces",
       "contestId": "2259",
@@ -219247,6 +219372,19 @@
         "interactive"
       ],
       "url": "https://codeforces.com/problemset/problem/2284/E"
+    },
+    {
+      "id": "cf-2282-A-Nearest Exit",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Nearest Exit",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/A"
     },
     {
       "id": "cf-2267-G-New LRT",
@@ -219925,6 +220063,21 @@
       "url": "https://codeforces.com/problemset/problem/2280/B"
     },
     {
+      "id": "cf-2282-E-Semester",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Semester",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/E"
+    },
+    {
       "id": "cf-2277-B-Sequence Decreasing",
       "platform": "Codeforces",
       "contestId": "2277",
@@ -219936,6 +220089,18 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2277/B"
+    },
+    {
+      "id": "cf-2282-J-Shifting Points",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Shifting Points",
+      "index": "J",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/J"
     },
     {
       "id": "cf-2260-D-Signs of Prefix Sums",
@@ -220079,6 +220244,19 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2276/C"
+    },
+    {
+      "id": "cf-2282-B-Subscription Extensions",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Subscription Extensions",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/B"
     },
     {
       "id": "cf-2277-A-Subset Selecting",
@@ -220495,6 +220673,20 @@
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2254/F"
+    },
+    {
+      "id": "cf-2282-C-White Regions",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "White Regions",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/C"
     },
     {
       "id": "cf-2255-F-Who Will Witness the End?",
@@ -283157,8 +283349,8 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21726,
-    "Codeforces": 235,
+    "CodeChef": 21732,
+    "Codeforces": 245,
     "LeetCode": 4138
   }
 }

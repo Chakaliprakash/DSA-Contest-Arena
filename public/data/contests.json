@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-08T13:03:58.013Z",
+  "lastSynced": "2026-12-09T14:39:47.174Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -105,9 +105,9 @@
     {
       "id": "cc-START268",
       "platform": "CodeChef",
-      "name": "Starters 268",
+      "name": "Starters 268(Rated till 5 Star)",
       "startTimeSeconds": 1796826600,
-      "phase": "BEFORE",
+      "phase": "CODING",
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START268"
@@ -117,7 +117,7 @@
       "platform": "Codeforces",
       "name": "Kotlin Heroes: Episode 15",
       "startTimeSeconds": 1796740500,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 9000,
       "division": "",
       "url": "https://codeforces.com/contest/2282"
@@ -187,7 +187,7 @@
       "platform": "Codeforces",
       "name": "Kotlin Heroes: Practice 15",
       "startTimeSeconds": 1796135400,
-      "phase": "CODING",
+      "phase": "FINISHED",
       "durationSeconds": 604800,
       "division": "",
       "url": "https://codeforces.com/contest/2286"
