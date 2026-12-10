@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-09T18:46:30.439Z",
+  "lastSynced": "2026-12-10T19:15:29.955Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -27558,7 +27558,7 @@
       "contestId": null,
       "name": "Cake Queue",
       "index": "CAKEQUEUE",
-      "rating": null,
+      "rating": 1194,
       "tags": [],
       "url": "https://www.codechef.com/problems/CAKEQUEUE"
     },
@@ -58998,7 +58998,7 @@
       "contestId": null,
       "name": "Decreasing Max (Easy)",
       "index": "DECMEX",
-      "rating": null,
+      "rating": 2022,
       "tags": [],
       "url": "https://www.codechef.com/problems/DECMEX"
     },
@@ -59008,7 +59008,7 @@
       "contestId": null,
       "name": "Decreasing Max (Hard)",
       "index": "DECMEX2",
-      "rating": null,
+      "rating": 2228,
       "tags": [],
       "url": "https://www.codechef.com/problems/DECMEX2"
     },
@@ -72408,7 +72408,7 @@
       "contestId": null,
       "name": "Explosives",
       "index": "EXPLOSIVES",
-      "rating": null,
+      "rating": 1594,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXPLOSIVES"
     },
@@ -97838,7 +97838,7 @@
       "contestId": null,
       "name": "Increasing Max",
       "index": "INCMEX",
-      "rating": null,
+      "rating": 1504,
       "tags": [],
       "url": "https://www.codechef.com/problems/INCMEX"
     },
@@ -116588,7 +116588,7 @@
       "contestId": null,
       "name": "Marble Collection",
       "index": "MARBLECOLL",
-      "rating": null,
+      "rating": 1058,
       "tags": [],
       "url": "https://www.codechef.com/problems/MARBLECOLL"
     },
@@ -118988,7 +118988,7 @@
       "contestId": null,
       "name": "Maxima Operation",
       "index": "MAXIMAOP",
-      "rating": null,
+      "rating": 1731,
       "tags": [],
       "url": "https://www.codechef.com/problems/MAXIMAOP"
     },
@@ -130608,7 +130608,7 @@
       "contestId": null,
       "name": "Museum Tickets",
       "index": "MUSEUMTICKET",
-      "rating": null,
+      "rating": 704,
       "tags": [],
       "url": "https://www.codechef.com/problems/MUSEUMTICKET"
     },
@@ -201838,7 +201838,7 @@
       "contestId": null,
       "name": "Traffic Light",
       "index": "TRAFFICLIGHT",
-      "rating": null,
+      "rating": 359,
       "tags": [],
       "url": "https://www.codechef.com/problems/TRAFFICLIGHT"
     },
