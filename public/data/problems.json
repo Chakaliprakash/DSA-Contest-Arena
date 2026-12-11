@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-10T19:15:29.955Z",
+  "lastSynced": "2026-12-11T19:19:37.781Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217733,6 +217733,20 @@
       "url": "https://codeforces.com/problemset/problem/2279/B"
     },
     {
+      "id": "cf-2295-B-Banana Boxes",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Banana Boxes",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/B"
+    },
+    {
       "id": "cf-2282-F-Beacons",
       "platform": "Codeforces",
       "contestId": "2282",
@@ -217805,6 +217819,19 @@
         "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2257/D"
+    },
+    {
+      "id": "cf-2295-D-Big Jumps",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Big Jumps",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/D"
     },
     {
       "id": "cf-2283-C-Big XOR",
@@ -218246,6 +218273,19 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2285/B"
+    },
+    {
+      "id": "cf-2295-E-Division Path",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Division Path",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "dp",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/E"
     },
     {
       "id": "cf-2258-E-DivMEX",
@@ -218860,6 +218900,19 @@
       "url": "https://codeforces.com/problemset/problem/2268/A"
     },
     {
+      "id": "cf-2295-A-Keys and Lockers",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Keys and Lockers",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/A"
+    },
+    {
       "id": "cf-2268-E-Kia Kio and Tree of Life",
       "platform": "Codeforces",
       "contestId": "2268",
@@ -219392,6 +219445,22 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2278/F"
+    },
+    {
+      "id": "cf-2295-F-Monkey Jumps",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Monkey Jumps",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "shortest paths",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/F"
     },
     {
       "id": "cf-2260-B-Monocarp and Projects",
@@ -220193,6 +220262,19 @@
       "url": "https://codeforces.com/problemset/problem/2282/J"
     },
     {
+      "id": "cf-2295-G-Shortest Statement Ever",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Shortest Statement Ever",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/G"
+    },
+    {
       "id": "cf-2260-D-Signs of Prefix Sums",
       "platform": "Codeforces",
       "contestId": "2260",
@@ -220416,6 +220498,19 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2275/F"
+    },
+    {
+      "id": "cf-2295-C-Tedious Problem",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Tedious Problem",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/C"
     },
     {
       "id": "cf-2253-A-The Best Card",
@@ -283440,7 +283535,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21741,
-    "Codeforces": 245,
+    "Codeforces": 252,
     "LeetCode": 4138
   }
 }

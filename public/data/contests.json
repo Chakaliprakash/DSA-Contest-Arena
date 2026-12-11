@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-10T19:15:29.955Z",
+  "lastSynced": "2026-12-11T19:19:37.781Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -31,6 +31,16 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START270"
+    },
+    {
+      "id": "lc-weekly-contest-533",
+      "platform": "LeetCode",
+      "name": "Weekly Contest 533",
+      "startTimeSeconds": 1797733800,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/weekly-contest-533/"
     },
     {
       "id": "lc-biweekly-contest-198",
@@ -73,6 +83,16 @@
       "url": "https://codeforces.com/contest/2293"
     },
     {
+      "id": "cc-DSAMONDAY033",
+      "platform": "CodeChef",
+      "name": "Monday Munch - DSA Challenge 033 (Rated)",
+      "startTimeSeconds": 1797255000,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "",
+      "url": "https://www.codechef.com/DSAMONDAY033"
+    },
+    {
       "id": "2296",
       "platform": "Codeforces",
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
@@ -96,8 +116,8 @@
       "id": "2295",
       "platform": "Codeforces",
       "name": "Codeforces Round 1140 (Div. 3)",
-      "startTimeSeconds": 1796999700,
-      "phase": "BEFORE",
+      "startTimeSeconds": 1797000300,
+      "phase": "FINISHED",
       "durationSeconds": 8100,
       "division": "Div. 3",
       "url": "https://codeforces.com/contest/2295"
@@ -1304,8 +1324,8 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 54,
-    "LeetCode": 31,
+    "CodeChef": 55,
+    "LeetCode": 32,
     "Codeforces": 45
   },
   "sourceErrors": []
