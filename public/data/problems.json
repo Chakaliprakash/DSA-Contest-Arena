@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-11T19:19:37.781Z",
+  "lastSynced": "2026-12-12T19:18:34.178Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -219457,6 +219457,7 @@
         "binary search",
         "dfs and similar",
         "graphs",
+        "implementation",
         "shortest paths",
         "two pointers"
       ],
@@ -220269,6 +220270,7 @@
       "index": "G",
       "rating": null,
       "tags": [
+        "combinatorics",
         "math",
         "number theory"
       ],
