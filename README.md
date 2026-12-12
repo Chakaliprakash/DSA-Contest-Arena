@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=DSA%20Contest%20Arena&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="DSA-Contest-Arena banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/DSA-Contest-Arena?style=flat-square)](https://github.com/Chakaliprakash/DSA-Contest-Arena/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/DSA-Contest-Arena?style=flat-square)](https://github.com/Chakaliprakash/DSA-Contest-Arena/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/DSA-Contest-Arena?style=flat-square)](https://github.com/Chakaliprakash/DSA-Contest-Arena/commits)
+
 # DSA Contest Arena
 
 <p><em>A contest-first practice dashboard that brings Codeforces, CodeChef, and LeetCode contests and problems into one workspace.</em></p>
