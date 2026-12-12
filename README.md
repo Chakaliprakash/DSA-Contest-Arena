@@ -1,6 +1,16 @@
+<div align="center">
+
 # DSA Contest Arena
 
-A contest-first practice dashboard for Codeforces, CodeChef and LeetCode.
+<p><em>A contest-first practice dashboard that brings Codeforces, CodeChef, and LeetCode contests and problems into one workspace.</em></p>
+
+[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) · [Issues](https://github.com/Chakaliprakash/DSA-Contest-Arena/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
+
+</div>
+
+---
 
 ## Archive window
 - Includes contests starting on or after **1 August 2026**.
@@ -36,3 +46,4 @@ Import this repository into Vercel. Framework: Vite; build command: `npm run bui
 
 ## Notes
 Solved status and bookmarks are stored in browser local storage and are device/browser-specific. Desktop notifications require browser permission and an open site session. Push notifications while the site is closed require a service worker and push-subscription backend, not included in this version.
+
