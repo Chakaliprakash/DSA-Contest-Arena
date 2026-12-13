@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-12T19:18:34.178Z",
+  "lastSynced": "2026-12-13T18:51:10.277Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217618,6 +217618,19 @@
       "url": "https://codeforces.com/problemset/problem/2279/C"
     },
     {
+      "id": "cf-2296-A-Arcade Lights",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Arcade Lights",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/A"
+    },
+    {
       "id": "cf-2280-A-Are They the Same?",
       "platform": "Codeforces",
       "contestId": "2280",
@@ -217918,6 +217931,23 @@
       "url": "https://codeforces.com/problemset/problem/2252/A"
     },
     {
+      "id": "cf-2296-B-Broken Log",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Broken Log",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/B"
+    },
+    {
       "id": "cf-2257-E-Busy Beaver",
       "platform": "Codeforces",
       "contestId": "2257",
@@ -217934,6 +217964,19 @@
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2257/E"
+    },
+    {
+      "id": "cf-2296-C-Cactus Oracle",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Cactus Oracle",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "interactive",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/C"
     },
     {
       "id": "cf-2258-B1-Carrot Chopdown (Easy Version)",
@@ -218197,6 +218240,16 @@
       "url": "https://codeforces.com/problemset/problem/2282/I"
     },
     {
+      "id": "cf-2296-D-DevOps Best Practices 2",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "DevOps Best Practices 2",
+      "index": "D",
+      "rating": null,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/2296/D"
+    },
+    {
       "id": "cf-2253-E-Diameter Intersections",
       "platform": "Codeforces",
       "contestId": "2253",
@@ -218416,6 +218469,18 @@
       "url": "https://codeforces.com/problemset/problem/2276/G"
     },
     {
+      "id": "cf-2296-E-Enchanted Typewriter",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Enchanted Typewriter",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/E"
+    },
+    {
       "id": "cf-2254-B-Evanescent",
       "platform": "Codeforces",
       "contestId": "2254",
@@ -218549,6 +218614,20 @@
       "url": "https://codeforces.com/problemset/problem/2267/B"
     },
     {
+      "id": "cf-2296-F-Final Answer",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Final Answer",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "games",
+        "math",
+        "probabilities"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/F"
+    },
+    {
       "id": "cf-2292-C-Finding Shapes in the Clouds",
       "platform": "Codeforces",
       "contestId": "2292",
@@ -218631,6 +218710,23 @@
         "matrices"
       ],
       "url": "https://codeforces.com/problemset/problem/2284/F"
+    },
+    {
+      "id": "cf-2296-G-Garland Giveaway",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Garland Giveaway",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/G"
     },
     {
       "id": "cf-2267-C-GCD Treasury",
@@ -218743,6 +218839,18 @@
       "url": "https://codeforces.com/problemset/problem/2271/G"
     },
     {
+      "id": "cf-2296-H-Hannibal's Hammocks",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Hannibal's Hammocks",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "geometry"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/H"
+    },
+    {
       "id": "cf-2261-A-Hey, It's Me, Souvlakity",
       "platform": "Codeforces",
       "contestId": "2261",
@@ -218846,6 +218954,20 @@
       "url": "https://codeforces.com/problemset/problem/2261/C"
     },
     {
+      "id": "cf-2296-I-Ice Skating",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Ice Skating",
+      "index": "I",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/I"
+    },
+    {
       "id": "cf-2275-A-In Search of Convenience",
       "platform": "Codeforces",
       "contestId": "2275",
@@ -218885,6 +219007,19 @@
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2284/B"
+    },
+    {
+      "id": "cf-2296-J-Janus's Lock",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Janus's Lock",
+      "index": "J",
+      "rating": null,
+      "tags": [
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/J"
     },
     {
       "id": "cf-2268-A-K Is Important",
@@ -218958,6 +219093,20 @@
         "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2269/B"
+    },
+    {
+      "id": "cf-2296-K-Kirino's Patrol",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Kirino's Patrol",
+      "index": "K",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/K"
     },
     {
       "id": "cf-2264-B-Knife's Pill Farm",
@@ -219045,6 +219194,16 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2290/D"
+    },
+    {
+      "id": "cf-2296-L-Library of Infinity",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Library of Infinity",
+      "index": "L",
+      "rating": null,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/2296/L"
     },
     {
       "id": "cf-2278-D-Lock and Unlock",
@@ -219154,6 +219313,18 @@
         "games"
       ],
       "url": "https://codeforces.com/problemset/problem/2287/E2"
+    },
+    {
+      "id": "cf-2296-M-Matching Skies",
+      "platform": "Codeforces",
+      "contestId": "2296",
+      "name": "Matching Skies",
+      "index": "M",
+      "rating": null,
+      "tags": [
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/M"
     },
     {
       "id": "cf-2278-C-Math and Physics",
@@ -230263,6 +230434,17 @@
         "Sorting"
       ],
       "url": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/"
+    },
+    {
+      "id": "lc-count-pairs-with-equal-digit-sum-and-index-gap",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Count Pairs With Equal Digit Sum and Index Gap",
+      "index": "4140",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/"
     },
     {
       "id": "lc-count-pairs-with-xor-in-a-range",
@@ -248854,6 +249036,28 @@
         "Bit Manipulation"
       ],
       "url": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/"
+    },
+    {
+      "id": "lc-longest-subsequence-with-prime-differences-i",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Longest Subsequence With Prime Differences I",
+      "index": "4139",
+      "rating": null,
+      "difficulty": "Easy",
+      "tags": [],
+      "url": "https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/"
+    },
+    {
+      "id": "lc-longest-subsequence-with-prime-differences-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Longest Subsequence With Prime Differences II",
+      "index": "4141",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/"
     },
     {
       "id": "lc-longest-substring-of-all-vowels-in-order",
@@ -275237,6 +275441,17 @@
       "url": "https://leetcode.com/problems/smallest-all-ones-multiple/"
     },
     {
+      "id": "lc-smallest-balanced-split-queries",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Smallest Balanced Split Queries",
+      "index": "4142",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/smallest-balanced-split-queries/"
+    },
+    {
       "id": "lc-smallest-common-region",
       "platform": "LeetCode",
       "contestId": null,
@@ -283537,7 +283752,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21741,
-    "Codeforces": 252,
-    "LeetCode": 4138
+    "Codeforces": 265,
+    "LeetCode": 4142
   }
 }

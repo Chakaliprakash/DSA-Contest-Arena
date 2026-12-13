@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-12T19:18:34.178Z",
+  "lastSynced": "2026-12-13T18:51:10.277Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -31,6 +31,16 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START270"
+    },
+    {
+      "id": "2298",
+      "platform": "Codeforces",
+      "name": "Codeforces Round 1142 (Div. 3)",
+      "startTimeSeconds": 1797950100,
+      "phase": "BEFORE",
+      "durationSeconds": 8100,
+      "division": "Div. 3",
+      "url": "https://codeforces.com/contest/2298"
     },
     {
       "id": "lc-weekly-contest-533",
@@ -65,7 +75,7 @@
     {
       "id": "2297",
       "platform": "Codeforces",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1141 (Div. 2)",
       "startTimeSeconds": 1797345300,
       "phase": "BEFORE",
       "durationSeconds": 7200,
@@ -97,7 +107,7 @@
       "platform": "Codeforces",
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "startTimeSeconds": 1797149100,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 18000,
       "division": "",
       "url": "https://codeforces.com/contest/2296"
@@ -107,7 +117,7 @@
       "platform": "LeetCode",
       "name": "Weekly Contest 532",
       "startTimeSeconds": 1797129000,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/weekly-contest-532/"
@@ -1325,8 +1335,8 @@
   ],
   "sourceCounts": {
     "CodeChef": 55,
-    "LeetCode": 32,
-    "Codeforces": 45
+    "Codeforces": 46,
+    "LeetCode": 32
   },
   "sourceErrors": []
 }
