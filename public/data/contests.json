@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-13T18:51:10.277Z",
+  "lastSynced": "2026-12-14T18:57:53.536Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -41,6 +41,16 @@
       "durationSeconds": 8100,
       "division": "Div. 3",
       "url": "https://codeforces.com/contest/2298"
+    },
+    {
+      "id": "2299",
+      "platform": "Codeforces",
+      "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "startTimeSeconds": 1797757500,
+      "phase": "BEFORE",
+      "durationSeconds": 18000,
+      "division": "",
+      "url": "https://codeforces.com/contest/2299"
     },
     {
       "id": "lc-weekly-contest-533",
@@ -87,7 +97,7 @@
       "platform": "Codeforces",
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "startTimeSeconds": 1797258900,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2293"
@@ -97,7 +107,7 @@
       "platform": "CodeChef",
       "name": "Monday Munch - DSA Challenge 033 (Rated)",
       "startTimeSeconds": 1797255000,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 10800,
       "division": "",
       "url": "https://www.codechef.com/DSAMONDAY033"
@@ -1335,7 +1345,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 55,
-    "Codeforces": 46,
+    "Codeforces": 47,
     "LeetCode": 32
   },
   "sourceErrors": []

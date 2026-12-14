@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-13T18:51:10.277Z",
+  "lastSynced": "2026-12-14T18:57:53.536Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -218246,7 +218246,9 @@
       "name": "DevOps Best Practices 2",
       "index": "D",
       "rating": null,
-      "tags": [],
+      "tags": [
+        "data structures"
+      ],
       "url": "https://codeforces.com/problemset/problem/2296/D"
     },
     {
@@ -218326,6 +218328,19 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2285/B"
+    },
+    {
+      "id": "cf-2293-B-Divisibility and XOR",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Divisibility and XOR",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/B"
     },
     {
       "id": "cf-2295-E-Division Path",
@@ -218719,6 +218734,7 @@
       "index": "G",
       "rating": null,
       "tags": [
+        "data structures",
         "dfs and similar",
         "graphs",
         "greedy",
@@ -218846,7 +218862,8 @@
       "index": "H",
       "rating": null,
       "tags": [
-        "geometry"
+        "geometry",
+        "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/H"
     },
@@ -219016,6 +219033,8 @@
       "index": "J",
       "rating": null,
       "tags": [
+        "bitmasks",
+        "dp",
         "math",
         "sortings"
       ],
@@ -219558,6 +219577,16 @@
         "*special"
       ],
       "url": "https://codeforces.com/problemset/problem/2282/H"
+    },
+    {
+      "id": "cf-2293-F-Minus 1 and Minus 2",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Minus 1 and Minus 2",
+      "index": "F",
+      "rating": null,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/2293/F"
     },
     {
       "id": "cf-2259-B-Minus Two",
@@ -220565,6 +220594,19 @@
       "url": "https://codeforces.com/problemset/problem/2278/B"
     },
     {
+      "id": "cf-2293-A-Sticky Key",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Sticky Key",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/A"
+    },
+    {
       "id": "cf-2290-B-Stubborn Pen",
       "platform": "Codeforces",
       "contestId": "2290",
@@ -220604,6 +220646,21 @@
       "url": "https://codeforces.com/problemset/problem/2282/B"
     },
     {
+      "id": "cf-2293-E-Subsegment Inversion",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Subsegment Inversion",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "divide and conquer",
+        "hashing",
+        "meet-in-the-middle"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/E"
+    },
+    {
       "id": "cf-2277-A-Subset Selecting",
       "platform": "Codeforces",
       "contestId": "2277",
@@ -220614,6 +220671,19 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2277/A"
+    },
+    {
+      "id": "cf-2293-C-Suitable Pairs",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Suitable Pairs",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/C"
     },
     {
       "id": "cf-2253-C-Sum of Distinct Values in a Ma",
@@ -220946,6 +221016,19 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2290/F"
+    },
+    {
+      "id": "cf-2293-D-Weight of All Permutations",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Weight of All Permutations",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "combinatorics",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/D"
     },
     {
       "id": "cf-2268-B-What a SauSaGe! It's All Meat",
@@ -283752,7 +283835,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21741,
-    "Codeforces": 265,
+    "Codeforces": 271,
     "LeetCode": 4142
   }
 }
