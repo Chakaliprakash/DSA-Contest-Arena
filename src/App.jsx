@@ -1,150 +1,1348 @@
-import React,{useDeferredValue,useEffect,useMemo,useRef,useState}from'react';import{Trophy,Search,CalendarDays,Code2,ChevronDown,ExternalLink,RefreshCw,Bell,CheckCircle2,Clock3,Filter,Bookmark,Check,Target,Layers,ArrowUpRight,Menu,X,Activity,Lightbulb,Moon,Sun,Smartphone,ShieldCheck,BellRing,Download}from'lucide-react';
-const PLATFORMS=['All platforms','Codeforces','CodeChef','LeetCode'];
-const DIVS=['All divisions','Div. 1','Div. 2','Div. 3','Div. 4','Div. 1 + Div. 2'];
-const initial=[];
-const readStorage=(key,fallback)=>{try{const raw=localStorage.getItem(key);if(raw===null)return fallback;const value=JSON.parse(raw);if(Array.isArray(fallback))return Array.isArray(value)?value:fallback;if(fallback&&typeof fallback==='object')return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;return value}catch{return fallback}};
-const writeStorage=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
-function ProgressPanel({solved,solvedAt,problems,onLoadProblems,problemsLoading}){
- const solvedSet=useMemo(()=>new Set(solved),[solved]);
- const activity=useMemo(()=>{const counts=new Map(),now=new Date();for(const stamp of Object.values(solvedAt||{})){const d=new Date(stamp);if(Number.isNaN(d.getTime()))continue;const key=[d.getFullYear(),d.getMonth(),d.getDate()].join('-');counts.set(key,(counts.get(key)||0)+1)}return Array.from({length:7},(_,i)=>{const d=new Date(now);d.setHours(0,0,0,0);d.setDate(d.getDate()-(6-i));const key=[d.getFullYear(),d.getMonth(),d.getDate()].join('-');return{label:d.toLocaleDateString(undefined,{weekday:'short'}),count:counts.get(key)||0}})},[solvedAt]);
- const topics=useMemo(()=>{const map=new Map();for(const p of problems){for(const raw of Array.isArray(p.tags)?p.tags:[]){const tag=String(raw).trim();if(!tag)continue;const key=tag.toLowerCase();const row=map.get(key)||{name:tag,total:0,done:0};row.total++;if(solvedSet.has(p.id))row.done++;map.set(key,row)}}return [...map.values()].filter(x=>x.total>=4).map(x=>({...x,ratio:x.done/x.total})).sort((a,b)=>a.ratio-b.ratio||b.total-a.total).slice(0,4)},[problems,solved]);
- const recommendations=useMemo(()=>{if(!problems.length)return [];const ratios=new Map(topics.map(t=>[t.name.toLowerCase(),t.ratio]));return problems.filter(p=>!solvedSet.has(p.id)&&Array.isArray(p.tags)&&p.tags.length).map(p=>({...p,_focus:p.tags.reduce((best,t)=>Math.max(best,1-(ratios.get(String(t).toLowerCase())??0.5)),0)})).sort((a,b)=>b._focus-a._focus).slice(0,5)},[problems,solved,topics]);
- const maxActivity=Math.max(1,...activity.map(d=>d.count)),weeklyTotal=activity.reduce((sum,d)=>sum+d.count,0),activeDays=activity.filter(d=>d.count>0).length;
- return <section className="progress-panel"><div className="progress-heading"><div><div className="eyebrow">YOUR PERSONAL ANALYTICS</div><h2>Practice progress</h2><p>Small, consistent sessions add up. Your marks stay private in this browser.</p></div><button className="progress-action" onClick={onLoadProblems} disabled={problemsLoading}>{problemsLoading?'Loading library…':problems.length?'Refresh recommendations':'Generate recommendations'}</button></div><div className="progress-grid">
-  <div className="progress-card activity-card"><div className="progress-card-label">LAST 7 DAYS</div><div className="progress-number">{weeklyTotal}<small> problems solved</small></div><div className="activity-bars">{activity.map((d,i)=><div className="activity-day" key={d.label+i}><div className="activity-track"><span style={{height:(d.count?Math.max(8,d.count/maxActivity*48):4)+'px'}}/></div><small>{d.label}</small></div>)}</div><div className="progress-foot">{activeDays} active {activeDays===1?'day':'days'} this week · New marks are timestamped</div></div>
-  <div className="progress-card"><div className="progress-card-label">TOPICS TO STRENGTHEN</div>{!problems.length?<div className="progress-placeholder">Load the problem library to see topic coverage.</div>:topics.length?topics.slice(0,3).map(t=><div className="topic-progress" key={t.name}><div><b>{t.name}</b><span>{t.done}/{t.total}</span></div><div className="topic-track"><span style={{width:Math.round(t.ratio*100)+'%'}}/></div></div>):<div className="progress-placeholder">Topic tags are not available for enough problems yet.</div>}</div>
-  <div className="progress-card"><div className="progress-card-label">RECOMMENDED NEXT</div>{!problems.length?<div className="progress-placeholder">Generate recommendations using your least-practised topics.</div>:recommendations.length?recommendations.slice(0,4).map(p=><a className="recommendation" key={p.id} href={p.url} target="_blank" rel="noreferrer"><span><b>{p.name}</b><small>{p.platform} · {(p.tags||[]).slice(0,2).join(' · ')||'Practice'}</small></span><span className="recommendation-arrow">↗</span></a>):<div className="progress-placeholder">Great work — no tagged recommendations are available right now.</div>}</div>
- </div></section>
-}
+import React, { Suspense, lazy, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronUp, RefreshCw } from 'lucide-react';
+import Sidebar from './components/Sidebar';
+import Topbar from './components/Topbar';
+import ToastContainer from './components/Toast';
+import CommandPalette from './components/CommandPalette';
+import {
+  isFirebaseConfigured,
+  loadUserProgress,
+  saveUserProgress,
+  signInWithGoogle,
+  signOutGoogle,
+  subscribeToAuth,
+} from './lib/firebase';
 
-function RecommendationWorkspace({problems,solved,onLoad,loading}){
- const solvedSet=useMemo(()=>new Set(solved),[solved]);
- const data=useMemo(()=>{
-  const topicStats=new Map();
-  for(const p of problems){for(const tag of Array.isArray(p.tags)?p.tags:[]){const key=String(tag).toLowerCase();const row=topicStats.get(key)||{name:String(tag),total:0,done:0};row.total++;if(solvedSet.has(p.id))row.done++;topicStats.set(key,row)}}
-  const weak=[...topicStats.values()].filter(t=>t.total>=3).sort((a,b)=>(a.done/a.total)-(b.done/b.total)||b.total-a.total).slice(0,5);
-  const weakness=new Map(weak.map(t=>[t.name.toLowerCase(),1-t.done/t.total]));
-  const picks=problems.filter(p=>!solvedSet.has(p.id)&&Array.isArray(p.tags)&&p.tags.length).map(p=>({...p,score:Math.max(...p.tags.map(t=>weakness.get(String(t).toLowerCase())??0.15))})).sort((a,b)=>b.score-a.score).slice(0,12);
-  return{weak,picks}
- },[problems,solved]);
- if(!problems.length)return <div className="feature-card"><p>The problem catalogue has not been loaded yet.</p><button className="progress-action" onClick={onLoad} disabled={loading}>{loading?'Loading…':'Load recommendations'}</button></div>;
- return <div className="recommendation-workspace"><div className="feature-card"><div className="feature-card-title">TOPICS TO PRACTISE MORE</div>{data.weak.length?data.weak.map(t=><div className="topic-progress" key={t.name}><div><b>{t.name}</b><span>{t.done}/{t.total} solved</span></div><div className="topic-track"><span style={{width:Math.round(t.done/t.total*100)+'%'}}/></div></div>):<p>Mark more problems solved to build topic-specific recommendations.</p>}</div><div className="feature-card"><div className="feature-card-title">SUGGESTED NEXT PROBLEMS</div>{data.picks.length?data.picks.map(p=><div className="feature-list-row" key={p.id}><span><b>{p.name}</b><small>{p.platform} · {(p.tags||[]).slice(0,3).join(' · ')}</small></span><a href={p.url} target="_blank" rel="noreferrer">Solve ↗</a></div>):<p>No tagged unsolved problems are available.</p>}</div></div>
-}
+const OverviewDashboard = lazy(() => import('./components/OverviewDashboard'));
+const ContestWorkspace = lazy(() => import('./components/ContestWorkspace'));
+const ProblemsPage = lazy(() => import('./components/ProblemsPage'));
 
-function App(){
- const[contests,setContests]=useState(initial),[problems,setProblems]=useState([]),[sourceErrors,setSourceErrors]=useState([]),[platform,setPlatform]=useState('All platforms'),[division,setDivision]=useState('All divisions'),[query,setQuery]=useState(''),[sortOrder,setSortOrder]=useState('desc'),[tab,setTab]=useState('Past contests'),[solved,setSolved]=useState(()=>readStorage('arena-solved',[])),[solvedAt,setSolvedAt]=useState(()=>readStorage('arena-solved-at',{})),[saved,setSaved]=useState(()=>readStorage('arena-saved',[])),[completed,setCompleted]=useState(()=>readStorage('arena-completed-contests',[])),[lastSync,setLastSync]=useState(null),[loading,setLoading]=useState(true),[refreshing,setRefreshing]=useState(false),[problemsLoaded,setProblemsLoaded]=useState(false),[problemsLoading,setProblemsLoading]=useState(false),[problemError,setProblemError]=useState(''),[visibleCount,setVisibleCount]=useState(10),[notice,setNotice]=useState(''),[mobile,setMobile]=useState(false),[sidebarCollapsed,setSidebarCollapsed]=useState(true),[isAdmin,setIsAdmin]=useState(false),[loginOpen,setLoginOpen]=useState(false),[loginEmail,setLoginEmail]=useState(''),[loginPassword,setLoginPassword]=useState(''),[loginError,setLoginError]=useState(''),[loginBusy,setLoginBusy]=useState(false),[health,setHealth]=useState(null),[syncTriggering,setSyncTriggering]=useState(false),[notificationsOpen,setNotificationsOpen]=useState(false),[dismissedNotifications,setDismissedNotifications]=useState(()=>readStorage('arena-dismissed-notifications',[])),[recentAdded,setRecentAdded]=useState(()=>readStorage('arena-recent-added-contests',[])),[theme,setTheme]=useState(()=>{try{return localStorage.getItem('arena-theme')==='dark'?'dark':'light'}catch{return 'light'}}),[installPrompt,setInstallPrompt]=useState(null),[installState,setInstallState]=useState('checking');
- const contestRequest=useRef(null),problemRequest=useRef(null);
- const load=async({force=false}={})=>{
-  if(contestRequest.current)return contestRequest.current;
-  if(force){setRefreshing(true);if(contests.length===0)setLoading(true)}
-  const request=(async()=>{
-   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);
-   try{
-   const url='/data/contests.json'+(force?'?refresh='+Date.now():'');
-   const c=await fetch(url,{cache:force?'reload':'default',signal:controller.signal});
-   if(!c.ok)throw new Error('Contest feed request failed: '+c.status);
-   const d=await c.json(),incoming=d.contests||[];
-   setContests(incoming);setLastSync(d.lastSynced||null);setSourceErrors(d.sourceErrors||[]);
-   const knownValue=readStorage('arena-known-contests',null),known=Array.isArray(knownValue)?knownValue:null;
-   if(known){
-    const fresh=incoming.filter(x=>!known.includes(String(x.id)));
-    if(fresh.length){
-     const additions=fresh.map(x=>({id:contestId(x),name:x.name||'Untitled contest',platform:x.platform||'Platform',startTimeSeconds:x.startTimeSeconds||null,url:x.url||'',detectedAt:Date.now()}));
-     setRecentAdded(old=>{const next=[...additions,...old.filter(item=>!additions.some(a=>a.id===item.id))].slice(0,30);writeStorage('arena-recent-added-contests',JSON.stringify(next));return next});
-     if(isAdmin&&'Notification'in window&&Notification.permission==='granted')new Notification(fresh.length+' new contest'+(fresh.length===1?'':'s')+' added',{body:fresh.slice(0,3).map(x=>x.platform+': '+x.name).join(' • ')});
+const PLATFORMS = ['All platforms', 'Codeforces', 'CodeChef', 'LeetCode'];
+const DIVS = ['All divisions', 'Div. 1', 'Div. 2', 'Div. 3', 'Div. 4', 'Div. 1 + Div. 2', 'Weekly', 'Biweekly'];
+
+const getContestDivision = (c) => {
+  if (c?.division) return c.division;
+  const name = String(c?.name || '').toLowerCase();
+  if (c?.platform === 'LeetCode') {
+    if (name.includes('biweekly')) return 'Biweekly';
+    if (name.includes('weekly')) return 'Weekly';
+    return 'Rated';
+  }
+  if (c?.platform === 'CodeChef') {
+    if (name.includes('starters')) return 'Div. 1–4';
+    return 'Rated';
+  }
+  return c?.platform === 'Codeforces' ? 'Unclassified' : '—';
+};
+
+const readStorage = (key, fallback) => {
+  try {
+    const raw = localStorage.getItem(key);
+    if (raw === null) return fallback;
+    const value = JSON.parse(raw);
+    if (Array.isArray(fallback)) return Array.isArray(value) ? value : fallback;
+    if (fallback && typeof fallback === 'object') {
+      return value && typeof value === 'object' && !Array.isArray(value) ? value : fallback;
     }
-   }
-   writeStorage('arena-known-contests',JSON.stringify(incoming.map(x=>String(x.id))));
-   if(force)setNotice('Contest feed refreshed successfully.');
-   }finally{clearTimeout(timeout)}
-  })();
-  contestRequest.current=request;
-  try{await request}catch(e){setNotice(e.name==='AbortError'?'Contest feed timed out. Check your connection and retry.':'Refresh failed: '+(e.message||'Please check your connection and try again.'))}
-  finally{if(contestRequest.current===request)contestRequest.current=null;setLoading(false);if(force)setRefreshing(false)}
- };
- const loadProblems=async({force=false}={})=>{
-  if(problemRequest.current){if(!force)return problemRequest.current;await problemRequest.current.catch(()=>{});}
-  if(problemsLoaded&&!force)return;
-  setProblemsLoading(true);setProblemError('');
-  const request=(async()=>{
-   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),25000);
-   try{
-    const url='/data/problems.json'+(force?'?refresh='+Date.now():'');
-    const p=await fetch(url,{cache:force?'reload':'default',signal:controller.signal});
-    if(!p.ok)throw new Error('Problem catalogue request failed ('+p.status+').');
-    const pd=await p.json(),rows=Array.isArray(pd.problems)?pd.problems:[];
-    if(!rows.length)throw new Error('The problem catalogue returned no records.');
-    setProblems(rows);setProblemsLoaded(true);
-   }finally{clearTimeout(timeout)}
-  })();
-  problemRequest.current=request;
-  try{await request}catch(e){const message=e.name==='AbortError'?'The problem catalogue took too long to respond.':(e.message||'Please check your connection and retry.');setProblemError(message);setNotice('Problem library failed to load: '+message)}
-  finally{if(problemRequest.current===request)problemRequest.current=null;setProblemsLoading(false)}
- };
-const refreshCurrentView=()=>{load({force:true});if(tab==='Problems')loadProblems({force:true})};
- const changeTab=nextTab=>{if(nextTab!==tab){setQuery('');setVisibleCount(10);setTab(nextTab);setNotificationsOpen(false);}};
- useEffect(()=>{fetch('/api/auth',{credentials:'same-origin'}).then(r=>r.json()).then(d=>setIsAdmin(!!d.authenticated)).catch(()=>setIsAdmin(false))},[]);
- const healthRequest=useRef(false);
- const checkHealth=async()=>{if(!isAdmin||healthRequest.current||document.visibilityState==='hidden')return;healthRequest.current=true;const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),10000);try{const r=await fetch('/api/health',{cache:'no-store',signal:controller.signal});if(!r.ok)throw new Error('Sync status unavailable ('+r.status+')');const d=await r.json();const runs=d.runs||[];const latest=runs[0];if(!latest)throw new Error('No sync runs have been recorded yet');const next={...latest,runs};setHealth(next);const previous=localStorage.getItem('arena-last-notified-run');if(isAdmin&&previous&&previous!==String(latest.id)&&latest.status==='completed'&&'Notification'in window&&Notification.permission==='granted'){new Notification((latest.event==='workflow_dispatch'?'Manual contest sync ':'Automatic contest sync ')+(latest.conclusion==='success'?'succeeded':'failed'),{body:latest.conclusion==='success'?(latest.event==='workflow_dispatch'?'Your manually requested contest sync completed successfully.':'Daily contest data updated successfully.'):'Contest sync failed. Open Notifications for details.'})}if(latest.status==='completed'){if(previous&&previous!==String(latest.id)&&latest.conclusion==='success')load({force:true});writeStorage('arena-last-notified-run',String(latest.id));}}catch(e){setHealth({error:e.name==='AbortError'?'Sync status check timed out.':(e.message||'Could not check sync status.'),runs:[]})}finally{clearTimeout(timeout);healthRequest.current=false}};
- useEffect(()=>{if(isAdmin&&['Sync health'].includes(tab))checkHealth()},[isAdmin,tab]);
- const signIn=async e=>{e.preventDefault();setLoginBusy(true);setLoginError('');try{const r=await fetch('/api/auth',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({email:loginEmail,password:loginPassword})});const d=await r.json();if(!r.ok)throw new Error(d.error||'Login failed');setIsAdmin(true);setLoginOpen(false);setLoginPassword('');setNotice('Admin mode enabled. Your personal practice marks are editable.')}catch(err){setLoginError(err.message)}finally{setLoginBusy(false)}};
- const signOut=async()=>{await fetch('/api/auth',{method:'DELETE',credentials:'same-origin'});setIsAdmin(false);changeTab('Past contests');setNotificationsOpen(false);setLoginPassword('');setNotice('Signed out. The site is now view-only.')};
- const runManualSync=async()=>{if(!isAdmin||syncTriggering)return;setSyncTriggering(true);setNotice('Requesting a manual contest sync…');try{const r=await fetch('/api/trigger-sync',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({})});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Could not start the workflow.');setNotice('Manual sync queued on GitHub Actions. Status will appear in Notifications.');setTimeout(()=>checkHealth(),4000);}catch(e){setNotice('Manual sync failed: '+(e.message||'Please try again.'));}finally{setSyncTriggering(false)}};
- useEffect(()=>{load();const timer=setInterval(()=>{if(document.visibilityState==='visible')load()},5*60*1000);return()=>clearInterval(timer)},[]);useEffect(()=>{if(isAdmin&&['Problems','Progress & Recommendations'].includes(tab)&&!problemsLoaded)loadProblems()},[tab,problemsLoaded,isAdmin]);useEffect(()=>{writeStorage('arena-theme',theme)},[theme]);useEffect(()=>{if(tab==='Install app'&&'serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{})},[tab]);useEffect(()=>{const handler=e=>{e.preventDefault();setInstallPrompt(e);setInstallState('available')};window.addEventListener('beforeinstallprompt',handler);const installed=()=>{setInstallPrompt(null);setInstallState('installed')};window.addEventListener('appinstalled',installed);if(window.matchMedia('(display-mode: standalone)').matches)setInstallState('installed');return()=>{window.removeEventListener('beforeinstallprompt',handler);window.removeEventListener('appinstalled',installed)}},[]);useEffect(()=>{setVisibleCount(10)},[platform,division,query,tab,sortOrder]);
- useEffect(()=>{writeStorage('arena-solved',JSON.stringify(solved))},[solved]);useEffect(()=>{writeStorage('arena-solved-at',JSON.stringify(solvedAt))},[solvedAt]);
- useEffect(()=>{writeStorage('arena-saved',JSON.stringify(saved))},[saved]);
- useEffect(()=>{writeStorage('arena-completed-contests',JSON.stringify(completed))},[completed]);
- const toggleCompleted=id=>setCompleted(items=>items.includes(id)?items.filter(x=>x!==id):[...items,id]);
- const normalizedQuery=query.trim().toLowerCase().replace(/[-_]+/g,' ').replace(/\s+/g,' ');
- const deferredContestQuery=useDeferredValue(normalizedQuery);
- const deferredProblemQuery=useDeferredValue(normalizedQuery);
- const filtered=useMemo(()=>contests.filter(c=>(platform==='All platforms'||c.platform===platform)&&(division==='All divisions'||(c.division||'').toLowerCase()===(division==='Div. 1 + Div. 2'?'div. 1 + div. 2':division).toLowerCase())&&((c.name||'').toLowerCase().includes(deferredContestQuery)||(c.platform||'').toLowerCase().includes(deferredContestQuery))).sort((a,b)=>sortOrder==='desc'?(b.startTimeSeconds||0)-(a.startTimeSeconds||0):(a.startTimeSeconds||0)-(b.startTimeSeconds||0)),[contests,platform,division,deferredContestQuery,sortOrder]);
- const past=useMemo(()=>filtered.filter(c=>c.phase!=='BEFORE'),[filtered]);
- const upcoming=useMemo(()=>filtered.filter(c=>c.phase==='BEFORE'),[filtered]);
- const platformCounts=useMemo(()=>contests.reduce((counts,c)=>{counts[c.platform]=(counts[c.platform]||0)+1;return counts;},{Codeforces:0,CodeChef:0,LeetCode:0}),[contests]);
- const solvedSet=useMemo(()=>new Set(solved),[solved]);
- const completedSet=useMemo(()=>new Set(completed),[completed]);
- const savedSet=useMemo(()=>new Set(saved),[saved]);
- const platformCount=p=>p==='All platforms'?contests.length:(platformCounts[p]||0);
- const toggle=(id)=>{const alreadySolved=solvedSet.has(id);setSolved(alreadySolved?solved.filter(x=>x!==id):[...solved,id]);setSolvedAt(current=>{const next={...current};if(alreadySolved)delete next[id];else next[id]=Date.now();return next})};
- const fmt=t=>t?new Date(t*1000).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'}):'Date unavailable';
- const link=c=>c.url||'#';
- const divisionLabel=c=>c.division|| (c.platform==='Codeforces'?'Unclassified':'—');
- const problemIndexes=useMemo(()=>{const searchIndex=[],byContest=new Map(),topicSet=new Set();for(const p of problems){const tags=Array.isArray(p.tags)?p.tags:[],normalizedTags=tags.map(t=>String(t).toLowerCase()),searchText=[p.name||'',...tags,p.platform||'',p.difficulty||''].join(' ').toLowerCase().replace(/[-_]+/g,' ').replace(/\s+/g,' ');searchIndex.push({...p,_searchText:searchText});for(const tag of normalizedTags)topicSet.add(tag);const key=String(p.contestId);if(!byContest.has(key))byContest.set(key,[]);byContest.get(key).push(p)}return{searchIndex,byContest,topics:[...topicSet]}},[problems]);
-  const problemSearchIndex=problemIndexes.searchIndex;
-  const problemRows=useMemo(()=>{if(tab!=='Problems')return [];return problemSearchIndex.filter(p=>(platform==='All platforms'||p.platform===platform)&&(!deferredProblemQuery||p._searchText.includes(deferredProblemQuery)))},[tab,problemSearchIndex,platform,deferredProblemQuery]);
-  const coreTopics=['Arrays','Strings','Hashing','Two Pointers','Sliding Window','Prefix Sum','Suffix Sum','Fast & Slow Pointers','Binary Search','Sorting','Greedy','DP','Dynamic Programming','Recursion','Backtracking','Bit Manipulation','Stacks','Monotonic Stack','Queues','Deque','Linked Lists','Trees','Binary Trees','Binary Search Trees','Heaps / Priority Queue','Tries','Graphs','BFS','DFS','Topological Sort','Union Find / DSU','Shortest Path','Minimum Spanning Tree','Intervals','Matrix','Math','Number Theory','Combinatorics','Geometry','Disjoint Set','Segment Tree','Fenwick Tree / BIT','Divide and Conquer','Memoization','Tabulation'];
-  const topicPool=useMemo(()=>{const candidates=[...coreTopics,...problemIndexes.topics.map(t=>t.replace(/[-_]/g,' ').split(' ').map(w=>w?w[0].toUpperCase()+w.slice(1):'').join(' '))];return [...new Map(candidates.map(label=>[label.toLowerCase(),label])).values()]},[problemIndexes]);
-  const topicSuggestions=useMemo(()=>{if(tab!=='Problems'||!normalizedQuery)return [];return topicPool.filter(label=>label.toLowerCase().includes(normalizedQuery)).sort((x,y)=>{const ax=x.toLowerCase(),by=y.toLowerCase();return (ax.startsWith(normalizedQuery)?0:1)-(by.startsWith(normalizedQuery)?0:1)||ax.localeCompare(by)})},[tab,normalizedQuery,topicPool]);
-  const contestId=c=>String(c.id||c.url);
-  const contestProblems=c=>problemIndexes.byContest.get(String(c.id))||[];
-  const newCount=useMemo(()=>contests.reduce((n,c)=>n+(c.phase==='BEFORE'?1:0),0),[contests]);
- const dismissNotification=id=>setDismissedNotifications(items=>{const next=items.includes(String(id))?items:[...items,String(id)];writeStorage('arena-dismissed-notifications',JSON.stringify(next));return next});
- const clearNotifications=()=>{const ids=[...(health?.runs||[]).map(run=>String(run.id)),...recentAdded.map(item=>'contest-'+item.id)];if(health?.error)ids.push('health-error');setDismissedNotifications(items=>{const next=[...new Set([...items,...ids])];writeStorage('arena-dismissed-notifications',JSON.stringify(next));return next})};
- const requestNotifications=async()=>{if(!('Notification'in window)){setNotice('This browser does not support desktop notifications.');return}try{const permission=await Notification.requestPermission();setNotice(permission==='granted'?'Browser notifications are allowed. Alerts appear while this website is open.':permission==='denied'?'Notifications are blocked. Change this site permission in your browser settings.':'Notification permission was not granted.')}catch{setNotice('Could not request notification permission in this browser.')}};
- const nav=['Past contests','Problems','Upcoming',...(isAdmin?['Completed contests','Bookmarked']:[]),'Progress & Recommendations','Install app','Sync health'];const navIcons={'Past contests':<Layers/>,'Problems':<Code2/>,'Upcoming':<CalendarDays/>,'Completed contests':<CheckCircle2/>,'Bookmarked':<Bookmark/>,'Progress & Recommendations':<Activity/>,'Install app':<Smartphone/>,'Sync health':<ShieldCheck/>};
- const shown=useMemo(()=>tab==='Upcoming'?upcoming:tab==='Completed contests'?filtered.filter(c=>completedSet.has(contestId(c))):tab==='Bookmarked'?filtered.filter(c=>savedSet.has(contestId(c))):past,[tab,upcoming,filtered,completedSet,savedSet,past]);
- return <div className={'app '+(theme==='dark'?'theme-dark':'')}><aside className={'sidebar '+(mobile?'open ':'')+(sidebarCollapsed?'collapsed':'')}><div className="brand"><div className="brandmark"><Trophy size={21}/></div><div><b>Contest Arena</b><small>DSA COMMAND CENTER</small></div><button className="mobile-close" onClick={()=>setMobile(false)}><X/></button></div><div className="side-label">WORKSPACE</div>{nav.map((n,i)=><button key={n} className={'nav '+(tab===n?'active':'')} onClick={()=>{changeTab(n);setMobile(false)}}>{navIcons[n]}<span>{n}</span>{n==='Upcoming'&&<em>{newCount}</em>}{n==='Completed contests'&&<em>{completed.length}</em>}{n==='Notifications'&&recentAdded.filter(item=>!dismissedNotifications.includes('contest-'+item.id)).length>0&&<em>{recentAdded.filter(item=>!dismissedNotifications.includes('contest-'+item.id)).length}</em>}</button>)}<div className="side-label platform-label">PLATFORMS</div>{PLATFORMS.slice(1).map((p,i)=><button key={p} type="button" className={'platform-link '+(platform===p&&tab==='Past contests'?'active':'')} aria-current={platform===p&&tab==='Past contests'?'page':undefined} onClick={()=>{setPlatform(p);setDivision('All divisions');setQuery('');setTab('Past contests');setVisibleCount(10);setMobile(false)}}><i className={'dot dot'+i}></i><span className="platform-name">{p}</span><span className="platform-count">{platformCount(p)}</span></button>)}<div className="sidebar-bottom"><div className="goal-card"><Target size={18}/><b>Consistency wins.</b><p>Stay consistent. Review, learn, improve.</p></div><small>DSA CONTEST ARENA · v1.0</small></div></aside>
- <main className="main"><header className="topbar"><button className="hamb" onClick={()=>{if(window.innerWidth<=820)setMobile(true);else setSidebarCollapsed(v=>!v)}} aria-label={sidebarCollapsed?'Expand workspace sidebar':'Collapse workspace sidebar'} aria-expanded={!sidebarCollapsed}><Menu/></button><div className="crumb">Workspace <span>/</span> <button className={tab==='Past contests'?'active':''} onClick={()=>changeTab('Past contests')}>Past contests</button> <button className={tab==='Problems'?'active':''} onClick={()=>changeTab('Problems')}>Problems</button>{tab!=='Past contests'&&tab!=='Problems'&&<><span>/</span> <b>{tab}</b></>}</div><div className="top-actions"><button className="icon-btn theme-toggle" title={theme==='dark'?'Switch to light mode':'Switch to dark mode'} aria-label="Toggle theme" onClick={()=>setTheme(t=>t==='dark'?'light':'dark')}>{theme==='dark'?<Sun size={18}/>:<Moon size={18}/>}</button>{isAdmin&&<button className="icon-btn" title="Notifications" aria-label="Admin notifications" onClick={()=>{setNotificationsOpen(v=>!v);checkHealth()}}><Bell size={18}/>{(health?.error||(health?.status&&health.status!=='completed'))&&<i className="notification-dot"/>}</button>}<button className="refresh" disabled={refreshing} aria-live="polite" onClick={refreshCurrentView}><RefreshCw size={15} className={refreshing?"spin":""}/> {refreshing?"Refreshing…":"Refresh feed"}</button>{isAdmin&&<button className="run-sync" disabled={syncTriggering} onClick={runManualSync}><RefreshCw size={14} className={syncTriggering?"spin":""}/>{syncTriggering?"Queueing…":"Run sync"}</button>}<button className="admin-access" onClick={()=>isAdmin?signOut():setLoginOpen(true)}>{isAdmin?'Admin · Sign out':'Admin login'}</button><div className="avatar">P</div></div></header>
- {isAdmin&&notificationsOpen&&<div className="notification-panel"><div className="notification-panel-head"><b>Notifications & system health</b><button onClick={()=>setNotificationsOpen(false)}>×</button></div><p className="notification-hint">Daily contest sync, GitHub Actions failures and new contest alerts</p><div className="notification-permission">{'Notification'in window?(Notification.permission==='granted'?'Browser alerts are allowed':Notification.permission==='denied'?'Browser alerts are blocked in browser settings':'Browser alerts are not enabled'):'Browser alerts are not supported'}</div>{recentAdded.filter(item=>!dismissedNotifications.includes('contest-'+item.id)).length>0&&<div className="notification-section-label">NEW CONTESTS ADDED</div>}{recentAdded.filter(item=>!dismissedNotifications.includes('contest-'+item.id)).map(item=><div className="notification-item new-contest" key={'contest-'+item.id}><div className="notification-item-title"><b>{item.platform} · {item.name}</b><button className="notification-delete" aria-label="Dismiss contest notification" title="Dismiss" onClick={()=>dismissNotification('contest-'+item.id)}>×</button></div><span>{item.startTimeSeconds?new Date(item.startTimeSeconds*1000).toLocaleString():'Date not available'} · Detected {new Date(item.detectedAt).toLocaleString()}</span>{item.url&&<a href={item.url} target="_blank" rel="noreferrer">Open contest ↗</a>}</div>)}{health?.error?(!dismissedNotifications.includes('health-error')&&<div className="notification-item warning"><div className="notification-item-title"><b>Unable to check GitHub</b><button className="notification-delete" aria-label="Dismiss notification" title="Dismiss" onClick={()=>dismissNotification('health-error')}>×</button></div><span>{health.error}</span></div>):health?.runs?.filter(run=>!dismissedNotifications.includes(String(run.id))).map(run=><div className="notification-item" key={run.id}><div className="notification-item-title"><b>{run.event==='workflow_dispatch'?'Manual sync ':run.event==='schedule'?'Scheduled sync ':'Push-triggered sync '}{run.status==='in_progress'?'running':run.conclusion==='success'?'successful':run.conclusion==='failure'?'failed':run.status}</b><button className="notification-delete" aria-label="Dismiss notification" title="Dismiss" onClick={()=>dismissNotification(run.id)}>×</button></div><span>{run.event==='workflow_dispatch'?'Triggered manually':run.event==='schedule'?'Triggered by daily schedule':'Triggered by repository update'}{run.actor?' by '+run.actor:''} · {new Date(run.created_at).toLocaleString()} · {run.head_commit}</span><a href={run.html_url} target="_blank" rel="noreferrer">View run details ↗</a></div>)}{!health?.error&&!(health?.runs||[]).some(run=>!dismissedNotifications.includes(String(run.id)))&&!recentAdded.some(item=>!dismissedNotifications.includes('contest-'+item.id))&&<div className="notification-empty">You're all caught up. No notifications to show.</div>}<div className="notification-panel-actions"><button className="notification-enable" onClick={requestNotifications}>{'Notification'in window&&Notification.permission==='granted'?'Notifications allowed':'Allow notifications'}</button><button className="notification-refresh" onClick={checkHealth}>Check now</button></div><button className="notification-clear-all" onClick={clearNotifications}>Clear all notifications</button></div>}<section className="content">
- {['Progress & Recommendations','Install app','Sync health'].includes(tab)&&<div className="feature-page"><div className="feature-page-head"><div><div className="eyebrow">WORKSPACE / PERSONAL TOOLS</div><h1>{tab}</h1><p>{tab==='Progress & Recommendations'?'Track your practice, understand weaker topics and find your next problem.':tab==='Install app'?'Install Contest Arena as an app for quick access.':'Check dataset freshness and platform sync status.'}</p></div></div>
- {tab==='Progress & Recommendations'&&<>{!isAdmin?<div className="feature-card">Sign in as admin to view your private progress and personalised recommendations.</div>:problemsLoading&&!problemsLoaded?<div className="feature-card"><RefreshCw className="spin"/> Loading problem catalogue only for this section…</div>:problemError&&!problemsLoaded?<div className="feature-card">{problemError}<button className="refresh" onClick={()=>loadProblems({force:true})}>Retry</button></div>:<><div className="feature-card"><div className="feature-card-title">SOLVED PROBLEMS</div><div className="feature-big">{solved.length}</div><p>Your existing solved marks are preserved. Weekly activity tracks new completions.</p></div><ProgressPanel solved={solved} solvedAt={solvedAt} problems={problems} onLoadProblems={()=>loadProblems({force:true})} problemsLoading={problemsLoading}/><RecommendationWorkspace problems={problems} solved={solved} onLoad={()=>loadProblems({force:true})} loading={problemsLoading}/></>}</>}
- {tab==='Install app'&&<div className="feature-card"><div className="feature-card-title">INSTALLABLE WEB APP</div><b>{installState==='installed'?'Already installed':installState==='available'?'Ready to install':'Install availability'}</b><p>Install the lightweight dashboard for app-like access. Contest feed loads as usual; problem data remains on demand.</p><div className="feature-actions">{installPrompt?<button className="progress-action" onClick={async()=>{installPrompt.prompt();const choice=await installPrompt.userChoice;setInstallPrompt(null);setInstallState(choice.outcome==='accepted'?'installed':'dismissed')}}><Download size={14}/> Install Contest Arena</button>:<span className="feature-muted">{installState==='installed'?'You can open it from your apps.':'If no install prompt appears, use Chrome menu → Cast, save and share → Install page as app (or Create shortcut).'}</span>}</div></div>}
- {tab==='Sync health'&&<div className="feature-card"><div className="sync-monitor-main"><span className="feature-card-title">DATASET HEALTH</span><b className={sourceErrors.length?'sync-degraded':lastSync&&Date.now()-new Date(lastSync).getTime()<36*60*60*1000?'sync-healthy':'sync-stale'}>{sourceErrors.length?'Needs attention':lastSync&&Date.now()-new Date(lastSync).getTime()<36*60*60*1000?'Healthy':lastSync?'Stale':'Waiting for first sync'}</b><small>{lastSync?'Last dataset update · '+new Date(lastSync).toLocaleString():'No successful dataset timestamp yet'}</small></div><div className="sync-platform-counts">{['Codeforces','CodeChef','LeetCode'].map(name=><span key={name}><b>{platformCounts[name]||0}</b><small>{name}</small></span>)}</div><div className="feature-actions"><button className="progress-action" disabled={refreshing} onClick={()=>load({force:true})}>Refresh contest data</button><button className="progress-action" onClick={checkHealth}>Check GitHub workflow</button></div>{health?.error&&<p>{health.error}</p>}{(health?.runs||[]).slice(0,5).map(run=><div className="feature-list-row" key={run.id}><span><b>{run.status==='in_progress'?'Running':run.conclusion||run.status}</b><small>{new Date(run.created_at).toLocaleString()}</small></span><a href={run.html_url} target="_blank" rel="noreferrer">Details ↗</a></div>)}</div>}
- </div>}
- {['Past contests','Problems','Upcoming','Completed contests','Bookmarked'].includes(tab)&&<>
-<div className="welcome"><div><div className="welcome-eyebrow-row"><div className="eyebrow">PRAKASH DAILY PRACTICE SPACE</div>{isAdmin&&<div className="mini-progress" title="Completed contests / total contests"><Check size={11}/><b>{contests.filter(c=>completedSet.has(contestId(c))).length}</b><span>/ {contests.length}</span></div>}{(isAdmin&&recentAdded[0]||contests[0])&&<span className="latest-added-chip" title={(recentAdded[0]?"Latest newly detected contest: ":"Latest contest in feed: ")+(recentAdded[0]||contests[0]).name}><span>{recentAdded[0]?"Latest added:":"Latest contest:"}</span> <b>{(recentAdded[0]||contests[0]).name}</b></span>}</div><h1>Conquer contests.<br/><span>Master problem solving.</span></h1><p>Contests from 1 Aug 2026 · Codeforces, CodeChef and LeetCode.</p><div className="welcome-metrics"><span><Trophy size={13}/><b>{contests.length.toLocaleString()}</b><small>Contests in feed</small></span>{isAdmin&&<><i/><span><CheckCircle2 size={13}/><b>{solved.length}</b><small>Solved</small></span><i/><span><Bookmark size={13}/><b>{saved.length}</b><small>Saved</small></span></>}<i/><span><Clock3 size={13}/><b className="sync-value" title={lastSync?new Date(lastSync).toLocaleString():''}>{lastSync?new Date(lastSync).toLocaleString(undefined,{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):'—'}</b><small>Last sync</small></span></div></div><div className="welcome-art"><div className="art-ring"><Trophy size={42}/></div><span className="art-tag">PRACTICE<br/>WITH PURPOSE</span></div></div>
+    return value;
+  } catch {
+    return fallback;
+  }
+};
 
- 
- 
- <div className="section-head"><div><h2>Contest archive</h2><p>Explore historical rounds and keep your practice structured.</p></div><div className="sync-status"><span className="pulse"></span> Daily sync enabled</div></div>
- <div className="tabs">{nav.filter(n=>['Past contests','Upcoming','Completed contests','Problems','Bookmarked'].includes(n)).map(n=><button key={n} className={tab===n?'selected':''} onClick={()=>changeTab(n)}>{n}</button>)}</div>
- <div className="filters"><div className="search search-with-suggestions"><Search size={17}/><input placeholder="Search contests or problems..." value={query} onChange={e=>setQuery(e.target.value)} autoComplete="off"/><kbd>⌘ K</kbd>{tab==='Problems'&&topicSuggestions.length>0&&<div className="topic-suggestions" role="listbox" aria-label="Topic suggestions">{topicSuggestions.map(topic=><button type="button" role="option" key={topic} onClick={()=>{setQuery(topic);setVisibleCount(50)}}><span>{topic}</span><small>Topic</small></button>)}</div>}</div><label className="select-wrap"><Filter size={15}/><select value={platform} onChange={e=>setPlatform(e.target.value)}>{PLATFORMS.map(p=><option>{p}</option>)}</select><ChevronDown size={14}/></label><label className="select-wrap"><select value={division} onChange={e=>setDivision(e.target.value)}>{DIVS.map(d=><option>{d}</option>)}</select><ChevronDown size={14}/></label><label className="select-wrap sort-wrap"><select aria-label="Sort contests" value={sortOrder} onChange={e=>setSortOrder(e.target.value)}><option value="desc">Newest first</option><option value="asc">Oldest first</option></select><ChevronDown size={14}/></label></div>
- <div className="quick-platforms" aria-label="Quick platform filters">{PLATFORMS.slice(1).map(p=><button type="button" key={p} className={platform===p?'quick-platform active':'quick-platform'} aria-pressed={platform===p} onClick={()=>setPlatform(current=>current===p?'All platforms':p)}>{p}</button>)}</div>
- 
+const writeStorage = (key, value) => {
+  try {
+    localStorage.setItem(key, value);
+  } catch {}
+};
 
-{notice&&<div className="notice">{notice}<button onClick={()=>setNotice('')}>Dismiss</button></div>}{!isAdmin&&<div className="viewer-note">View-only mode · Admin access enables personal tracking.</div>}{loginOpen&&<div className="login-backdrop" onClick={()=>setLoginOpen(false)}><form className="login-panel" onSubmit={signIn} onClick={e=>e.stopPropagation()}><button type="button" className="login-close" onClick={()=>setLoginOpen(false)}>×</button><div className="eyebrow">PRIVATE ADMIN ACCESS</div><h2>Welcome back</h2><p>Sign in to edit your personal practice tracker.</p><label>Email<input type="email" autoComplete="username" value={loginEmail} onChange={e=>setLoginEmail(e.target.value)} required /></label><label>Password<input type="password" autoComplete="current-password" value={loginPassword} onChange={e=>setLoginPassword(e.target.value)} required /></label>{loginError&&<div className="login-error">{loginError}</div>}<button className="login-submit" disabled={loginBusy}>{loginBusy?'Signing in…':'Sign in'}</button></form></div>}{sourceErrors.length>0&&<div className="notice">Some platform feeds are temporarily unavailable: {sourceErrors.join(' · ')}. Available contest data is still shown.</div>}
- {tab==='Problems'?<>{problemsLoading&&!problemsLoaded?<div className="empty"><RefreshCw className="spin"/><b>Loading problem library…</b><p>Fetching the searchable catalogue once and reusing it for future searches.</p></div>:problemError&&!problemsLoaded?<div className="empty"><b>Problem library unavailable</b><p>{problemError}</p><button className="refresh" onClick={()=>loadProblems({force:true})}>Retry problem library</button></div>:<><div className="results-line">{Math.min(problemRows.length,visibleCount)} of {problemRows.length} problems <span>Problem status is saved in this browser</span></div><div className="problem-list">{problemRows.slice(0,visibleCount).map(p=><div className="problem-row" key={p.id}><div className="problem-main"><span className="problem-platform">{p.platform}</span><b>{p.name}</b><small>{(p.tags||[]).slice(0,4).join(' · ')}</small></div><span className="rating">{p.rating||p.difficulty||'—'}</span>{isAdmin&&<button className={'solve-btn '+(solvedSet.has(p.id)?'done':'')} onClick={()=>toggle(p.id)}>{solvedSet.has(p.id)?'Solved':'Mark solved'}</button>}<a href={p.url} target="_blank" rel="noreferrer" className="open-link">Open <ArrowUpRight size={14}/></a></div>)}</div>{problemRows.length>visibleCount&&<div className="load-more-wrap"><button className="refresh load-more" onClick={()=>setVisibleCount(n=>n+50)}>Load 50 more ({problemRows.length-visibleCount} remaining)</button></div>}</>}</>:<><div className="results-line">{shown.length} contests found <span>Sorted by {sortOrder==='desc'?'newest first':'oldest first'}</span></div>{loading?<div className="empty"><RefreshCw className="spin"/><b>Loading contest archive…</b></div>:shown.length===0?<div className="empty"><Trophy size={30}/><b>No contests in this view yet</b><p>The daily sync imports available contest metadata. Try another platform or check back after the first sync.</p><button className="refresh" onClick={()=>load({force:true,withProblems:tab==='Problems'})}>Retry feed</button></div>:<div className="contest-grid">{shown.slice(0,visibleCount).map(c=>{const id=contestId(c);const cps=contestProblems(c);return <article className="contest-card" key={id}><div className="card-top"><span className={'platform-pill '+c.platform.toLowerCase()}>{c.platform}</span><div className="card-actions">{isAdmin&&<button type="button" className={'complete-mark '+(completed.includes(id)?'done':'')} title={completed.includes(id)?'Completed — tap to undo':'Mark contest as completed'} aria-label={completed.includes(id)?'Mark contest as not completed':'Mark contest as completed'} aria-pressed={completed.includes(id)} onClick={()=>toggleCompleted(id)}><Check size={15} strokeWidth={2.8}/></button>} {isAdmin&&<button type="button" className={'bookmark '+(saved.includes(id)?'marked':'')} title={saved.includes(id)?'Remove bookmark':'Bookmark contest'} aria-label={saved.includes(id)?'Remove bookmark':'Bookmark contest'} onClick={()=>setSaved(s=>s.includes(id)?s.filter(x=>x!==id):[...s,id])}><Bookmark size={17} fill={saved.includes(id)?'currentColor':'none'}/></button>}</div></div><h3>{c.name}</h3><div className="meta"><span><CalendarDays size={14}/>{fmt(c.startTimeSeconds)}</span><span className="division">{divisionLabel(c)}</span></div><div className="card-footer"><span>{cps.length?cps.length+' indexed problems':c.problemCount?c.problemCount+' problems':'Problem list on platform'}</span><div className="contest-card-links"><a href={link(c)} target="_blank" rel="noreferrer">{tab==='Upcoming'?'Contest details':'View contest'} <ExternalLink size={14}/></a></div></div></article>})}</div>}{shown.length>visibleCount&&<div className="load-more-wrap"><button className="refresh load-more" onClick={()=>setVisibleCount(n=>n+10)}>Load 10 more ({shown.length-visibleCount} remaining)</button></div>}</>}
- </> }<footer><span>Built for focused practice.</span><span className="footer-credit"><span className="footer-brandmark"><Trophy size={14}/></span><span>Designed &amp; developed by Prakash Chakali.</span></span></footer></section></main></div>
+function ProgressPanel({ solved, solvedAt, problems, onLoadProblems, problemsLoading }) {
+  const solvedSet = useMemo(() => new Set(solved), [solved]);
+  const activity = useMemo(() => {
+    const counts = new Map();
+    const now = new Date();
+    for (const stamp of Object.values(solvedAt || {})) {
+      const d = new Date(stamp);
+      if (Number.isNaN(d.getTime())) continue;
+      const key = [d.getFullYear(), d.getMonth(), d.getDate()].join('-');
+      counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    return Array.from({ length: 7 }, (_, i) => {
+      const d = new Date(now);
+      d.setHours(0, 0, 0, 0);
+      d.setDate(d.getDate() - (6 - i));
+      const key = [d.getFullYear(), d.getMonth(), d.getDate()].join('-');
+      return { label: d.toLocaleDateString(undefined, { weekday: 'short' }), count: counts.get(key) || 0 };
+    });
+  }, [solvedAt]);
+
+  const topics = useMemo(() => {
+    const map = new Map();
+    for (const p of problems) {
+      for (const raw of Array.isArray(p.tags) ? p.tags : []) {
+        const tag = String(raw).trim();
+        if (!tag) continue;
+        const key = tag.toLowerCase();
+        const row = map.get(key) || { name: tag, total: 0, done: 0 };
+        row.total++;
+        if (solvedSet.has(p.id)) row.done++;
+        map.set(key, row);
+      }
+    }
+    return [...map.values()]
+      .filter((x) => x.total >= 4)
+      .map((x) => ({ ...x, ratio: x.done / x.total }))
+      .sort((a, b) => a.ratio - b.ratio || b.total - a.total)
+      .slice(0, 4);
+  }, [problems, solvedSet]);
+
+  const recommendations = useMemo(() => {
+    if (!problems.length) return [];
+    const ratios = new Map(topics.map((t) => [t.name.toLowerCase(), t.ratio]));
+    return problems
+      .filter((p) => !solvedSet.has(p.id) && Array.isArray(p.tags) && p.tags.length)
+      .map((p) => ({
+        ...p,
+        _focus: p.tags.reduce((best, t) => Math.max(best, 1 - (ratios.get(String(t).toLowerCase()) ?? 0.5)), 0),
+      }))
+      .sort((a, b) => b._focus - a._focus)
+      .slice(0, 5);
+  }, [problems, solvedSet, topics]);
+
+  const maxActivity = Math.max(1, ...activity.map((d) => d.count));
+  const weeklyTotal = activity.reduce((sum, d) => sum + d.count, 0);
+  const activeDays = activity.filter((d) => d.count > 0).length;
+
+  return (
+    <section className="progress-panel">
+      <div className="progress-heading">
+        <div>
+          <div className="eyebrow">YOUR PERSONAL ANALYTICS</div>
+          <h2>Practice progress</h2>
+          <p>Small, consistent sessions add up. Your marks stay private in this browser.</p>
+        </div>
+        <button className="progress-action" onClick={onLoadProblems} disabled={problemsLoading}>
+          {problemsLoading ? 'Loading library…' : problems.length ? 'Refresh recommendations' : 'Generate recommendations'}
+        </button>
+      </div>
+      <div className="progress-grid">
+        <div className="progress-card activity-card">
+          <div className="progress-card-label">LAST 7 DAYS</div>
+          <div className="progress-number">
+            {weeklyTotal}
+            <small> problems solved</small>
+          </div>
+          <div className="activity-bars">
+            {activity.map((d, i) => (
+              <div className="activity-day" key={d.label + i}>
+                <div className="activity-track">
+                  <span style={{ height: (d.count ? Math.max(8, (d.count / maxActivity) * 48) : 4) + 'px' }} />
+                </div>
+                <small>{d.label}</small>
+              </div>
+            ))}
+          </div>
+          <div className="progress-foot">
+            {activeDays} active {activeDays === 1 ? 'day' : 'days'} this week · New marks are timestamped
+          </div>
+        </div>
+        <div className="progress-card">
+          <div className="progress-card-label">TOPICS TO STRENGTHEN</div>
+          {!problems.length ? (
+            <div className="progress-placeholder">Load the problem library to see topic coverage.</div>
+          ) : topics.length ? (
+            topics.slice(0, 3).map((t) => (
+              <div className="topic-progress" key={t.name}>
+                <div>
+                  <b>{t.name}</b>
+                  <span>
+                    {t.done}/{t.total}
+                  </span>
+                </div>
+                <div className="topic-track">
+                  <span style={{ width: Math.round(t.ratio * 100) + '%' }} />
+                </div>
+              </div>
+            ))
+          ) : (
+            <div className="progress-placeholder">Topic tags are not available for enough problems yet.</div>
+          )}
+        </div>
+        <div className="progress-card">
+          <div className="progress-card-label">RECOMMENDED NEXT</div>
+          {!problems.length ? (
+            <div className="progress-placeholder">Generate recommendations using your least-practised topics.</div>
+          ) : recommendations.length ? (
+            recommendations.slice(0, 4).map((p) => (
+              <a className="recommendation" key={p.id} href={p.url} target="_blank" rel="noreferrer">
+                <span>
+                  <b>{p.name}</b>
+                  <small>
+                    {p.platform} · {(p.tags || []).slice(0, 2).join(' · ') || 'Practice'}
+                  </small>
+                </span>
+                <span className="recommendation-arrow">↗</span>
+              </a>
+            ))
+          ) : (
+            <div className="progress-placeholder">Great work — no tagged recommendations are available right now.</div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
 }
-export default App;
+
+function RecommendationWorkspace({ problems, solved, onLoad, loading }) {
+  const solvedSet = useMemo(() => new Set(solved), [solved]);
+  const data = useMemo(() => {
+    const topicStats = new Map();
+    for (const p of problems) {
+      for (const tag of Array.isArray(p.tags) ? p.tags : []) {
+        const key = String(tag).toLowerCase();
+        const row = topicStats.get(key) || { name: String(tag), total: 0, done: 0 };
+        row.total++;
+        if (solvedSet.has(p.id)) row.done++;
+        topicStats.set(key, row);
+      }
+    }
+    const weak = [...topicStats.values()]
+      .filter((t) => t.total >= 3)
+      .sort((a, b) => a.done / a.total - b.done / b.total || b.total - a.total)
+      .slice(0, 5);
+    const weakness = new Map(weak.map((t) => [t.name.toLowerCase(), 1 - t.done / t.total]));
+    const picks = problems
+      .filter((p) => !solvedSet.has(p.id) && Array.isArray(p.tags) && p.tags.length)
+      .map((p) => ({
+        ...p,
+        score: Math.max(...p.tags.map((t) => weakness.get(String(t).toLowerCase()) ?? 0.15)),
+      }))
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 12);
+    return { weak, picks };
+  }, [problems, solvedSet]);
+
+  if (!problems.length) {
+    return (
+      <div className="feature-card">
+        <p>The problem catalogue has not been loaded yet.</p>
+        <button className="progress-action" onClick={onLoad} disabled={loading}>
+          {loading ? 'Loading…' : 'Load recommendations'}
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="recommendation-workspace">
+      <div className="feature-card">
+        <div className="feature-card-title">TOPICS TO PRACTISE MORE</div>
+        {data.weak.length ? (
+          data.weak.map((t) => (
+            <div className="topic-progress" key={t.name}>
+              <div>
+                <b>{t.name}</b>
+                <span>
+                  {t.done}/{t.total} solved
+                </span>
+              </div>
+              <div className="topic-track">
+                <span style={{ width: Math.round((t.done / t.total) * 100) + '%' }} />
+              </div>
+            </div>
+          ))
+        ) : (
+          <p>Mark more problems solved to build topic-specific recommendations.</p>
+        )}
+      </div>
+      <div className="feature-card">
+        <div className="feature-card-title">SUGGESTED NEXT PROBLEMS</div>
+        {data.picks.length ? (
+          data.picks.map((p) => (
+            <div className="feature-list-row" key={p.id}>
+              <span>
+                <b>{p.name}</b>
+                <small>
+                  {p.platform} · {(p.tags || []).slice(0, 3).join(' · ')}
+                </small>
+              </span>
+              <a href={p.url} target="_blank" rel="noreferrer">
+                Solve ↗
+              </a>
+            </div>
+          ))
+        ) : (
+          <p>No tagged unsolved problems are available.</p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default function App() {
+  const [contests, setContests] = useState([]);
+  const [problems, setProblems] = useState([]);
+  const [sourceErrors, setSourceErrors] = useState([]);
+  const [platform, setPlatform] = useState('All platforms');
+  const [division, setDivision] = useState('All divisions');
+  const [query, setQuery] = useState('');
+  const [sortOrder, setSortOrder] = useState('desc');
+  const [tab, setTab] = useState('Overview');
+  const [solved, setSolved] = useState(() => readStorage('arena-solved', []));
+  const [solvedAt, setSolvedAt] = useState(() => readStorage('arena-solved-at', {}));
+  const [saved, setSaved] = useState(() => readStorage('arena-saved', []));
+  const [completed, setCompleted] = useState(() => readStorage('arena-completed-contests', []));
+  const [lastSync, setLastSync] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [refreshing, setRefreshing] = useState(false);
+  const [problemsLoaded, setProblemsLoaded] = useState(false);
+  const [problemsLoading, setProblemsLoading] = useState(false);
+  const [problemError, setProblemError] = useState('');
+  const [visibleCount, setVisibleCount] = useState(10);
+  const [notice, setNotice] = useState('');
+  const [toasts, setToasts] = useState([]);
+  const [mobile, setMobile] = useState(false);
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [user, setUser] = useState(null);
+  const [authBusy, setAuthBusy] = useState(false);
+  const [cloudSyncing, setCloudSyncing] = useState(false);
+  const cloudLoadedUid = useRef(null);
+  const [loginOpen, setLoginOpen] = useState(false);
+  const [loginEmail, setLoginEmail] = useState('');
+  const [loginPassword, setLoginPassword] = useState('');
+  const [loginError, setLoginError] = useState('');
+  const [loginBusy, setLoginBusy] = useState(false);
+  const [health, setHealth] = useState(null);
+  const [syncTriggering, setSyncTriggering] = useState(false);
+  const [notificationsOpen, setNotificationsOpen] = useState(false);
+  const [dismissedNotifications, setDismissedNotifications] = useState(() =>
+    readStorage('arena-dismissed-notifications', [])
+  );
+  const [recentAdded, setRecentAdded] = useState(() => readStorage('arena-recent-added-contests', []));
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem('arena-theme') === 'dark' ? 'dark' : 'light';
+    } catch {
+      return 'light';
+    }
+  });
+  const [cmdkOpen, setCmdkOpen] = useState(false);
+  const [jumpTopic, setJumpTopic] = useState(null);
+  const [installPrompt, setInstallPrompt] = useState(null);
+  const [installState, setInstallState] = useState('checking');
+
+  const contestRequest = useRef(null);
+  const problemRequest = useRef(null);
+  const healthRequest = useRef(false);
+  const searchInputRef = useRef(null);
+
+  const pushToast = useCallback((message, type = 'info') => {
+    const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+    setToasts((prev) => [...prev.slice(-2), { id, message, type }]);
+    setTimeout(() => {
+      setToasts((prev) => prev.filter((t) => t.id !== id));
+    }, 2800);
+  }, []);
+
+  const dismissToast = useCallback((id) => {
+    setToasts((prev) => prev.filter((t) => t.id !== id));
+  }, []);
+
+  const contestId = useCallback((c) => String(c.id || c.url), []);
+
+  const load = async ({ force = false } = {}) => {
+    if (contestRequest.current) return contestRequest.current;
+    if (force) {
+      setRefreshing(true);
+      if (contests.length === 0) setLoading(true);
+    }
+    const request = (async () => {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
+      try {
+        const url = '/data/contests.json' + (force ? '?refresh=' + Date.now() : '');
+        const c = await fetch(url, { cache: force ? 'reload' : 'default', signal: controller.signal });
+        if (!c.ok) throw new Error('Contest feed request failed: ' + c.status);
+        const d = await c.json();
+        const incoming = d.contests || [];
+        setContests(incoming);
+        setLastSync(d.lastSynced || null);
+        setSourceErrors(d.sourceErrors || []);
+        const knownValue = readStorage('arena-known-contests', null);
+        const known = Array.isArray(knownValue) ? knownValue : null;
+        if (known) {
+          const fresh = incoming.filter((x) => !known.includes(String(x.id)));
+          if (fresh.length) {
+            const additions = fresh.map((x) => ({
+              id: contestId(x),
+              name: x.name || 'Untitled contest',
+              platform: x.platform || 'Platform',
+              startTimeSeconds: x.startTimeSeconds || null,
+              url: x.url || '',
+              detectedAt: Date.now(),
+            }));
+            setRecentAdded((old) => {
+              const next = [...additions, ...old.filter((item) => !additions.some((a) => a.id === item.id))].slice(0, 30);
+              writeStorage('arena-recent-added-contests', JSON.stringify(next));
+              return next;
+            });
+          }
+        }
+        writeStorage('arena-known-contests', JSON.stringify(incoming.map((x) => String(x.id))));
+        if (force) pushToast('Contest feed refreshed', 'success');
+      } finally {
+        clearTimeout(timeout);
+      }
+    })();
+    contestRequest.current = request;
+    try {
+      await request;
+    } catch (e) {
+      setNotice(
+        e.name === 'AbortError'
+          ? 'Contest feed timed out. Check your connection and retry.'
+          : 'Refresh failed: ' + (e.message || 'Please check your connection and try again.')
+      );
+    } finally {
+      if (contestRequest.current === request) contestRequest.current = null;
+      setLoading(false);
+      if (force) setRefreshing(false);
+    }
+  };
+
+  const loadProblems = async ({ force = false } = {}) => {
+    if (problemRequest.current) {
+      if (!force) return problemRequest.current;
+      await problemRequest.current.catch(() => {});
+    }
+    if (problemsLoaded && !force) return;
+    setProblemsLoading(true);
+    setProblemError('');
+    const request = (async () => {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 25000);
+      try {
+        const url = '/data/problems.json' + (force ? '?refresh=' + Date.now() : '');
+        const p = await fetch(url, { cache: force ? 'reload' : 'default', signal: controller.signal });
+        if (!p.ok) throw new Error('Problem catalogue request failed (' + p.status + ').');
+        const pd = await p.json();
+        const rows = Array.isArray(pd.problems) ? pd.problems : [];
+        if (!rows.length) throw new Error('The problem catalogue returned no records.');
+        setProblems(rows);
+        setProblemsLoaded(true);
+      } finally {
+        clearTimeout(timeout);
+      }
+    })();
+    problemRequest.current = request;
+    try {
+      await request;
+    } catch (e) {
+      const message =
+        e.name === 'AbortError'
+          ? 'The problem catalogue took too long to respond.'
+          : e.message || 'Please check your connection and retry.';
+      setProblemError(message);
+      setNotice('Problem library failed to load: ' + message);
+    } finally {
+      if (problemRequest.current === request) problemRequest.current = null;
+      setProblemsLoading(false);
+    }
+  };
+
+  const refreshCurrentView = () => {
+    load({ force: true });
+    if (tab === 'Problems') loadProblems({ force: true });
+  };
+
+  const changeTab = useCallback((nextTab) => {
+    setTab((prev) => {
+      if (nextTab !== prev) {
+        setQuery('');
+        setVisibleCount(10);
+        setNotificationsOpen(false);
+      }
+      return nextTab;
+    });
+  }, []);
+
+  const focusGlobalSearch = useCallback(() => {
+    setCmdkOpen(true);
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdkOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  useEffect(() => {
+    const unsubscribe = subscribeToAuth(async (nextUser) => {
+      setUser(nextUser);
+      if (!nextUser) {
+        cloudLoadedUid.current = null;
+        return;
+      }
+      if (cloudLoadedUid.current === nextUser.uid) return;
+      setCloudSyncing(true);
+      try {
+        const remote = await loadUserProgress(nextUser.uid);
+        const localSolved = readStorage('arena-solved', []);
+        const localSolvedAt = readStorage('arena-solved-at', {});
+        const localSaved = readStorage('arena-saved', []);
+        const localCompleted = readStorage('arena-completed-contests', []);
+
+        const mergedSolved = [...new Set([...(remote?.solved || []), ...localSolved])];
+        const mergedSaved = [...new Set([...(remote?.saved || []), ...localSaved])];
+        const mergedCompleted = [...new Set([...(remote?.completed || []), ...localCompleted])];
+        const mergedSolvedAt = { ...(remote?.solvedAt || {}), ...localSolvedAt };
+
+        setSolved(mergedSolved);
+        setSolvedAt(mergedSolvedAt);
+        setSaved(mergedSaved);
+        setCompleted(mergedCompleted);
+
+        cloudLoadedUid.current = nextUser.uid;
+        await saveUserProgress(nextUser.uid, {
+          solved: mergedSolved,
+          solvedAt: mergedSolvedAt,
+          saved: mergedSaved,
+          completed: mergedCompleted,
+          email: nextUser.email,
+          displayName: nextUser.displayName,
+        });
+      } catch (err) {
+        setNotice(err?.message || 'Could not sync cloud progress.');
+      } finally {
+        setCloudSyncing(false);
+      }
+    });
+    return () => unsubscribe();
+  }, []);
+
+  useEffect(() => {
+    if (!user || cloudLoadedUid.current !== user.uid) return;
+    const timer = setTimeout(() => {
+      setCloudSyncing(true);
+      saveUserProgress(user.uid, {
+        solved,
+        solvedAt,
+        saved,
+        completed,
+        email: user.email,
+        displayName: user.displayName,
+      })
+        .catch(() => {})
+        .finally(() => setCloudSyncing(false));
+    }, 800);
+    return () => clearTimeout(timer);
+  }, [user, solved, solvedAt, saved, completed]);
+
+  const handleGoogleSignIn = useCallback(async () => {
+    if (!isFirebaseConfigured) {
+      setNotice(
+        'Google Sign-In needs Firebase config: add VITE_FIREBASE_* keys to .env.local (see .env.example).'
+      );
+      return;
+    }
+    setAuthBusy(true);
+    try {
+      const signedInUser = await signInWithGoogle();
+      pushToast(`Signed in as ${signedInUser.displayName || signedInUser.email}`, 'success');
+    } catch (err) {
+      if (err?.code !== 'auth/popup-closed-by-user') {
+        setNotice(err?.message || 'Google sign-in failed.');
+      }
+    } finally {
+      setAuthBusy(false);
+    }
+  }, [pushToast]);
+
+  const handleGoogleSignOut = useCallback(async () => {
+    await signOutGoogle();
+    pushToast('Signed out of Google');
+  }, [pushToast]);
+
+  useEffect(() => {
+    fetch('/api/auth', { credentials: 'same-origin' })
+      .then((r) => r.json())
+      .then((d) => setIsAdmin(!!d.authenticated))
+      .catch(() => setIsAdmin(false));
+  }, []);
+
+  const checkHealth = async () => {
+    if (!isAdmin || healthRequest.current || document.visibilityState === 'hidden') return;
+    healthRequest.current = true;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const r = await fetch('/api/health', { cache: 'no-store', signal: controller.signal });
+      if (!r.ok) throw new Error('Sync status unavailable (' + r.status + ')');
+      const d = await r.json();
+      const runs = d.runs || [];
+      const latest = runs[0];
+      if (!latest) throw new Error('No sync runs have been recorded yet');
+      setHealth({ ...latest, runs });
+      const previous = localStorage.getItem('arena-last-notified-run');
+      if (latest.status === 'completed') {
+        if (previous && previous !== String(latest.id) && latest.conclusion === 'success') load({ force: true });
+        writeStorage('arena-last-notified-run', String(latest.id));
+      }
+    } catch (e) {
+      setHealth({
+        error: e.name === 'AbortError' ? 'Sync status check timed out.' : e.message || 'Could not check sync status.',
+        runs: [],
+      });
+    } finally {
+      clearTimeout(timeout);
+      healthRequest.current = false;
+    }
+  };
+
+  useEffect(() => {
+    if (isAdmin && tab === 'Sync health') checkHealth();
+  }, [isAdmin, tab]);
+
+  const signIn = async (e) => {
+    e.preventDefault();
+    setLoginBusy(true);
+    setLoginError('');
+    try {
+      const r = await fetch('/api/auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'same-origin',
+        body: JSON.stringify({ email: loginEmail, password: loginPassword }),
+      });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || 'Login failed');
+      setIsAdmin(true);
+      setLoginOpen(false);
+      setLoginPassword('');
+      pushToast('Admin mode enabled', 'success');
+    } catch (err) {
+      setLoginError(err.message);
+    } finally {
+      setLoginBusy(false);
+    }
+  };
+
+  const signOut = async () => {
+    await fetch('/api/auth', { method: 'DELETE', credentials: 'same-origin' });
+    setIsAdmin(false);
+    changeTab('Overview');
+    setNotificationsOpen(false);
+    setLoginPassword('');
+    pushToast('Signed out');
+  };
+
+  const runManualSync = async () => {
+    if (!isAdmin || syncTriggering) return;
+    setSyncTriggering(true);
+    pushToast('Requesting manual contest sync…');
+    try {
+      const r = await fetch('/api/trigger-sync', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.error || 'Could not start the workflow.');
+      pushToast('Manual sync queued on GitHub Actions', 'success');
+      setTimeout(() => checkHealth(), 4000);
+    } catch (e) {
+      setNotice('Manual sync failed: ' + (e.message || 'Please try again.'));
+    } finally {
+      setSyncTriggering(false);
+    }
+  };
+
+  useEffect(() => {
+    load();
+    const timer = setInterval(() => {
+      if (document.visibilityState === 'visible') load();
+    }, 5 * 60 * 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    if ((tab === 'Problems' || (isAdmin && tab === 'Progress & Recommendations')) && !problemsLoaded) {
+      loadProblems();
+    }
+  }, [tab, problemsLoaded, isAdmin]);
+
+  useEffect(() => {
+    writeStorage('arena-theme', theme);
+  }, [theme]);
+
+  useEffect(() => {
+    if (tab === 'Install app' && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  }, [tab]);
+
+  useEffect(() => {
+    const handler = (e) => {
+      e.preventDefault();
+      setInstallPrompt(e);
+      setInstallState('available');
+    };
+    window.addEventListener('beforeinstallprompt', handler);
+    const installed = () => {
+      setInstallPrompt(null);
+      setInstallState('installed');
+    };
+    window.addEventListener('appinstalled', installed);
+    if (window.matchMedia('(display-mode: standalone)').matches) setInstallState('installed');
+    return () => {
+      window.removeEventListener('beforeinstallprompt', handler);
+      window.removeEventListener('appinstalled', installed);
+    };
+  }, []);
+
+  useEffect(() => {
+    setVisibleCount(10);
+  }, [platform, division, query, tab, sortOrder]);
+
+  useEffect(() => {
+    writeStorage('arena-solved', JSON.stringify(solved));
+  }, [solved]);
+  useEffect(() => {
+    writeStorage('arena-solved-at', JSON.stringify(solvedAt));
+  }, [solvedAt]);
+  useEffect(() => {
+    writeStorage('arena-saved', JSON.stringify(saved));
+  }, [saved]);
+  useEffect(() => {
+    writeStorage('arena-completed-contests', JSON.stringify(completed));
+  }, [completed]);
+
+  const solvedSet = useMemo(() => new Set(solved), [solved]);
+  const completedSet = useMemo(() => new Set(completed), [completed]);
+  const savedSet = useMemo(() => new Set(saved), [saved]);
+
+  const toggleCompleted = useCallback(
+    (id) => {
+      setCompleted((items) => {
+        const exists = items.includes(id);
+        pushToast(exists ? 'Contest unmarked' : 'Contest marked completed', exists ? 'info' : 'success');
+        return exists ? items.filter((x) => x !== id) : [...items, id];
+      });
+    },
+    [pushToast]
+  );
+
+  const toggle = useCallback(
+    (id) => {
+      setSolved((items) => {
+        const alreadySolved = items.includes(id);
+        setSolvedAt((current) => {
+          const next = { ...current };
+          if (alreadySolved) delete next[id];
+          else next[id] = Date.now();
+          return next;
+        });
+        pushToast(alreadySolved ? 'Marked incomplete' : 'Problem marked solved', alreadySolved ? 'info' : 'success');
+        return alreadySolved ? items.filter((x) => x !== id) : [...items, id];
+      });
+    },
+    [pushToast]
+  );
+
+  const toggleSaved = useCallback(
+    (id) => {
+      setSaved((items) => {
+        const alreadySaved = items.includes(id);
+        pushToast(alreadySaved ? 'Bookmark removed' : 'Bookmarked', 'info');
+        return alreadySaved ? items.filter((x) => x !== id) : [...items, id];
+      });
+    },
+    [pushToast]
+  );
+
+  const normalizedQuery = query.trim().toLowerCase().replace(/[-_]+/g, ' ').replace(/\s+/g, ' ');
+  const deferredContestQuery = useDeferredValue(normalizedQuery);
+
+  const filtered = useMemo(
+    () =>
+      contests
+        .filter(
+          (c) =>
+            (platform === 'All platforms' || c.platform === platform) &&
+            (division === 'All divisions' ||
+              getContestDivision(c).toLowerCase() ===
+                (division === 'Div. 1 + Div. 2' ? 'div. 1 + div. 2' : division).toLowerCase()) &&
+            ((c.name || '').toLowerCase().includes(deferredContestQuery) ||
+              (c.platform || '').toLowerCase().includes(deferredContestQuery))
+        )
+        .sort((a, b) =>
+          sortOrder === 'desc'
+            ? (b.startTimeSeconds || 0) - (a.startTimeSeconds || 0)
+            : (a.startTimeSeconds || 0) - (b.startTimeSeconds || 0)
+        ),
+    [contests, platform, division, deferredContestQuery, sortOrder]
+  );
+
+  const past = useMemo(() => filtered.filter((c) => c.phase !== 'BEFORE'), [filtered]);
+  const upcoming = useMemo(() => filtered.filter((c) => c.phase === 'BEFORE'), [filtered]);
+
+  const platformCounts = useMemo(
+    () =>
+      contests.reduce(
+        (counts, c) => {
+          counts[c.platform] = (counts[c.platform] || 0) + 1;
+          return counts;
+        },
+        { Codeforces: 0, CodeChef: 0, LeetCode: 0 }
+      ),
+    [contests]
+  );
+
+  const platformCount = (p) => (p === 'All platforms' ? contests.length : platformCounts[p] || 0);
+
+  const problemIndexes = useMemo(() => {
+    const byContest = new Map();
+    const topicSet = new Set();
+    for (const p of problems) {
+      const tags = Array.isArray(p.tags) ? p.tags : [];
+      for (const tag of tags) topicSet.add(String(tag).toLowerCase());
+      const key = String(p.contestId);
+      if (!byContest.has(key)) byContest.set(key, []);
+      byContest.get(key).push(p);
+    }
+    return { byContest, topics: [...topicSet] };
+  }, [problems]);
+
+  const coreTopics = [
+    'Arrays',
+    'Strings',
+    'Hashing',
+    'Two Pointers',
+    'Sliding Window',
+    'Prefix Sum',
+    'Binary Search',
+    'Sorting',
+    'Greedy',
+    'Dynamic Programming',
+    'Recursion',
+    'Backtracking',
+    'Bit Manipulation',
+    'Stacks',
+    'Queues',
+    'Linked Lists',
+    'Binary Trees',
+    'Binary Search Trees',
+    'Heaps / Priority Queue',
+    'Tries',
+    'Graphs',
+    'Segment Tree',
+  ];
+
+  const topicPool = useMemo(() => {
+    const candidates = [
+      ...coreTopics,
+      ...problemIndexes.topics.map((t) =>
+        t
+          .replace(/[-_]/g, ' ')
+          .split(' ')
+          .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : ''))
+          .join(' ')
+      ),
+    ];
+    return [...new Map(candidates.map((label) => [label.toLowerCase(), label])).values()];
+  }, [problemIndexes]);
+
+  const topicSuggestions = useMemo(() => {
+    if (tab !== 'Problems' || !normalizedQuery) return [];
+    return topicPool
+      .filter((label) => label.toLowerCase().includes(normalizedQuery))
+      .sort((x, y) => {
+        const ax = x.toLowerCase();
+        const by = y.toLowerCase();
+        return (ax.startsWith(normalizedQuery) ? 0 : 1) - (by.startsWith(normalizedQuery) ? 0 : 1) || ax.localeCompare(by);
+      });
+  }, [tab, normalizedQuery, topicPool]);
+
+  const contestProblems = useCallback((c) => problemIndexes.byContest.get(String(c.id)) || [], [problemIndexes]);
+  const upcomingTotal = useMemo(() => contests.reduce((n, c) => n + (c.phase === 'BEFORE' ? 1 : 0), 0), [contests]);
+
+  const dismissNotification = (id) =>
+    setDismissedNotifications((items) => {
+      const next = items.includes(String(id)) ? items : [...items, String(id)];
+      writeStorage('arena-dismissed-notifications', JSON.stringify(next));
+      return next;
+    });
+
+  const clearNotifications = () => {
+    const ids = [...(health?.runs || []).map((run) => String(run.id)), ...recentAdded.map((item) => 'contest-' + item.id)];
+    if (health?.error) ids.push('health-error');
+    setDismissedNotifications((items) => {
+      const next = [...new Set([...items, ...ids])];
+      writeStorage('arena-dismissed-notifications', JSON.stringify(next));
+      return next;
+    });
+  };
+
+  const requestNotifications = async () => {
+    if (!('Notification' in window)) {
+      setNotice('This browser does not support desktop notifications.');
+      return;
+    }
+    try {
+      const permission = await Notification.requestPermission();
+      setNotice(
+        permission === 'granted'
+          ? 'Browser notifications are allowed.'
+          : permission === 'denied'
+          ? 'Notifications are blocked in browser settings.'
+          : 'Notification permission was not granted.'
+      );
+    } catch {
+      setNotice('Could not request notification permission in this browser.');
+    }
+  };
+
+  const nav = [
+    'Overview',
+    'Past contests',
+    'Problems',
+    'Upcoming',
+    ...(isAdmin ? ['Completed contests', 'Bookmarked'] : []),
+    'Progress & Recommendations',
+    'Install app',
+    'Sync health',
+  ];
+
+  const shown = useMemo(
+    () =>
+      tab === 'Upcoming'
+        ? upcoming
+        : tab === 'Completed contests'
+        ? filtered.filter((c) => completedSet.has(contestId(c)))
+        : tab === 'Bookmarked'
+        ? filtered.filter((c) => savedSet.has(contestId(c)))
+        : past,
+    [tab, upcoming, filtered, completedSet, savedSet, past, contestId]
+  );
+
+  const isContestTab = ['Past contests', 'Upcoming', 'Completed contests', 'Bookmarked'].includes(tab);
+
+  return (
+    <div className={`app${theme === 'dark' ? ' theme-dark' : ' theme-light'}`}>
+      {mobile && (
+        <Sidebar
+          nav={nav}
+          tab={tab}
+          onSelectTab={changeTab}
+          platform={platform}
+          platforms={PLATFORMS.slice(1)}
+          platformCount={platformCount}
+          onSelectPlatform={(p) => {
+            setPlatform(p);
+            setDivision('All divisions');
+            setQuery('');
+            setTab('Past contests');
+            setVisibleCount(10);
+          }}
+          upcomingCount={upcomingTotal}
+          completedCount={completed.length}
+          mobileOpen={mobile}
+          onCloseMobile={() => setMobile(false)}
+          collapsed={false}
+        />
+      )}
+
+      <main className="main" style={{ marginLeft: 0 }}>
+        <div className="app-bg-blur" aria-hidden="true" />
+        <Topbar
+          tab={tab}
+          onSelectTab={changeTab}
+          upcomingCount={upcomingTotal}
+          mobileOpen={mobile}
+          onToggleSidebar={() => setMobile((v) => !v)}
+          theme={theme}
+          onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+          user={user}
+          authBusy={authBusy}
+          onGoogleSignIn={handleGoogleSignIn}
+          onGoogleSignOut={handleGoogleSignOut}
+          cloudSyncing={cloudSyncing}
+          isAdmin={isAdmin}
+          notificationsOpen={notificationsOpen}
+          onToggleNotifications={() => {
+            setNotificationsOpen((v) => !v);
+            checkHealth();
+          }}
+          hasNotificationAlert={!!(health?.error || (health?.status && health.status !== 'completed'))}
+          refreshing={refreshing}
+          onRefresh={refreshCurrentView}
+          syncTriggering={syncTriggering}
+          onRunSync={runManualSync}
+          onOpenLogin={() => setLoginOpen(true)}
+          onSignOut={signOut}
+          onFocusSearch={focusGlobalSearch}
+          lastSync={lastSync}
+        />
+
+        {isAdmin && notificationsOpen && (
+          <div className="notification-panel">
+            <div className="notification-panel-head">
+              <b>Notifications &amp; system health</b>
+              <button onClick={() => setNotificationsOpen(false)}>×</button>
+            </div>
+            <p className="notification-hint">Daily contest sync, GitHub Actions failures and new contest alerts</p>
+            {recentAdded
+              .filter((item) => !dismissedNotifications.includes('contest-' + item.id))
+              .map((item) => (
+                <div className="notification-item new-contest" key={'contest-' + item.id}>
+                  <div className="notification-item-title">
+                    <b>
+                      {item.platform} · {item.name}
+                    </b>
+                    <button
+                      className="notification-delete"
+                      aria-label="Dismiss contest notification"
+                      onClick={() => dismissNotification('contest-' + item.id)}
+                    >
+                      ×
+                    </button>
+                  </div>
+                  <span>Detected {new Date(item.detectedAt).toLocaleString()}</span>
+                </div>
+              ))}
+            {health?.runs
+              ?.filter((run) => !dismissedNotifications.includes(String(run.id)))
+              .map((run) => (
+                <div className="notification-item" key={run.id}>
+                  <div className="notification-item-title">
+                    <b>
+                      {run.event === 'workflow_dispatch' ? 'Manual sync ' : 'Scheduled sync '}
+                      {run.conclusion || run.status}
+                    </b>
+                    <button className="notification-delete" onClick={() => dismissNotification(run.id)}>
+                      ×
+                    </button>
+                  </div>
+                  <span>{new Date(run.created_at).toLocaleString()}</span>
+                  <a href={run.html_url} target="_blank" rel="noreferrer">
+                    View run details ↗
+                  </a>
+                </div>
+              ))}
+            <div className="notification-panel-actions">
+              <button className="notification-enable" onClick={requestNotifications}>
+                {'Notification' in window && Notification.permission === 'granted' ? 'Notifications allowed' : 'Allow notifications'}
+              </button>
+              <button className="notification-refresh" onClick={checkHealth}>
+                Check now
+              </button>
+            </div>
+            <button className="notification-clear-all" onClick={clearNotifications}>
+              Clear all notifications
+            </button>
+          </div>
+        )}
+
+        <section className="content">
+          {notice && (
+            <div className="notice">
+              <span>{notice}</span>
+              <button onClick={() => setNotice('')}>Dismiss</button>
+            </div>
+          )}
+
+          {sourceErrors.length > 0 && (
+            <div className="notice">
+              Some platform feeds are temporarily unavailable: {sourceErrors.join(' · ')}.
+            </div>
+          )}
+
+          {loginOpen && (
+            <div className="login-backdrop" onClick={() => setLoginOpen(false)}>
+              <form className="login-panel" onSubmit={signIn} onClick={(e) => e.stopPropagation()}>
+                <button type="button" className="login-close" onClick={() => setLoginOpen(false)}>
+                  ×
+                </button>
+                <div className="eyebrow">PRIVATE ADMIN ACCESS</div>
+                <h2>Welcome back</h2>
+                <p>Sign in to manage contest sync and admin features.</p>
+                <label>
+                  Email
+                  <input type="email" autoComplete="username" value={loginEmail} onChange={(e) => setLoginEmail(e.target.value)} required />
+                </label>
+                <label>
+                  Password
+                  <input type="password" autoComplete="current-password" value={loginPassword} onChange={(e) => setLoginPassword(e.target.value)} required />
+                </label>
+                {loginError && <div className="login-error">{loginError}</div>}
+                <button className="login-submit" disabled={loginBusy}>
+                  {loginBusy ? 'Signing in…' : 'Sign in'}
+                </button>
+              </form>
+            </div>
+          )}
+
+          {tab === 'Overview' && (
+            <Suspense fallback={<div className="empty"><RefreshCw className="spin" /><b>Loading overview…</b></div>}>
+              <OverviewDashboard
+                contests={contests}
+                upcoming={upcoming}
+                completed={completed}
+                solved={solved}
+                solvedAt={solvedAt}
+                saved={saved}
+                problemsCount={problems.length}
+                platformCounts={platformCounts}
+                lastSync={lastSync}
+                onNavigate={changeTab}
+                onSelectPlatform={(p) => {
+                  setPlatform(p);
+                  setTab('Past contests');
+                }}
+              />
+            </Suspense>
+          )}
+
+          {tab === 'Problems' && (
+            <Suspense fallback={<div className="empty"><RefreshCw className="spin" /><b>Loading Problems workspace…</b></div>}>
+              <ProblemsPage
+                problems={problems}
+                problemsLoading={problemsLoading}
+                problemError={problemError}
+                problemsLoaded={problemsLoaded}
+                onRetryLoad={() => loadProblems({ force: true })}
+                solvedSet={solvedSet}
+                savedSet={savedSet}
+                onToggleSolved={toggle}
+                onToggleSaved={toggleSaved}
+                isAdmin={isAdmin}
+                platform={platform}
+                onPlatformChange={setPlatform}
+                query={query}
+                onQueryChange={setQuery}
+                topicSuggestions={topicSuggestions}
+                jumpTopic={jumpTopic}
+                onClearJumpTopic={() => setJumpTopic(null)}
+              />
+            </Suspense>
+          )}
+
+          {isContestTab && (
+            <div className="page-section">
+              <div className="page-head">
+                <div>
+                  <h1>{tab}</h1>
+                  <p>
+                    {tab === 'Upcoming'
+                      ? 'Scheduled programming contests across Codeforces, CodeChef, and LeetCode.'
+                      : tab === 'Completed contests'
+                      ? 'Contests you have marked as completed.'
+                      : tab === 'Bookmarked'
+                      ? 'Saved contests for quick follow-up.'
+                      : 'Explore historical rounds and track your contest practice.'}
+                  </p>
+                </div>
+                <div className="sync-badge">
+                  <span className="pulse" />
+                  <span>Daily sync enabled</span>
+                </div>
+              </div>
+
+              <Suspense fallback={<div className="empty"><RefreshCw className="spin" /><b>Loading contests…</b></div>}>
+                <ContestWorkspace
+                  tab={tab}
+                  shown={shown}
+                  visibleCount={visibleCount}
+                  onLoadMore={() => setVisibleCount((n) => n + 10)}
+                  loading={loading}
+                  platform={platform}
+                  platforms={PLATFORMS}
+                  onPlatformChange={setPlatform}
+                  division={division}
+                  divisions={DIVS}
+                  onDivisionChange={setDivision}
+                  sortOrder={sortOrder}
+                  onSortOrderChange={setSortOrder}
+                  query={query}
+                  onQueryChange={setQuery}
+                  searchInputRef={searchInputRef}
+                  completedSet={completedSet}
+                  savedSet={savedSet}
+                  onToggleCompleted={toggleCompleted}
+                  onToggleSaved={toggleSaved}
+                  contestId={contestId}
+                  contestProblems={contestProblems}
+                  isAdmin={isAdmin}
+                  onRetry={() => load({ force: true })}
+                />
+              </Suspense>
+            </div>
+          )}
+
+          {['Progress & Recommendations', 'Install app', 'Sync health'].includes(tab) && (
+            <div className="feature-page">
+              <div className="feature-page-head">
+                <div>
+                  <div className="eyebrow">WORKSPACE / TOOLS</div>
+                  <h1>{tab}</h1>
+                  <p>
+                    {tab === 'Progress & Recommendations'
+                      ? 'Track your practice, understand weaker topics and find your next problem.'
+                      : tab === 'Install app'
+                      ? 'Install Contest Arena as a desktop or mobile app.'
+                      : 'Check dataset freshness and platform sync status.'}
+                  </p>
+                </div>
+              </div>
+
+              {tab === 'Progress & Recommendations' && (
+                <>
+                  {!isAdmin ? (
+                    <div className="feature-card">
+                      Sign in as admin to view personalised recommendations, or use the Overview &amp; Problems tabs directly.
+                    </div>
+                  ) : problemsLoading && !problemsLoaded ? (
+                    <div className="feature-card">
+                      <RefreshCw className="spin" /> Loading problem catalogue…
+                    </div>
+                  ) : problemError && !problemsLoaded ? (
+                    <div className="feature-card">
+                      {problemError}{' '}
+                      <button className="refresh" onClick={() => loadProblems({ force: true })}>
+                        Retry
+                      </button>
+                    </div>
+                  ) : (
+                    <>
+                      <ProgressPanel
+                        solved={solved}
+                        solvedAt={solvedAt}
+                        problems={problems}
+                        onLoadProblems={() => loadProblems({ force: true })}
+                        problemsLoading={problemsLoading}
+                      />
+                      <RecommendationWorkspace
+                        problems={problems}
+                        solved={solved}
+                        onLoad={() => loadProblems({ force: true })}
+                        loading={problemsLoading}
+                      />
+                    </>
+                  )}
+                </>
+              )}
+
+              {tab === 'Install app' && (
+                <div className="feature-card">
+                  <div className="feature-card-title">INSTALLABLE WEB APP</div>
+                  <b>
+                    {installState === 'installed'
+                      ? 'Already installed'
+                      : installState === 'available'
+                      ? 'Ready to install'
+                      : 'Install availability'}
+                  </b>
+                  <p>Install the lightweight dashboard for app-like access.</p>
+                  <div className="feature-actions">
+                    {installPrompt ? (
+                      <button
+                        className="progress-action"
+                        onClick={async () => {
+                          installPrompt.prompt();
+                          const choice = await installPrompt.userChoice;
+                          setInstallPrompt(null);
+                          setInstallState(choice.outcome === 'accepted' ? 'installed' : 'dismissed');
+                        }}
+                      >
+                        Install Contest Arena
+                      </button>
+                    ) : (
+                      <span className="feature-muted">
+                        Use Chrome menu → Save and share → Install page as app.
+                      </span>
+                    )}
+                  </div>
+                </div>
+              )}
+
+              {tab === 'Sync health' && (
+                <div className="feature-card">
+                  <div className="sync-monitor-main">
+                    <span className="feature-card-title">DATASET HEALTH</span>
+                    <b
+                      className={
+                        sourceErrors.length
+                          ? 'sync-degraded'
+                          : lastSync && Date.now() - new Date(lastSync).getTime() < 36 * 60 * 60 * 1000
+                          ? 'sync-healthy'
+                          : 'sync-stale'
+                      }
+                    >
+                      {sourceErrors.length
+                        ? 'Needs attention'
+                        : lastSync && Date.now() - new Date(lastSync).getTime() < 36 * 60 * 60 * 1000
+                        ? 'Healthy'
+                        : lastSync
+                        ? 'Stale'
+                        : 'Waiting for first sync'}
+                    </b>
+                    <small>{lastSync ? 'Last dataset update · ' + new Date(lastSync).toLocaleString() : 'No timestamp yet'}</small>
+                  </div>
+                  <div className="sync-platform-counts">
+                    {['Codeforces', 'CodeChef', 'LeetCode'].map((name) => (
+                      <span key={name}>
+                        <b>{platformCounts[name] || 0}</b>
+                        <small>{name}</small>
+                      </span>
+                    ))}
+                  </div>
+                  <div className="feature-actions">
+                    <button className="progress-action" disabled={refreshing} onClick={() => load({ force: true })}>
+                      Refresh contest data
+                    </button>
+                    <button className="progress-action" onClick={checkHealth}>
+                      Check GitHub workflow
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          <footer className="app-footer">
+            <span>DSA Contest Arena · Built for focused practice</span>
+            <span>Designed &amp; developed by Prakash Chakali</span>
+          </footer>
+        </section>
+      </main>
+
+      <CommandPalette
+        open={cmdkOpen}
+        onClose={() => setCmdkOpen(false)}
+        onNavigate={changeTab}
+        onSelectTopic={(cat) => {
+          changeTab('Problems');
+          setJumpTopic(cat);
+        }}
+        contests={contests}
+      />
+
+      <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+      <button
+        type="button"
+        className="sarab-scroll-top"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label="Scroll to top"
+        title="Back to top"
+      >
+        <ChevronUp size={18} />
+      </button>
+    </div>
+  );
+}

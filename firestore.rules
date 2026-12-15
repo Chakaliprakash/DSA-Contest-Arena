@@ -1,0 +1,129 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // This security rules file assumes the following data structures:
+    //
+    // Collection: users
+    // Document ID: {userId} (must match authenticated request.auth.uid)
+    // Fields:
+    //   - solved: list of string problem IDs (required, max 50000 items)
+    //   - solvedAt: map of problem ID -> timestamp number (required, max 50000 entries)
+    //   - saved: list of string bookmarked problem/contest IDs (required, max 10000 items)
+    //   - completed: list of string completed contest IDs (required, max 10000 items)
+    //   - email: string (optional, empty string or valid email up to 320 chars)
+    //   - displayName: string (optional, up to 120 chars)
+    //   - updatedAt: number (>= 0) or timestamp (required)
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if user owns the resource (for user-owned documents)
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate that all required fields exist
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate email format
+    function isValidEmail(email) {
+      return email is string &&
+        email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // Validate that a list is a list and enforces size limits
+    function isValidList(listVal, maxSize) {
+      return listVal is list && listVal.size() <= maxSize;
+    }
+
+    // Validate that a map is a map and enforces size limits
+    function isValidMapSize(mapVal, maxSize) {
+      return mapVal is map && mapVal.size() <= maxSize;
+    }
+
+    // Validate optional email (omitted, empty string, or valid email <= 320 chars)
+    function isValidOptionalEmail(data) {
+      return !('email' in data) ||
+        (data.email is string &&
+          (data.email.size() == 0 ||
+            (data.email.size() <= 320 && isValidEmail(data.email))));
+    }
+
+    // Validate optional displayName (omitted or string <= 120 chars)
+    function isValidOptionalDisplayName(data) {
+      return !('displayName' in data) ||
+        (data.displayName is string && data.displayName.size() <= 120);
+    }
+
+    // Validate updatedAt as a non-negative epoch number or Firestore timestamp
+    function isValidUpdatedAt(val) {
+      return (val is number && val >= 0) || val is timestamp;
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidUserProgress(data) {
+      return hasOnlyAllowedFields([
+          'solved',
+          'solvedAt',
+          'saved',
+          'completed',
+          'email',
+          'displayName',
+          'updatedAt'
+        ]) &&
+        hasRequiredFields([
+          'solved',
+          'solvedAt',
+          'saved',
+          'completed',
+          'updatedAt'
+        ]) &&
+        isValidList(data.solved, 50000) &&
+        isValidMapSize(data.solvedAt, 50000) &&
+        isValidList(data.saved, 10000) &&
+        isValidList(data.completed, 10000) &&
+        isValidOptionalEmail(data) &&
+        isValidOptionalDisplayName(data) &&
+        isValidUpdatedAt(data.updatedAt);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidUserProgress(request.resource.data);
+      allow update: if isOwner(userId) && isValidUserProgress(request.resource.data);
+      allow delete: if false;
+    }
+
+    // Default deny all other reads and writes
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
