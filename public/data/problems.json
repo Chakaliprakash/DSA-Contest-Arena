@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-14T18:57:53.536Z",
+  "lastSynced": "2026-12-15T21:32:02.788Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -174903,6 +174903,16 @@
       "url": "https://www.codechef.com/problems/DXVI04"
     },
     {
+      "id": "cc-SINKSTONES",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Sinking Stones",
+      "index": "SINKSTONES",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SINKSTONES"
+    },
+    {
       "id": "cc-DCE01",
       "platform": "CodeChef",
       "contestId": null,
@@ -212873,6 +212883,16 @@
       "url": "https://www.codechef.com/problems/CIN005"
     },
     {
+      "id": "cc-WINDOWMAX",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Window Maxima",
+      "index": "WINDOWMAX",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/WINDOWMAX"
+    },
+    {
       "id": "cc-SBMD",
       "platform": "CodeChef",
       "contestId": "cc-DSAMONDAY012",
@@ -217561,6 +217581,33 @@
       "url": "https://codeforces.com/problemset/problem/2255/B"
     },
     {
+      "id": "cf-2297-D1-Add and Protect (easy version)",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Add and Protect (easy version)",
+      "index": "D1",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/D1"
+    },
+    {
+      "id": "cf-2297-D2-Add and Protect (hard version)",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Add and Protect (hard version)",
+      "index": "D2",
+      "rating": null,
+      "tags": [
+        "chinese remainder theorem",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/D2"
+    },
+    {
       "id": "cf-2268-D-AghaBalaSar and Hamed",
       "platform": "Codeforces",
       "contestId": "2268",
@@ -217626,7 +217673,8 @@
       "rating": null,
       "tags": [
         "bitmasks",
-        "greedy"
+        "greedy",
+        "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/A"
     },
@@ -217672,6 +217720,21 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2271/E"
+    },
+    {
+      "id": "cf-2297-E-Array Generator",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Array Generator",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/E"
     },
     {
       "id": "cf-2252-D-Array Replacement",
@@ -218172,6 +218235,19 @@
       "url": "https://codeforces.com/problemset/problem/2262/B"
     },
     {
+      "id": "cf-2297-B-Cut by GCD",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Cut by GCD",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/B"
+    },
+    {
       "id": "cf-2260-E-Cyclic Balance",
       "platform": "Codeforces",
       "contestId": "2260",
@@ -218338,7 +218414,8 @@
       "rating": null,
       "tags": [
         "bitmasks",
-        "constructive algorithms"
+        "constructive algorithms",
+        "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2293/B"
     },
@@ -219012,6 +219089,18 @@
       "url": "https://codeforces.com/problemset/problem/2259/G"
     },
     {
+      "id": "cf-2297-A-Insert a Number",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Insert a Number",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/A"
+    },
+    {
       "id": "cf-2284-B-Introduction to the Niche Inte",
       "platform": "Codeforces",
       "contestId": "2284",
@@ -219197,6 +219286,19 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2273/A"
+    },
+    {
+      "id": "cf-2297-F-Left Right, Right Left...",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Left Right, Right Left...",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/F"
     },
     {
       "id": "cf-2290-D-Letters Down",
@@ -219486,6 +219588,19 @@
       "url": "https://codeforces.com/problemset/problem/2279/D"
     },
     {
+      "id": "cf-2297-C-MEX and XOR",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "MEX and XOR",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/C"
+    },
+    {
       "id": "cf-2271-B-MEX Game",
       "platform": "Codeforces",
       "contestId": "2271",
@@ -219585,7 +219700,9 @@
       "name": "Minus 1 and Minus 2",
       "index": "F",
       "rating": null,
-      "tags": [],
+      "tags": [
+        "data structures"
+      ],
       "url": "https://codeforces.com/problemset/problem/2293/F"
     },
     {
@@ -220656,7 +220773,9 @@
         "bitmasks",
         "divide and conquer",
         "hashing",
-        "meet-in-the-middle"
+        "meet-in-the-middle",
+        "shortest paths",
+        "trees"
       ],
       "url": "https://codeforces.com/problemset/problem/2293/E"
     },
@@ -220681,7 +220800,9 @@
       "rating": null,
       "tags": [
         "data structures",
-        "math"
+        "implementation",
+        "math",
+        "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2293/C"
     },
@@ -260260,6 +260381,17 @@
       "url": "https://leetcode.com/problems/minimum-moves-to-reach-target-score/"
     },
     {
+      "id": "lc-minimum-moves-to-reach-target-with-a-pawn",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Minimum Moves to Reach Target With a Pawn",
+      "index": "4143",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/minimum-moves-to-reach-target-with-a-pawn/"
+    },
+    {
       "id": "lc-minimum-moves-to-reach-target-with-rotations",
       "platform": "LeetCode",
       "contestId": null,
@@ -283834,8 +283966,8 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21741,
-    "Codeforces": 271,
-    "LeetCode": 4142
+    "CodeChef": 21743,
+    "Codeforces": 278,
+    "LeetCode": 4143
   }
 }

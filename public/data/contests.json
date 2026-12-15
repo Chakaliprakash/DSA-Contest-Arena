@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-14T18:57:53.536Z",
+  "lastSynced": "2026-12-15T21:32:02.788Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -13,6 +13,16 @@
       "url": "https://www.codechef.com/START272"
     },
     {
+      "id": "lc-biweekly-contest-199",
+      "platform": "LeetCode",
+      "name": "Biweekly Contest 199",
+      "startTimeSeconds": 1798900200,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/biweekly-contest-199/"
+    },
+    {
       "id": "cc-START271",
       "platform": "CodeChef",
       "name": "Starters 271",
@@ -21,6 +31,46 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START271"
+    },
+    {
+      "id": "2301",
+      "platform": "Codeforces",
+      "name": "Good Bye 2026",
+      "startTimeSeconds": 1798554900,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "",
+      "url": "https://codeforces.com/contest/2301"
+    },
+    {
+      "id": "lc-weekly-contest-534",
+      "platform": "LeetCode",
+      "name": "Weekly Contest 534",
+      "startTimeSeconds": 1798338600,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/weekly-contest-534/"
+    },
+    {
+      "id": "2300",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1798295700,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2300"
+    },
+    {
+      "id": "2305",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1798122900,
+      "phase": "BEFORE",
+      "durationSeconds": 8100,
+      "division": "Div. 3",
+      "url": "https://codeforces.com/contest/2305"
     },
     {
       "id": "cc-START270",
@@ -33,14 +83,34 @@
       "url": "https://www.codechef.com/START270"
     },
     {
-      "id": "2298",
+      "id": "2302",
       "platform": "Codeforces",
-      "name": "Codeforces Round 1142 (Div. 3)",
+      "name": "Codeforces Round (Div. 1)",
       "startTimeSeconds": 1797950100,
       "phase": "BEFORE",
-      "durationSeconds": 8100,
+      "durationSeconds": 10800,
+      "division": "Div. 1",
+      "url": "https://codeforces.com/contest/2302"
+    },
+    {
+      "id": "2303",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1797950100,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2303"
+    },
+    {
+      "id": "2304",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1797950100,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
       "division": "Div. 3",
-      "url": "https://codeforces.com/contest/2298"
+      "url": "https://codeforces.com/contest/2304"
     },
     {
       "id": "2299",
@@ -87,7 +157,7 @@
       "platform": "Codeforces",
       "name": "Codeforces Round 1141 (Div. 2)",
       "startTimeSeconds": 1797345300,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2297"
@@ -1345,8 +1415,8 @@
   ],
   "sourceCounts": {
     "CodeChef": 55,
-    "Codeforces": 47,
-    "LeetCode": 32
+    "LeetCode": 34,
+    "Codeforces": 52
   },
   "sourceErrors": []
 }
