@@ -3526,3 +3526,22 @@ select:focus-visible {
     display: none;
   }
 }
+
+
+/* Hide hamburger menu on desktop (> 960px) and style small ADMIN notation */
+@media (min-width: 961px) {
+  .topbar-icon-btn.hamb-btn {
+    display: none;
+  }
+}
+
+.admin-pill-badge {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(225, 45, 25, 0.22);
+}
