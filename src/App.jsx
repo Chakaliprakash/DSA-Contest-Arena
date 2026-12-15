@@ -302,8 +302,9 @@ export default function App() {
   const [notice, setNotice] = useState('');
   const [toasts, setToasts] = useState([]);
   const [mobile, setMobile] = useState(false);
-  const [isAdmin, setIsAdmin] = useState(false);
+  const [cookieAdmin, setCookieAdmin] = useState(false);
   const [user, setUser] = useState(null);
+  const isAdmin = cookieAdmin || (user?.email?.toLowerCase() === 'vickyprakash768@gmail.com');
   const [authBusy, setAuthBusy] = useState(false);
   const [cloudSyncing, setCloudSyncing] = useState(false);
   const cloudLoadedUid = useRef(null);
@@ -571,8 +572,8 @@ export default function App() {
   useEffect(() => {
     fetch('/api/auth', { credentials: 'same-origin' })
       .then((r) => r.json())
-      .then((d) => setIsAdmin(!!d.authenticated))
-      .catch(() => setIsAdmin(false));
+      .then((d) => setCookieAdmin(!!d.authenticated))
+      .catch(() => setCookieAdmin(false));
   }, []);
 
   const checkHealth = async () => {
@@ -621,7 +622,7 @@ export default function App() {
       });
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'Login failed');
-      setIsAdmin(true);
+      setCookieAdmin(true);
       setLoginOpen(false);
       setLoginPassword('');
       pushToast('Admin mode enabled', 'success');
@@ -634,7 +635,7 @@ export default function App() {
 
   const signOut = async () => {
     await fetch('/api/auth', { method: 'DELETE', credentials: 'same-origin' });
-    setIsAdmin(false);
+    setCookieAdmin(false);
     changeTab('Overview');
     setNotificationsOpen(false);
     setLoginPassword('');

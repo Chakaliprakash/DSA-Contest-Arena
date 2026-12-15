@@ -1,0 +1,18 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "DSA Contest Arena",
+        "supportEmail": "vickyprakash768@gmail.com",
+        "authorizedRedirectUris": [
+          "https://dsa-contest-arena-prakas-b9d0b.firebaseapp.com/__/auth/handler",
+          "https://dsa-contest-arena.vercel.app",
+          "http://localhost:5173"
+        ]
+      }
+    }
+  }
+}
