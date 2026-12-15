@@ -334,7 +334,7 @@ select:focus-visible {
   top: 0;
   z-index: 30;
   height: var(--topbar-h);
-  padding: 0 28px;
+  padding: 0 20px;
   background: rgba(16, 17, 20, 0.86);
   backdrop-filter: saturate(180%) blur(16px);
   -webkit-backdrop-filter: saturate(180%) blur(16px);
@@ -342,7 +342,7 @@ select:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
 }
 
 .topbar-left {
@@ -387,27 +387,34 @@ select:focus-visible {
 }
 
 .topbar-nav {
+  flex: 1 1 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 2px;
   min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.topbar-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .topbar-nav-link {
   position: relative;
-  height: 36px;
-  padding: 0 12px;
+  height: 34px;
+  padding: 0 9px;
   border: 0;
   border-radius: var(--radius-sm);
   background: transparent;
   color: var(--ink-secondary);
-  font: 500 13px var(--font-sans);
+  font: 500 12.5px var(--font-sans);
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0;
   transition: color 0.14s ease, background-color 0.14s ease;
 }
 
@@ -3083,10 +3090,10 @@ select:focus-visible {
 }
 
 .topbar-brand-name {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
 }
 
 .topbar-brand-sub {
@@ -3161,10 +3168,11 @@ select:focus-visible {
 }
 
 .overview-hero h1 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 38px;
+  font-family: var(--font-sans);
+  font-size: 34px;
+  font-weight: 800;
   line-height: 1.12;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.035em;
   margin: 14px 0 10px;
 }
 
@@ -3306,18 +3314,20 @@ select:focus-visible {
 }
 
 .sarab-script-eyebrow {
-  font-family: Georgia, "Times New Roman", serif;
-  font-style: italic;
-  font-size: 14px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--accent);
 }
 
 .sarab-section-heading h2 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 28px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: var(--font-sans);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
 }
 
 .sarab-section-heading h2 span {
@@ -3405,6 +3415,18 @@ select:focus-visible {
 .sarab-scroll-top:hover {
   transform: translateY(-2px);
   background: var(--accent-hover);
+}
+
+@media (max-width: 1180px) {
+  .topbar-brand-sub {
+    display: none;
+  }
+  .topbar-btn span {
+    display: none;
+  }
+  .topbar-btn.primary span {
+    display: inline;
+  }
 }
 
 @media (max-width: 1024px) {
