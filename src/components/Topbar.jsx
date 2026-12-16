@@ -178,7 +178,17 @@ export default function Topbar({
               <span className="google-user-name">
                 {user.displayName?.split(' ')[0] || 'Account'}
               </span>
-              {isAdmin && <span className="admin-pill-badge">ADMIN</span>}
+              {isAdmin && (
+                <button
+                  type="button"
+                  className="admin-pill-badge"
+                  onClick={() => onTabChange('About')}
+                  title="Open Admin & Signed-in Users"
+                  style={{ cursor: 'pointer', border: 'none' }}
+                >
+                  ADMIN
+                </button>
+              )}
               {cloudSyncing && <RefreshCw size={11} className="spin" />}
               <button
                 type="button"

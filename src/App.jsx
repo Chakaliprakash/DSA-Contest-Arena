@@ -6,6 +6,7 @@ import ToastContainer from './components/Toast';
 import CommandPalette from './components/CommandPalette';
 import {
   isFirebaseConfigured,
+  listSignedInUsers,
   loadUserProgress,
   saveUserProgress,
   signInWithGoogle,
@@ -335,6 +336,11 @@ export default function App() {
   const isAdmin = cookieAdmin || (user?.email?.toLowerCase() === 'vickyprakash768@gmail.com');
   const [authBusy, setAuthBusy] = useState(false);
   const [cloudSyncing, setCloudSyncing] = useState(false);
+  const [adminUsers, setAdminUsers] = useState([]);
+  const [adminUsersLoading, setAdminUsersLoading] = useState(false);
+  const [adminUsersError, setAdminUsersError] = useState('');
+  const [adminUserQuery, setAdminUserQuery] = useState('');
+  const adminUsersLoaded = useRef(false);
   const cloudLoadedUid = useRef(null);
   const [loginOpen, setLoginOpen] = useState(false);
   const [loginEmail, setLoginEmail] = useState('');
@@ -532,6 +538,8 @@ export default function App() {
       setUser(nextUser);
       if (!nextUser) {
         cloudLoadedUid.current = null;
+        adminUsersLoaded.current = false;
+        setAdminUsers([]);
         return;
       }
       if (cloudLoadedUid.current === nextUser.uid) return;
@@ -588,6 +596,42 @@ export default function App() {
     }, 800);
     return () => clearTimeout(timer);
   }, [user, solved, solvedAt, saved, completed]);
+
+  const loadAdminUsers = useCallback(async ({ force = false } = {}) => {
+    if (!isAdmin) return;
+    if (user?.email?.toLowerCase() !== 'vickyprakash768@gmail.com') {
+      setAdminUsersError('Sign in with Google (vickyprakash768@gmail.com) to view signed-in users.');
+      return;
+    }
+    if (!force && adminUsersLoaded.current) return;
+    setAdminUsersLoading(true);
+    setAdminUsersError('');
+    try {
+      const list = await listSignedInUsers();
+      setAdminUsers(list);
+      adminUsersLoaded.current = true;
+    } catch (err) {
+      setAdminUsersError(err?.message || 'Could not load signed-in users.');
+    } finally {
+      setAdminUsersLoading(false);
+    }
+  }, [isAdmin, user]);
+
+  useEffect(() => {
+    if (isAdmin && tab === 'About' && user?.email?.toLowerCase() === 'vickyprakash768@gmail.com') {
+      loadAdminUsers();
+    }
+  }, [isAdmin, tab, user, loadAdminUsers]);
+
+  const filteredAdminUsers = useMemo(() => {
+    const q = adminUserQuery.trim().toLowerCase();
+    if (!q) return adminUsers;
+    return adminUsers.filter(
+      (u) =>
+        u.displayName.toLowerCase().includes(q) ||
+        u.email.toLowerCase().includes(q)
+    );
+  }, [adminUsers, adminUserQuery]);
 
   const handleGoogleSignIn = useCallback(async () => {
     if (!isFirebaseConfigured) {
@@ -1307,6 +1351,83 @@ export default function App() {
                   </div>
                 </div>
               </div>
+
+              {isAdmin && (
+                <div className="feature-card admin-users-card">
+                  <div className="admin-users-head">
+                    <div>
+                      <div className="feature-card-title">ADMIN · SIGNED-IN USERS</div>
+                      <p className="admin-users-sub">
+                        {adminUsers.length} {adminUsers.length === 1 ? 'account' : 'accounts'} synced via Google Sign-In
+                      </p>
+                    </div>
+                    <div className="admin-users-controls">
+                      <input
+                        type="search"
+                        className="admin-users-search"
+                        placeholder="Filter by name or email..."
+                        value={adminUserQuery}
+                        onChange={(e) => setAdminUserQuery(e.target.value)}
+                      />
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        onClick={() => loadAdminUsers({ force: true })}
+                        disabled={adminUsersLoading}
+                      >
+                        <RefreshCw size={13} className={adminUsersLoading ? 'spin' : ''} />
+                        <span>{adminUsersLoading ? 'Loading…' : 'Refresh'}</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  {adminUsersError ? (
+                    <div className="admin-users-empty">{adminUsersError}</div>
+                  ) : adminUsersLoading && !adminUsers.length ? (
+                    <div className="admin-users-empty">Loading signed-in users…</div>
+                  ) : filteredAdminUsers.length === 0 ? (
+                    <div className="admin-users-empty">
+                      {adminUserQuery ? 'No matching users found.' : 'No signed-in users recorded yet.'}
+                    </div>
+                  ) : (
+                    <div className="admin-users-table-wrap">
+                      <table className="admin-users-table">
+                        <thead>
+                          <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Solved</th>
+                            <th>Contests</th>
+                            <th>Last Active</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {filteredAdminUsers.map((u) => (
+                            <tr key={u.uid}>
+                              <td>
+                                <b>{u.displayName || 'Unnamed user'}</b>
+                              </td>
+                              <td>{u.email || 'No email'}</td>
+                              <td>{u.solvedCount}</td>
+                              <td>{u.completedContestsCount}</td>
+                              <td>
+                                {u.updatedAt
+                                  ? new Date(u.updatedAt).toLocaleString(undefined, {
+                                      month: 'short',
+                                      day: 'numeric',
+                                      hour: '2-digit',
+                                      minute: '2-digit',
+                                    })
+                                  : '—'}
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           )}
 

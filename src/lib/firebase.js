@@ -6,7 +6,7 @@ import {
   signInWithPopup,
   signOut as firebaseSignOut,
 } from 'firebase/auth';
-import { doc, getDoc, getFirestore, setDoc } from 'firebase/firestore';
+import { collection, doc, getDoc, getDocs, getFirestore, setDoc } from 'firebase/firestore';
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || '',
@@ -80,4 +80,26 @@ export async function saveUserProgress(uid, payload) {
     },
     { merge: true }
   );
+}
+
+export async function listSignedInUsers() {
+  if (!db) return [];
+  const snap = await getDocs(collection(db, 'users'));
+  return snap.docs
+    .map((docSnap) => {
+      const data = docSnap.data() || {};
+      const updatedAt =
+        typeof data.updatedAt === 'number'
+          ? data.updatedAt
+          : data.updatedAt?.toMillis?.() || 0;
+      return {
+        uid: docSnap.id,
+        displayName: data.displayName || '',
+        email: data.email || '',
+        solvedCount: Array.isArray(data.solved) ? data.solved.length : 0,
+        completedContestsCount: Array.isArray(data.completed) ? data.completed.length : 0,
+        updatedAt,
+      };
+    })
+    .sort((a, b) => b.updatedAt - a.updatedAt);
 }
