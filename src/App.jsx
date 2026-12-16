@@ -546,16 +546,19 @@ export default function App() {
       setCloudSyncing(true);
       try {
         const remote = await loadUserProgress(nextUser.uid);
-        const localSolved = readStorage('arena-solved', []);
-        const localSolvedAt = readStorage('arena-solved-at', {});
-        const localSaved = readStorage('arena-saved', []);
-        const localCompleted = readStorage('arena-completed-contests', []);
+        const lastUid = readStorage('arena-last-uid', '');
+        const shouldMergeLocal = !lastUid || lastUid === nextUser.uid;
+        const localSolved = shouldMergeLocal ? readStorage('arena-solved', []) : [];
+        const localSolvedAt = shouldMergeLocal ? readStorage('arena-solved-at', {}) : {};
+        const localSaved = shouldMergeLocal ? readStorage('arena-saved', []) : [];
+        const localCompleted = shouldMergeLocal ? readStorage('arena-completed-contests', []) : [];
 
         const mergedSolved = [...new Set([...(remote?.solved || []), ...localSolved])];
         const mergedSaved = [...new Set([...(remote?.saved || []), ...localSaved])];
         const mergedCompleted = [...new Set([...(remote?.completed || []), ...localCompleted])];
         const mergedSolvedAt = { ...(remote?.solvedAt || {}), ...localSolvedAt };
 
+        writeStorage('arena-last-uid', nextUser.uid);
         setSolved(mergedSolved);
         setSolvedAt(mergedSolvedAt);
         setSaved(mergedSaved);
@@ -655,6 +658,15 @@ export default function App() {
 
   const handleGoogleSignOut = useCallback(async () => {
     await signOutGoogle();
+    setSolved([]);
+    setSolvedAt({});
+    setSaved([]);
+    setCompleted([]);
+    writeStorage('arena-solved', []);
+    writeStorage('arena-solved-at', {});
+    writeStorage('arena-saved', []);
+    writeStorage('arena-completed-contests', []);
+    writeStorage('arena-last-uid', '');
     pushToast('Signed out of Google');
   }, [pushToast]);
 
