@@ -6,7 +6,7 @@ import {
   signInWithPopup,
   signOut as firebaseSignOut,
 } from 'firebase/auth';
-import { collection, doc, getDoc, getDocs, getFirestore, setDoc } from 'firebase/firestore';
+import { collection, doc, getDoc, getDocs, getFirestore, onSnapshot, setDoc } from 'firebase/firestore';
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || '',
@@ -82,24 +82,53 @@ export async function saveUserProgress(uid, payload) {
   );
 }
 
+function mapUserSummary(docSnap) {
+  const data = docSnap.data() || {};
+  const updatedAt =
+    typeof data.updatedAt === 'number'
+      ? data.updatedAt
+      : data.updatedAt?.toMillis?.() || 0;
+  const now = new Date();
+  const todayKey = `${now.getFullYear()}-${now.getMonth()}-${now.getDate()}`;
+  let todaySolvedCount = 0;
+  if (data.solvedAt && typeof data.solvedAt === 'object') {
+    for (const stamp of Object.values(data.solvedAt)) {
+      const d = new Date(stamp);
+      if (Number.isNaN(d.getTime())) continue;
+      if (`${d.getFullYear()}-${d.getMonth()}-${d.getDate()}` === todayKey) {
+        todaySolvedCount += 1;
+      }
+    }
+  }
+  return {
+    uid: docSnap.id,
+    displayName: data.displayName || '',
+    email: data.email || '',
+    todaySolvedCount,
+    solvedCount: Array.isArray(data.solved) ? data.solved.length : 0,
+    completedContestsCount: Array.isArray(data.completed) ? data.completed.length : 0,
+    updatedAt,
+  };
+}
+
 export async function listSignedInUsers() {
   if (!db) return [];
   const snap = await getDocs(collection(db, 'users'));
-  return snap.docs
-    .map((docSnap) => {
-      const data = docSnap.data() || {};
-      const updatedAt =
-        typeof data.updatedAt === 'number'
-          ? data.updatedAt
-          : data.updatedAt?.toMillis?.() || 0;
-      return {
-        uid: docSnap.id,
-        displayName: data.displayName || '',
-        email: data.email || '',
-        solvedCount: Array.isArray(data.solved) ? data.solved.length : 0,
-        completedContestsCount: Array.isArray(data.completed) ? data.completed.length : 0,
-        updatedAt,
-      };
-    })
-    .sort((a, b) => b.updatedAt - a.updatedAt);
+  return snap.docs.map(mapUserSummary).sort((a, b) => b.updatedAt - a.updatedAt);
+}
+
+export function subscribeToSignedInUsers(onData, onError) {
+  if (!db) {
+    onData([]);
+    return () => {};
+  }
+  return onSnapshot(
+    collection(db, 'users'),
+    (snap) => {
+      onData(snap.docs.map(mapUserSummary).sort((a, b) => b.updatedAt - a.updatedAt));
+    },
+    (err) => {
+      if (onError) onError(err);
+    }
+  );
 }

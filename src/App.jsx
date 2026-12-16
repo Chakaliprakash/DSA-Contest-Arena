@@ -12,6 +12,7 @@ import {
   signInWithGoogle,
   signOutGoogle,
   subscribeToAuth,
+  subscribeToSignedInUsers,
 } from './lib/firebase';
 
 import OverviewDashboard from './components/OverviewDashboard';
@@ -621,10 +622,26 @@ export default function App() {
   }, [isAdmin, user]);
 
   useEffect(() => {
-    if (isAdmin && tab === 'About' && user?.email?.toLowerCase() === 'vickyprakash768@gmail.com') {
-      loadAdminUsers();
+    if (!isAdmin || tab !== 'About') return;
+    if (user?.email?.toLowerCase() !== 'vickyprakash768@gmail.com') {
+      setAdminUsersError('Sign in with Google (vickyprakash768@gmail.com) to view signed-in users.');
+      return;
     }
-  }, [isAdmin, tab, user, loadAdminUsers]);
+    setAdminUsersLoading(true);
+    setAdminUsersError('');
+    const unsub = subscribeToSignedInUsers(
+      (list) => {
+        setAdminUsers(list);
+        adminUsersLoaded.current = true;
+        setAdminUsersLoading(false);
+      },
+      (err) => {
+        setAdminUsersError(err?.message || 'Could not load signed-in users.');
+        setAdminUsersLoading(false);
+      }
+    );
+    return () => unsub();
+  }, [isAdmin, tab, user]);
 
   const filteredAdminUsers = useMemo(() => {
     const q = adminUserQuery.trim().toLowerCase();
@@ -1409,6 +1426,7 @@ export default function App() {
                           <tr>
                             <th>Name</th>
                             <th>Email</th>
+                            <th>Today</th>
                             <th>Solved</th>
                             <th>Contests</th>
                             <th>Last Active</th>
@@ -1421,6 +1439,7 @@ export default function App() {
                                 <b>{u.displayName || 'Unnamed user'}</b>
                               </td>
                               <td>{u.email || 'No email'}</td>
+                              <td>{u.todaySolvedCount ?? 0}</td>
                               <td>{u.solvedCount}</td>
                               <td>{u.completedContestsCount}</td>
                               <td>
