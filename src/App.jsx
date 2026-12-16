@@ -13,9 +13,11 @@ import {
   subscribeToAuth,
 } from './lib/firebase';
 
-const OverviewDashboard = lazy(() => import('./components/OverviewDashboard'));
-const ContestWorkspace = lazy(() => import('./components/ContestWorkspace'));
-const ProblemsPage = lazy(() => import('./components/ProblemsPage'));
+import OverviewDashboard from './components/OverviewDashboard';
+import ContestWorkspace from './components/ContestWorkspace';
+
+const preloadProblemsPage = () => import('./components/ProblemsPage');
+const ProblemsPage = lazy(preloadProblemsPage);
 
 const PLATFORMS = ['All platforms', 'Codeforces', 'CodeChef', 'LeetCode'];
 const DIVS = ['All divisions', 'Div. 1', 'Div. 2', 'Div. 3', 'Div. 4', 'Div. 1 + Div. 2', 'Weekly', 'Biweekly'];
@@ -712,7 +714,18 @@ export default function App() {
     const timer = setInterval(() => {
       if (document.visibilityState === 'visible') load();
     }, 5 * 60 * 1000);
-    return () => clearInterval(timer);
+    const prefetch = () => {
+      preloadProblemsPage().catch(() => {});
+    };
+    const idleId =
+      typeof window.requestIdleCallback === 'function'
+        ? window.requestIdleCallback(prefetch, { timeout: 1200 })
+        : window.setTimeout(prefetch, 350);
+    return () => {
+      clearInterval(timer);
+      if (typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idleId);
+      else window.clearTimeout(idleId);
+    };
   }, []);
 
   useEffect(() => {
