@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bell, Flame, Menu, Moon, RefreshCw, Search, Sun, Trophy } from 'lucide-react';
+import { Bell, Flame, Menu, Moon, RefreshCw, Search, Sun } from 'lucide-react';
 
 export default function Topbar({
   tab,
@@ -27,18 +27,13 @@ export default function Topbar({
   upcomingCount = 0,
   lastSync,
 }) {
+  const isContestSection = ['Past contests', 'Upcoming', 'Completed contests', 'Bookmarked'].includes(tab);
   const primaryLinks = [
     { id: 'Overview', label: 'Overview' },
     { id: 'Problems', label: 'Problems' },
-    { id: 'Past contests', label: 'Contests' },
-    { id: 'Upcoming', label: 'Upcoming', badge: upcomingCount > 0 ? upcomingCount : null },
-    ...(isAdmin
-      ? [
-          { id: 'Completed contests', label: 'Completed' },
-          { id: 'Bookmarked', label: 'Bookmarked' },
-          { id: 'Progress & Recommendations', label: 'Analytics' },
-        ]
-      : []),
+    { id: 'Past contests', label: 'Contests', badge: upcomingCount > 0 ? upcomingCount : null, activeMatch: isContestSection },
+    ...(isAdmin ? [{ id: 'Progress & Recommendations', label: 'Analytics' }] : []),
+    { id: 'About', label: 'About' },
   ];
 
   return (
@@ -83,7 +78,11 @@ export default function Topbar({
             onClick={() => onSelectTab('Overview')}
           >
             <span className="brand-mark sarab-brand-mark">
-              <Trophy size={16} strokeWidth={2.2} />
+              <svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M24 23L14 32L24 41" fill="none" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M40 23L50 32L40 41" fill="none" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M35 19L29 45" fill="none" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" />
+              </svg>
             </span>
             <span className="topbar-brand-text">
               <b className="topbar-brand-name">Contest Arena</b>
@@ -94,7 +93,7 @@ export default function Topbar({
 
         <nav className="topbar-nav" aria-label="Primary navigation">
           {primaryLinks.map((item) => {
-            const isActive = tab === item.id;
+            const isActive = item.activeMatch ?? tab === item.id;
             return (
               <button
                 key={item.id}

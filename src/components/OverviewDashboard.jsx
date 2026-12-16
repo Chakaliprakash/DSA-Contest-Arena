@@ -48,6 +48,7 @@ const FEATURED_CATEGORIES = [
 ];
 
 export default function OverviewDashboard({
+  user,
   contests,
   upcoming,
   completed,
@@ -66,6 +67,12 @@ export default function OverviewDashboard({
     if (hour < 17) return 'Good afternoon';
     return 'Good evening';
   }, []);
+
+  const userName = useMemo(() => {
+    if (user?.displayName) return user.displayName.split(' ')[0];
+    if (user?.email) return user.email.split('@')[0];
+    return 'Coder';
+  }, [user]);
 
   const nextUpcoming = useMemo(() => {
     if (!upcoming.length) return null;
@@ -122,7 +129,7 @@ export default function OverviewDashboard({
             <span>#1 Daily DSA &amp; Contest Command Center</span>
           </div>
           <h1>
-            {greeting}, Prakash.
+            {greeting}, {userName}.
             <br />
             <span>Master Every Contest.</span>
           </h1>

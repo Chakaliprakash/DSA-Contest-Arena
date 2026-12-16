@@ -28,6 +28,10 @@ function formatCountdown(startTimeSeconds) {
 
 export default function ContestWorkspace({
   tab,
+  onSelectTab,
+  upcomingCount = 0,
+  completedCount = 0,
+  bookmarkedCount = 0,
   shown,
   visibleCount,
   onLoadMore,
@@ -80,8 +84,36 @@ export default function ContestWorkspace({
 
   const visibleRows = shown.slice(0, visibleCount);
 
+  const contestTabs = [
+    { id: 'Past contests', label: 'Past Contests' },
+    { id: 'Upcoming', label: 'Upcoming', count: upcomingCount },
+    ...(isAdmin
+      ? [
+          { id: 'Completed contests', label: 'Completed', count: completedCount },
+          { id: 'Bookmarked', label: 'Bookmarked', count: bookmarkedCount },
+        ]
+      : []),
+  ];
+
   return (
     <div className="contest-workspace">
+      {/* Contest Sub-Navigation Tabs */}
+      <div className="cw-subtabs" role="tablist" aria-label="Contest views">
+        {contestTabs.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            role="tab"
+            aria-selected={tab === t.id}
+            className={`cw-subtab${tab === t.id ? ' active' : ''}`}
+            onClick={() => onSelectTab?.(t.id)}
+          >
+            <span>{t.label}</span>
+            {t.count > 0 && <em>{t.count}</em>}
+          </button>
+        ))}
+      </div>
+
       {/* Unified Search & Filter Bar */}
       <div className="cw-toolbar">
         <div className="cw-search">

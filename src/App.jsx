@@ -916,6 +916,7 @@ export default function App() {
     'Upcoming',
     ...(isAdmin ? ['Completed contests', 'Bookmarked'] : []),
     'Progress & Recommendations',
+    'About',
     'Install app',
     'Sync health',
   ];
@@ -991,65 +992,6 @@ export default function App() {
           lastSync={lastSync}
         />
 
-        {isAdmin && notificationsOpen && (
-          <div className="notification-panel">
-            <div className="notification-panel-head">
-              <b>Notifications &amp; system health</b>
-              <button onClick={() => setNotificationsOpen(false)}>×</button>
-            </div>
-            <p className="notification-hint">Daily contest sync, GitHub Actions failures and new contest alerts</p>
-            {recentAdded
-              .filter((item) => !dismissedNotifications.includes('contest-' + item.id))
-              .map((item) => (
-                <div className="notification-item new-contest" key={'contest-' + item.id}>
-                  <div className="notification-item-title">
-                    <b>
-                      {item.platform} · {item.name}
-                    </b>
-                    <button
-                      className="notification-delete"
-                      aria-label="Dismiss contest notification"
-                      onClick={() => dismissNotification('contest-' + item.id)}
-                    >
-                      ×
-                    </button>
-                  </div>
-                  <span>Detected {new Date(item.detectedAt).toLocaleString()}</span>
-                </div>
-              ))}
-            {health?.runs
-              ?.filter((run) => !dismissedNotifications.includes(String(run.id)))
-              .map((run) => (
-                <div className="notification-item" key={run.id}>
-                  <div className="notification-item-title">
-                    <b>
-                      {run.event === 'workflow_dispatch' ? 'Manual sync ' : 'Scheduled sync '}
-                      {run.conclusion || run.status}
-                    </b>
-                    <button className="notification-delete" onClick={() => dismissNotification(run.id)}>
-                      ×
-                    </button>
-                  </div>
-                  <span>{new Date(run.created_at).toLocaleString()}</span>
-                  <a href={run.html_url} target="_blank" rel="noreferrer">
-                    View run details ↗
-                  </a>
-                </div>
-              ))}
-            <div className="notification-panel-actions">
-              <button className="notification-enable" onClick={requestNotifications}>
-                {'Notification' in window && Notification.permission === 'granted' ? 'Notifications allowed' : 'Allow notifications'}
-              </button>
-              <button className="notification-refresh" onClick={checkHealth}>
-                Check now
-              </button>
-            </div>
-            <button className="notification-clear-all" onClick={clearNotifications}>
-              Clear all notifications
-            </button>
-          </div>
-        )}
-
         <section className="content">
           {notice && (
             <div className="notice">
@@ -1092,6 +1034,7 @@ export default function App() {
           {tab === 'Overview' && (
             <Suspense fallback={<div className="empty"><RefreshCw className="spin" /><b>Loading overview…</b></div>}>
               <OverviewDashboard
+                user={user}
                 contests={contests}
                 upcoming={upcoming}
                 completed={completed}
@@ -1158,6 +1101,10 @@ export default function App() {
               <Suspense fallback={<div className="empty"><RefreshCw className="spin" /><b>Loading contests…</b></div>}>
                 <ContestWorkspace
                   tab={tab}
+                  onSelectTab={changeTab}
+                  upcomingCount={upcomingTotal}
+                  completedCount={completed.length}
+                  bookmarkedCount={saved.length}
                   shown={shown}
                   visibleCount={visibleCount}
                   onLoadMore={() => setVisibleCount((n) => n + 10)}
@@ -1183,6 +1130,76 @@ export default function App() {
                   onRetry={() => load({ force: true })}
                 />
               </Suspense>
+            </div>
+          )}
+
+          {tab === 'About' && (
+            <div className="feature-page">
+              <div className="feature-page-head">
+                <div>
+                  <div className="eyebrow">ABOUT &amp; ADMIN</div>
+                  <h1>Prakash Chakali</h1>
+                  <p>Creator &amp; Administrator of DSA Contest Arena.</p>
+                </div>
+              </div>
+              <div className="about-grid">
+                <div className="feature-card about-card">
+                  <div className="about-profile-row">
+                    <div className="about-avatar">P</div>
+                    <div>
+                      <b className="about-name">Prakash Chakali</b>
+                      <small className="about-role">
+                        Full-Stack &amp; Competitive Programming Enthusiast
+                      </small>
+                    </div>
+                    {isAdmin && <span className="admin-pill-badge">ADMIN</span>}
+                  </div>
+                  <p>
+                    DSA Contest Arena brings together Codeforces, CodeChef, and LeetCode contest
+                    schedules alongside 26,000+ categorized DSA problems, personal progress tracking,
+                    and cloud sync via Firebase.
+                  </p>
+                  <div className="feature-actions">
+                    <a
+                      href="https://github.com/Chakaliprakash/DSA-Contest-Arena"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-primary"
+                      style={{ textDecoration: 'none' }}
+                    >
+                      GitHub Repository ↗
+                    </a>
+                    <button
+                      type="button"
+                      className="btn-secondary"
+                      onClick={() => changeTab('Problems')}
+                    >
+                      Open DSA Sheet
+                    </button>
+                  </div>
+                </div>
+                <div className="feature-card about-card">
+                  <div className="feature-card-title">WORKSPACE STATUS</div>
+                  <div className="about-meta-list">
+                    <div>
+                      <span>Signed in account</span>
+                      <b>{user?.email || 'Guest (local browser mode)'}</b>
+                    </div>
+                    <div>
+                      <span>Admin access</span>
+                      <b>{isAdmin ? 'Enabled (vickyprakash768@gmail.com)' : 'Standard user'}</b>
+                    </div>
+                    <div>
+                      <span>Cloud sync</span>
+                      <b>{user ? 'Firestore active' : 'Sign in with Google to sync'}</b>
+                    </div>
+                    <div>
+                      <span>Indexed contests</span>
+                      <b>{contests.length.toLocaleString()}</b>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           )}
 
@@ -1333,6 +1350,72 @@ export default function App() {
         }}
         contests={contests}
       />
+
+      {isAdmin && notificationsOpen && (
+        <div className="notification-panel" role="dialog" aria-label="Notifications and system health">
+          <div className="notification-panel-head">
+            <b>Notifications &amp; system health</b>
+            <button type="button" onClick={() => setNotificationsOpen(false)} aria-label="Close notifications">
+              ×
+            </button>
+          </div>
+          <p className="notification-hint">Daily contest sync, GitHub Actions runs, and new contest alerts</p>
+          <div className="notification-list">
+            {recentAdded
+              .filter((item) => !dismissedNotifications.includes('contest-' + item.id))
+              .slice(0, 6)
+              .map((item) => (
+                <div className="notification-item new-contest" key={'contest-' + item.id}>
+                  <div className="notification-item-title">
+                    <b>
+                      {item.platform} · {item.name}
+                    </b>
+                    <button
+                      type="button"
+                      className="notification-delete"
+                      aria-label="Dismiss contest notification"
+                      onClick={() => dismissNotification('contest-' + item.id)}
+                    >
+                      ×
+                    </button>
+                  </div>
+                  <span>Detected {new Date(item.detectedAt).toLocaleString()}</span>
+                </div>
+              ))}
+            {health?.runs
+              ?.filter((run) => !dismissedNotifications.includes(String(run.id)))
+              .slice(0, 4)
+              .map((run) => (
+                <div className="notification-item" key={run.id}>
+                  <div className="notification-item-title">
+                    <b>
+                      {run.event === 'workflow_dispatch' ? 'Manual sync ' : 'Scheduled sync '}
+                      {run.conclusion || run.status}
+                    </b>
+                    <button type="button" className="notification-delete" onClick={() => dismissNotification(run.id)}>
+                      ×
+                    </button>
+                  </div>
+                  <span>{new Date(run.created_at).toLocaleString()}</span>
+                  <a href={run.html_url} target="_blank" rel="noreferrer">
+                    View run details ↗
+                  </a>
+                </div>
+              ))}
+          </div>
+          <div className="notification-panel-actions">
+            <button type="button" className="notification-enable" onClick={requestNotifications}>
+              {'Notification' in window && Notification.permission === 'granted' ? 'Alerts enabled' : 'Allow alerts'}
+            </button>
+            <button type="button" className="notification-refresh" onClick={checkHealth}>
+              Check now
+            </button>
+            <button type="button" className="notification-clear-all" onClick={clearNotifications}>
+              Clear all
+            </button>
+          </div>
+        </div>
+      )}
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
       <button
