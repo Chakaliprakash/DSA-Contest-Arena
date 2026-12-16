@@ -292,6 +292,7 @@ export default function App() {
   const [solvedAt, setSolvedAt] = useState(() => readStorage('arena-solved-at', {}));
   const [saved, setSaved] = useState(() => readStorage('arena-saved', []));
   const [completed, setCompleted] = useState(() => readStorage('arena-completed-contests', []));
+  const [seenUpcoming, setSeenUpcoming] = useState(() => readStorage('arena-seen-upcoming', []));
   const [lastSync, setLastSync] = useState(null);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -673,8 +674,18 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if ((tab === 'Problems' || (isAdmin && tab === 'Progress & Recommendations')) && !problemsLoaded) {
+    if (problemsLoaded) return;
+    if (tab === 'Problems' || (isAdmin && tab === 'Progress & Recommendations')) {
       loadProblems();
+      return;
+    }
+    if (tab === 'Overview') {
+      if (typeof window.requestIdleCallback === 'function') {
+        const idleId = window.requestIdleCallback(() => loadProblems(), { timeout: 1000 });
+        return () => window.cancelIdleCallback?.(idleId);
+      }
+      const timerId = window.setTimeout(() => loadProblems(), 250);
+      return () => window.clearTimeout(timerId);
     }
   }, [tab, problemsLoaded, isAdmin]);
 
@@ -871,7 +882,22 @@ export default function App() {
   }, [tab, normalizedQuery, topicPool]);
 
   const contestProblems = useCallback((c) => problemIndexes.byContest.get(String(c.id)) || [], [problemIndexes]);
-  const upcomingTotal = useMemo(() => contests.reduce((n, c) => n + (c.phase === 'BEFORE' ? 1 : 0), 0), [contests]);
+  const seenUpcomingSet = useMemo(() => new Set(seenUpcoming), [seenUpcoming]);
+  const upcomingTotal = useMemo(
+    () => contests.reduce((n, c) => n + (c.phase === 'BEFORE' && !seenUpcomingSet.has(contestId(c)) ? 1 : 0), 0),
+    [contests, seenUpcomingSet, contestId]
+  );
+
+  useEffect(() => {
+    if (tab !== 'Upcoming' || !contests.length) return;
+    const currentUpcomingIds = contests.filter((c) => c.phase === 'BEFORE').map((c) => contestId(c));
+    if (!currentUpcomingIds.length) return;
+    const hasUnseen = currentUpcomingIds.some((id) => !seenUpcomingSet.has(id));
+    if (!hasUnseen) return;
+    const merged = [...new Set([...seenUpcoming, ...currentUpcomingIds])];
+    setSeenUpcoming(merged);
+    writeStorage('arena-seen-upcoming', JSON.stringify(merged));
+  }, [tab, contests, seenUpcoming, seenUpcomingSet, contestId]);
 
   const dismissNotification = (id) =>
     setDismissedNotifications((items) => {
@@ -1041,6 +1067,8 @@ export default function App() {
                 solved={solved}
                 solvedAt={solvedAt}
                 saved={saved}
+                problems={problems}
+                solvedSet={solvedSet}
                 problemsCount={problems.length}
                 platformCounts={platformCounts}
                 lastSync={lastSync}
@@ -1139,35 +1167,48 @@ export default function App() {
                 <div>
                   <div className="eyebrow">ABOUT &amp; ADMIN</div>
                   <h1>Prakash Chakali</h1>
-                  <p>Creator &amp; Administrator of DSA Contest Arena.</p>
+                  <p>Software Engineer · Hyderabad · Creator &amp; Administrator of DSA Contest Arena.</p>
                 </div>
               </div>
               <div className="about-grid">
                 <div className="feature-card about-card">
                   <div className="about-profile-row">
-                    <div className="about-avatar">P</div>
+                    <img
+                      src="https://avatars.githubusercontent.com/u/154861416?v=4"
+                      alt="Prakash Chakali"
+                      className="about-photo"
+                    />
                     <div>
                       <b className="about-name">Prakash Chakali</b>
                       <small className="about-role">
-                        Full-Stack &amp; Competitive Programming Enthusiast
+                        Full-Stack Java &amp; React Developer · Hyderabad
                       </small>
                     </div>
                     {isAdmin && <span className="admin-pill-badge">ADMIN</span>}
                   </div>
                   <p>
-                    DSA Contest Arena brings together Codeforces, CodeChef, and LeetCode contest
-                    schedules alongside 26,000+ categorized DSA problems, personal progress tracking,
-                    and cloud sync via Firebase.
+                    Building scalable web platforms, cybersecurity tooling, and competitive programming
+                    workspaces. DSA Contest Arena unifies Codeforces, CodeChef, and LeetCode contests
+                    with 26,000+ categorized DSA problems and Firebase cloud sync.
                   </p>
-                  <div className="feature-actions">
+                  <div className="feature-actions" style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
                     <a
-                      href="https://github.com/Chakaliprakash/DSA-Contest-Arena"
+                      href="https://prakash-chakali-portfolio.vercel.app"
                       target="_blank"
                       rel="noreferrer"
                       className="btn-primary"
                       style={{ textDecoration: 'none' }}
                     >
-                      GitHub Repository ↗
+                      View Portfolio ↗
+                    </a>
+                    <a
+                      href="https://github.com/Chakaliprakash"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-secondary"
+                      style={{ textDecoration: 'none' }}
+                    >
+                      GitHub Profile ↗
                     </a>
                     <button
                       type="button"
@@ -1179,7 +1220,7 @@ export default function App() {
                   </div>
                 </div>
                 <div className="feature-card about-card">
-                  <div className="feature-card-title">WORKSPACE STATUS</div>
+                  <div className="feature-card-title">WORKSPACE &amp; PROJECTS</div>
                   <div className="about-meta-list">
                     <div>
                       <span>Signed in account</span>
@@ -1194,8 +1235,18 @@ export default function App() {
                       <b>{user ? 'Firestore active' : 'Sign in with Google to sync'}</b>
                     </div>
                     <div>
-                      <span>Indexed contests</span>
-                      <b>{contests.length.toLocaleString()}</b>
+                      <span>Portfolio</span>
+                      <a href="https://prakash-chakali-portfolio.vercel.app" target="_blank" rel="noreferrer" className="open-link">
+                        prakash-chakali-portfolio.vercel.app ↗
+                      </a>
+                    </div>
+                    <div>
+                      <span>Featured builds</span>
+                      <span style={{ display: 'inline-flex', gap: '8px', flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+                        <a href="https://sentinelx-sepia.vercel.app" target="_blank" rel="noreferrer" className="open-link">SentinelX</a>
+                        <a href="https://citewise-theta.vercel.app" target="_blank" rel="noreferrer" className="open-link">CiteWise</a>
+                        <a href="https://mysterystay-six.vercel.app" target="_blank" rel="noreferrer" className="open-link">MysteryStay</a>
+                      </span>
                     </div>
                   </div>
                 </div>

@@ -2912,7 +2912,7 @@ select:focus-visible {
   filter: blur(22px) saturate(115%);
 }
 
-.main > :not(.app-bg-blur) {
+.main > :not(.app-bg-blur):not(.sarab-header-wrap) {
   position: relative;
   z-index: 1;
 }
@@ -2991,47 +2991,55 @@ select:focus-visible {
    ========================================================================== */
 .app.theme-light {
   color-scheme: light;
-  --bg-primary: #FFF8F0;
-  --bg-secondary: #FFF1E3;
-  --text-primary: #1A1A1A;
-  --accent-primary: #E12D19;
+  --bg-primary: #FBF9F4;
+  --bg-secondary: #F3EFE4;
+  --text-primary: #14221B;
+  --accent-primary: #132A1F;
+  --gold: #C9A962;
+  --gold-hover: #B69142;
 
-  --bg-canvas: #FFF8F0;
+  --bg-canvas: #FBF9F4;
   --bg-surface: #FFFFFF;
-  --bg-surface-subtle: #FFF4E8;
-  --bg-surface-hover: #FDE9D7;
-  --ink-primary: #1A1A1A;
-  --ink-secondary: #525252;
-  --ink-muted: #737373;
-  --border-subtle: rgba(26, 26, 26, 0.08);
-  --border-medium: rgba(26, 26, 26, 0.14);
-  --accent: #E12D19;
-  --accent-hover: #C82312;
-  --accent-soft: rgba(225, 45, 25, 0.10);
+  --bg-surface-subtle: #F5F2EA;
+  --bg-surface-hover: #EAE4D5;
+  --ink-primary: #14221B;
+  --ink-secondary: #3E4F46;
+  --ink-muted: #65756C;
+  --border-subtle: rgba(19, 42, 31, 0.10);
+  --border-medium: rgba(19, 42, 31, 0.18);
+  --accent: #132A1F;
+  --accent-hover: #1D3D2E;
+  --accent-soft: rgba(19, 42, 31, 0.08);
   --green: #16A34A;
   --green-soft: rgba(22, 163, 74, 0.10);
-  --amber: #D97706;
-  --amber-soft: rgba(217, 119, 6, 0.12);
-  --shadow-sm: 0 4px 16px rgba(26, 26, 26, 0.04);
-  --shadow-md: 0 10px 30px rgba(26, 26, 26, 0.07);
+  --amber: #B69142;
+  --amber-soft: rgba(201, 169, 98, 0.18);
+  --shadow-sm: 0 4px 16px rgba(19, 42, 31, 0.04);
+  --shadow-md: 0 10px 30px rgba(19, 42, 31, 0.08);
 }
 
 .theme-light .app-bg-blur {
   display: none;
 }
 
-/* Sarab Top Utility Bar & Sticky White Navbar */
+/* Sarab Top Utility Bar & Fixed White Navbar (always visible on scroll) */
 .sarab-header-wrap {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 40;
+  left: 0;
+  right: 0;
+  z-index: 60;
+}
+
+.main {
+  padding-top: 92px;
 }
 
 .sarab-utility-bar {
-  background: #141414;
-  color: #E5E5E5;
+  background: #132A1F;
+  color: #E6E2D8;
   font-size: 11.5px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(201, 169, 98, 0.22);
 }
 
 .sarab-utility-inner {
@@ -3061,25 +3069,25 @@ select:focus-visible {
   gap: 5px;
   padding: 3px 10px;
   border-radius: 999px;
-  background: #E12D19;
-  color: #FFFFFF;
+  background: #C9A962;
+  color: #132A1F;
   font-size: 10px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.05em;
 }
 
 .theme-light .topbar {
   position: relative;
   background: #FFFFFF;
-  border-bottom: 1px solid rgba(26, 26, 26, 0.07);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(19, 42, 31, 0.08);
+  box-shadow: 0 2px 12px rgba(19, 42, 31, 0.03);
 }
 
 .sarab-brand-mark {
-  background: linear-gradient(135deg, #F97316, #E12D19) !important;
-  border-radius: 50% !important;
-  color: #FFFFFF !important;
-  box-shadow: 0 4px 12px rgba(225, 45, 25, 0.25) !important;
+  background: #132A1F !important;
+  border-radius: 0 !important;
+  color: #C9A962 !important;
+  box-shadow: none !important;
 }
 
 .topbar-brand-text {
@@ -3090,59 +3098,66 @@ select:focus-visible {
 }
 
 .topbar-brand-name {
-  font-family: var(--font-sans);
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #132A1F;
 }
 
 .topbar-brand-sub {
   font-size: 8.5px;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: var(--ink-muted);
+  color: #B69142;
   margin-top: 2px;
 }
 
 .theme-light .topbar-nav-link {
-  color: #262626;
+  color: #3E4F46;
   font-weight: 500;
 }
 
 .theme-light .topbar-nav-link:hover {
-  background: rgba(225, 45, 25, 0.06);
-  color: #E12D19;
+  background: rgba(19, 42, 31, 0.05);
+  color: #132A1F;
 }
 
 .theme-light .topbar-nav-link.active {
   background: transparent;
-  color: #1A1A1A;
+  color: #132A1F;
   font-weight: 600;
 }
 
 .theme-light .topbar-nav-link.active::after {
-  background: #E12D19;
+  background: #C9A962;
   height: 2.5px;
 }
 
 .theme-light .topbar-btn.primary {
-  background: #E12D19;
-  border-color: #E12D19;
-  border-radius: 999px;
+  background: #C9A962;
+  border-color: #C9A962;
+  border-radius: 8px;
   padding: 0 16px;
-  color: #FFFFFF;
+  color: #132A1F;
+  font-weight: 700;
 }
 
 .theme-light .topbar-btn.primary:hover {
-  background: #C82312;
-  border-color: #C82312;
+  background: #B69142;
+  border-color: #B69142;
 }
 
-/* Sarab Editorial Hero & Floating Stat Cards */
+/* Editorial Hero (Deep Forest Green + Gold) */
 .theme-light .overview-hero {
-  background: radial-gradient(circle at 85% 30%, rgba(249, 115, 22, 0.12), transparent 55%), #FFF8F0;
-  border: 1px solid rgba(225, 45, 25, 0.08);
+  background: linear-gradient(135deg, #132A1F 0%, #193729 100%);
+  border: 1px solid rgba(201, 169, 98, 0.25);
   padding: 36px 34px;
+  color: #FBF9F4;
+}
+
+.theme-light .overview-hero p {
+  color: #D5D2C8;
 }
 
 .theme-light .overview-hero-bg {
@@ -3155,29 +3170,52 @@ select:focus-visible {
   gap: 6px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: #FFFFFF;
-  border: 1px solid rgba(26, 26, 26, 0.08);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  background: rgba(201, 169, 98, 0.14);
+  border: 1px solid rgba(201, 169, 98, 0.35);
+  box-shadow: none;
   font-size: 11.5px;
   font-weight: 600;
-  color: var(--ink-primary);
+  color: #E7D5A7;
 }
 
 .sarab-rating-pill svg {
-  color: #F97316;
+  color: #C9A962;
 }
 
 .overview-hero h1 {
-  font-family: var(--font-sans);
-  font-size: 34px;
-  font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -0.035em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
   margin: 14px 0 10px;
+  color: #FBF9F4;
 }
 
 .overview-hero h1 span {
-  color: var(--accent);
+  color: #C9A962;
+}
+
+.theme-light .overview-hero .btn-primary {
+  background: #C9A962;
+  border-color: #C9A962;
+  color: #132A1F;
+  font-weight: 700;
+}
+
+.theme-light .overview-hero .btn-primary:hover {
+  background: #B69142;
+  border-color: #B69142;
+}
+
+.theme-light .overview-hero .btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(201, 169, 98, 0.35);
+  color: #FBF9F4;
+}
+
+.theme-light .overview-hero .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .sarab-hero-showcase {
@@ -3257,11 +3295,12 @@ select:focus-visible {
 .sarab-marquee {
   width: 100%;
   overflow: hidden;
-  background: var(--accent);
-  color: #FFFFFF;
+  background: #132A1F;
+  color: #E7D5A7;
   border-radius: 12px;
   padding: 11px 0;
-  box-shadow: 0 6px 20px rgba(225, 45, 25, 0.20);
+  border: 1px solid rgba(201, 169, 98, 0.25);
+  box-shadow: 0 6px 20px rgba(19, 42, 31, 0.14);
 }
 
 .sarab-marquee-track {
@@ -3289,7 +3328,7 @@ select:focus-visible {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.7);
+  background: #C9A962;
 }
 
 @keyframes sarabMarquee {
@@ -3319,26 +3358,26 @@ select:focus-visible {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #B69142;
 }
 
 .sarab-section-heading h2 {
   margin: 0;
-  font-family: var(--font-sans);
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .sarab-section-heading h2 span {
-  color: var(--accent);
+  color: #B69142;
 }
 
 .sarab-heading-bar {
   width: 44px;
   height: 3px;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--accent), #F97316);
+  background: linear-gradient(90deg, #132A1F, #C9A962);
 }
 
 .sarab-section-heading p {
@@ -3618,7 +3657,7 @@ select:focus-visible {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #F97316, #E12D19);
+  background: linear-gradient(135deg, #132A1F, #C9A962);
   color: #FFFFFF;
   font-size: 18px;
   font-weight: 800;
@@ -3709,4 +3748,132 @@ select:focus-visible {
   .about-grid {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* Custom Cropped Bird Logo & 3-Segment DSA Progress Wheel */
+.brand-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.about-photo {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.tuf-wheel-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex: 1;
+}
+
+.tuf-wheel-card.is-compact {
+  gap: 16px;
+}
+
+.tuf-wheel-ring {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+}
+
+.tuf-wheel-card.is-compact .tuf-wheel-ring {
+  width: 96px;
+  height: 96px;
+}
+
+.tuf-wheel-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.tuf-wheel-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.tuf-wheel-center strong {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  letter-spacing: -0.02em;
+}
+
+.tuf-wheel-center span {
+  font-size: 10.5px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.tuf-tier-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.tuf-tier-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tuf-tier-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.tuf-tier-label i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tuf-tier-count {
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.tuf-tier-count b {
+  color: var(--ink-primary);
+  font-weight: 700;
 }

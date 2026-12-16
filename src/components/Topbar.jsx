@@ -77,12 +77,8 @@ export default function Topbar({
             className="topbar-brand"
             onClick={() => onSelectTab('Overview')}
           >
-            <span className="brand-mark sarab-brand-mark">
-              <svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true">
-                <path d="M24 23L14 32L24 41" fill="none" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M40 23L50 32L40 41" fill="none" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M35 19L29 45" fill="none" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" />
-              </svg>
+            <span className="brand-logo-wrap">
+              <img src="/images/brand-logo.png" alt="" className="brand-logo-img" />
             </span>
             <span className="topbar-brand-text">
               <b className="topbar-brand-name">Contest Arena</b>

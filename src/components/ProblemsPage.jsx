@@ -17,6 +17,7 @@ import {
   getProblemCategory,
 } from '../utils/problemCategories';
 import PlatformIcon from './PlatformIcon';
+import DsaProgressWheel from './DsaProgressWheel';
 
 const PLATFORMS = ['All platforms', 'Codeforces', 'CodeChef', 'LeetCode'];
 const DIFFICULTIES = [
@@ -34,20 +35,18 @@ const STATUSES = [
 
 const INITIAL_PAGE_SIZE = 10;
 const PAGE_INCREMENT = 10;
-const INITIAL_CATEGORY_COUNT = 10;
-const CATEGORY_INCREMENT = 10;
-const WHEEL_RADIUS = 40;
-const WHEEL_CIRCUMFERENCE = 2 * Math.PI * WHEEL_RADIUS;
 
-const QUICK_TOPICS = [
-  'Arrays & Prefix Sum',
-  'Binary Search',
-  'Strings',
-  'Linked List',
-  'Stack & Queues',
-  'Trees & Binary Trees',
-  'Graphs',
-  'Dynamic Programming',
+const DSA_PATTERNS = [
+  'Two Pointers',
+  'Sliding Window',
+  'Prefix Sum',
+  'Monotonic Stack',
+  'Memoization',
+  'Backtracking',
+  'Union-Find',
+  'Bitmask',
+  'Topological Sort',
+  'Divide and Conquer',
 ];
 
 const ProblemItem = memo(function ProblemItem({
@@ -273,8 +272,8 @@ export default function ProblemsPage({
   const [statusFilter, setStatusFilter] = useState('all');
   const [bookmarkedOnly, setBookmarkedOnly] = useState(false);
   const [activeTopic, setActiveTopic] = useState(null);
+  const [activePattern, setActivePattern] = useState(null);
   const [expandedCategories, setExpandedCategories] = useState(() => new Set());
-  const [visibleCategoryCount, setVisibleCategoryCount] = useState(INITIAL_CATEGORY_COUNT);
   const [suggestionsDismissed, setSuggestionsDismissed] = useState(false);
 
   const onToggleSolvedRef = useRef(onToggleSolved);
@@ -292,7 +291,6 @@ export default function ProblemsPage({
   useEffect(() => {
     if (!jumpTopic) return;
     setActiveTopic(jumpTopic);
-    setVisibleCategoryCount(INITIAL_CATEGORY_COUNT);
     setExpandedCategories((prev) => {
       if (prev.has(jumpTopic)) return prev;
       const next = new Set(prev);
@@ -349,60 +347,31 @@ export default function ProblemsPage({
     return result;
   }, [problems]);
 
-  // Compute overall and per-category progress dynamically from solvedSet.
-  const { categoriesWithProgress, totalCount, completedCount, remainingCount, overallPct, bookmarkedCount } =
-    useMemo(() => {
-      let total = 0;
-      let done = 0;
-      let bookmarked = 0;
-
-      const withProgress = indexedCategories.map((cat) => {
-        let catDone = 0;
-        for (const p of cat.problems) {
-          if (solvedSet.has(p.id)) catDone++;
-          if (savedSet.has(p.id)) bookmarked++;
-        }
-        total += cat.problems.length;
-        done += catDone;
-        return {
-          ...cat,
-          doneCount: catDone,
-        };
-      });
-
-      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
-      return {
-        categoriesWithProgress: withProgress,
-        totalCount: total,
-        completedCount: done,
-        remainingCount: Math.max(0, total - done),
-        overallPct: pct,
-        bookmarkedCount: bookmarked,
-      };
-    }, [indexedCategories, solvedSet, savedSet]);
-
-  const availableQuickTopics = useMemo(() => {
-    const present = new Set(categoriesWithProgress.map((c) => c.name));
-    return QUICK_TOPICS.filter((topic) => present.has(topic));
-  }, [categoriesWithProgress]);
-
-  const platformSummary = useMemo(() => {
-    const counts = { Codeforces: 0, CodeChef: 0, LeetCode: 0 };
-    for (const p of problems) {
-      if (p.platform && Object.prototype.hasOwnProperty.call(counts, p.platform)) {
-        counts[p.platform]++;
+  const { categoriesWithProgress, totalCount, completedCount, remainingCount, bookmarkedCount } = useMemo(() => {
+    let total = 0;
+    let done = 0;
+    let bookmarked = 0;
+    const withProgress = indexedCategories.map((cat) => {
+      let catDone = 0;
+      for (const p of cat.problems) {
+        if (solvedSet.has(p.id)) catDone++;
+        if (savedSet.has(p.id)) bookmarked++;
       }
-    }
-    return [
-      { label: 'CF', full: 'Codeforces', count: counts.Codeforces },
-      { label: 'CC', full: 'CodeChef', count: counts.CodeChef },
-      { label: 'LC', full: 'LeetCode', count: counts.LeetCode },
-    ].filter((item) => item.count > 0);
-  }, [problems]);
-
-  const clampedPct = Math.max(0, Math.min(100, overallPct));
-  const isAllComplete = totalCount > 0 && completedCount === totalCount;
-  const wheelDashOffset = WHEEL_CIRCUMFERENCE * (1 - clampedPct / 100);
+      total += cat.problems.length;
+      done += catDone;
+      return {
+        ...cat,
+        doneCount: catDone,
+      };
+    });
+    return {
+      categoriesWithProgress: withProgress,
+      totalCount: total,
+      completedCount: done,
+      remainingCount: Math.max(0, total - done),
+      bookmarkedCount: bookmarked,
+    };
+  }, [indexedCategories, solvedSet, savedSet]);
 
   const isFiltering =
     platform !== 'All platforms' ||
@@ -410,6 +379,7 @@ export default function ProblemsPage({
     statusFilter !== 'all' ||
     bookmarkedOnly ||
     activeTopic !== null ||
+    activePattern !== null ||
     deferredQuery.length > 0;
 
   // Filter problems within each category without losing category context.
@@ -425,6 +395,7 @@ export default function ProblemsPage({
       }));
     }
 
+    const patternKey = activePattern ? activePattern.toLowerCase().replace(/[-_]+/g, ' ') : '';
     const matched = [];
     for (const cat of sourceCategories) {
       const catMatchesQuery =
@@ -436,6 +407,7 @@ export default function ProblemsPage({
         if (statusFilter === 'completed' && !solvedSet.has(p.id)) return false;
         if (statusFilter === 'incomplete' && solvedSet.has(p.id)) return false;
         if (bookmarkedOnly && !savedSet.has(p.id)) return false;
+        if (patternKey && !p._searchText.includes(patternKey)) return false;
         if (deferredQuery && !catMatchesQuery && !p._searchText.includes(deferredQuery)) {
           return false;
         }
@@ -454,6 +426,7 @@ export default function ProblemsPage({
     isFiltering,
     categoriesWithProgress,
     activeTopic,
+    activePattern,
     platform,
     difficultyFilter,
     statusFilter,
@@ -481,24 +454,12 @@ export default function ProblemsPage({
     setExpandedCategories(new Set());
   }, []);
 
-  const handleSelectTopic = useCallback((topicName) => {
-    setVisibleCategoryCount(INITIAL_CATEGORY_COUNT);
-    if (!topicName) {
-      setActiveTopic(null);
+  const handleSelectPattern = useCallback((patternName) => {
+    if (!patternName) {
+      setActivePattern(null);
       return;
     }
-    setActiveTopic((prev) => {
-      const next = prev === topicName ? null : topicName;
-      if (next) {
-        setExpandedCategories((exp) => {
-          if (exp.has(next)) return exp;
-          const updated = new Set(exp);
-          updated.add(next);
-          return updated;
-        });
-      }
-      return next;
-    });
+    setActivePattern((prev) => (prev === patternName ? null : patternName));
   }, []);
 
   const resetFilters = useCallback(() => {
@@ -508,7 +469,7 @@ export default function ProblemsPage({
     setStatusFilter('all');
     setBookmarkedOnly(false);
     setActiveTopic(null);
-    setVisibleCategoryCount(INITIAL_CATEGORY_COUNT);
+    setActivePattern(null);
     setSuggestionsDismissed(false);
   }, [onQueryChange, onPlatformChange]);
 
@@ -580,144 +541,7 @@ export default function ProblemsPage({
           </div>
 
           <div className="dsa-header-progress-summary">
-            <div
-              className="dsa-progress-wheel-row"
-              style={{ display: 'flex', alignItems: 'center', gap: '16px' }}
-            >
-              <div
-                className="dsa-wheel-wrap"
-                style={{ position: 'relative', width: '96px', height: '96px', flexShrink: 0 }}
-              >
-                <svg
-                  className="dsa-progress-wheel"
-                  width="96"
-                  height="96"
-                  viewBox="0 0 96 96"
-                  aria-hidden="true"
-                >
-                  <circle
-                    className="dsa-wheel-track"
-                    cx="48"
-                    cy="48"
-                    r={WHEEL_RADIUS}
-                  />
-                  <circle
-                    className={`dsa-wheel-arc${isAllComplete ? ' complete' : ''}`}
-                    cx="48"
-                    cy="48"
-                    r={WHEEL_RADIUS}
-                    strokeDasharray={WHEEL_CIRCUMFERENCE}
-                    strokeDashoffset={wheelDashOffset}
-                    transform="rotate(-90 48 48)"
-                  />
-                </svg>
-                <div
-                  className="dsa-wheel-center"
-                  style={{
-                    position: 'absolute',
-                    inset: 0,
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    pointerEvents: 'none',
-                    lineHeight: 1.05,
-                  }}
-                >
-                  <strong
-                    style={{
-                      fontSize: '20px',
-                      fontWeight: 700,
-                      letterSpacing: '-0.03em',
-                      fontVariantNumeric: 'tabular-nums',
-                      color: isAllComplete ? 'var(--green)' : 'var(--ink-primary)',
-                    }}
-                  >
-                    {overallPct}%
-                  </strong>
-                  <span
-                    style={{
-                      fontSize: '10.5px',
-                      fontWeight: 600,
-                      textTransform: 'uppercase',
-                      letterSpacing: '0.04em',
-                      color: 'var(--ink-tertiary)',
-                      marginTop: '2px',
-                    }}
-                  >
-                    Done
-                  </span>
-                </div>
-              </div>
-
-              <div
-                className="dsa-progress-details"
-                style={{
-                  flex: '1 1 auto',
-                  minWidth: 0,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '8px',
-                }}
-              >
-                <div className="dsa-overall-fraction">
-                  <strong>{completedCount.toLocaleString()}</strong>
-                  <span>/ {totalCount.toLocaleString()}</span>
-                  <span
-                    className="dsa-overall-pct"
-                    style={{
-                      color: isAllComplete
-                        ? 'var(--green)'
-                        : 'var(--ink-secondary)',
-                      fontWeight: 600,
-                    }}
-                  >
-                    {remainingCount.toLocaleString()} left
-                  </span>
-                </div>
-                <div
-                  className="dsa-overall-bar-track"
-                  role="progressbar"
-                  aria-valuenow={overallPct}
-                  aria-valuemin={0}
-                  aria-valuemax={100}
-                  aria-label={`Overall problem completion: ${overallPct}%`}
-                >
-                  <div
-                    className={`dsa-overall-bar-fill${isAllComplete ? ' complete' : ''}`}
-                    style={{ width: `${overallPct}%` }}
-                  />
-                </div>
-                {platformSummary.length > 0 && (
-                  <div
-                    className="dsa-platform-dist"
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      flexWrap: 'wrap',
-                      gap: '6px 10px',
-                      fontSize: '11.5px',
-                      color: 'var(--ink-secondary)',
-                      fontVariantNumeric: 'tabular-nums',
-                    }}
-                  >
-                    {platformSummary.map((item) => (
-                      <span
-                        key={item.full}
-                        title={`${item.full}: ${item.count.toLocaleString()} problems`}
-                        style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}
-                      >
-                        <PlatformIcon platform={item.full} size={12} />
-                        <strong style={{ fontWeight: 600, color: 'var(--ink-primary)' }}>
-                          {item.label}
-                        </strong>{' '}
-                        {item.count.toLocaleString()}
-                      </span>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </div>
+            <DsaProgressWheel problems={problems} solvedSet={solvedSet} compact />
           </div>
         </div>
 
@@ -741,27 +565,27 @@ export default function ProblemsPage({
         </div>
       </header>
 
-      {/* Quick Topic Jump Bar */}
-      <nav className="dsa-topic-shelf" aria-label="Quick topic filter">
+      {/* Quick Pattern Filter Shelf */}
+      <nav className="dsa-topic-shelf" aria-label="Quick pattern filter">
         <button
           type="button"
-          className={`dsa-topic-pill${activeTopic === null ? ' active' : ''}`}
-          onClick={() => handleSelectTopic(null)}
-          aria-pressed={activeTopic === null}
+          className={`dsa-topic-pill${activePattern === null ? ' active' : ''}`}
+          onClick={() => handleSelectPattern(null)}
+          aria-pressed={activePattern === null}
         >
-          All Topics
+          All Patterns
         </button>
-        {availableQuickTopics.map((topic) => {
-          const isActive = activeTopic === topic;
+        {DSA_PATTERNS.map((pattern) => {
+          const isActive = activePattern === pattern;
           return (
             <button
-              key={topic}
+              key={pattern}
               type="button"
               className={`dsa-topic-pill${isActive ? ' active' : ''}`}
-              onClick={() => handleSelectTopic(topic)}
+              onClick={() => handleSelectPattern(pattern)}
               aria-pressed={isActive}
             >
-              {topic}
+              {pattern}
             </button>
           );
         })}
@@ -905,7 +729,7 @@ export default function ProblemsPage({
         </div>
       </div>
 
-      {/* Category Accordion List (10-first pagination for speed) */}
+      {/* Category Accordion List (Show all categories; 10-first pagination inside each expanded category) */}
       {filteredCategories.length === 0 ? (
         <div className="empty">
           <b>No matching problems found</b>
@@ -915,56 +739,29 @@ export default function ProblemsPage({
           </button>
         </div>
       ) : (
-        <>
-          <div className="dsa-category-list">
-            {filteredCategories.slice(0, visibleCategoryCount).map(({ category, matchingProblems }, index) => {
-              const isExpanded =
-                expandedCategories.has(category.name) ||
-                activeTopic === category.name ||
-                (isFiltering && deferredQuery.length > 0 && index < 2 && expandedCategories.size === 0);
+        <div className="dsa-category-list">
+          {filteredCategories.map(({ category, matchingProblems }, index) => {
+            const isExpanded =
+              expandedCategories.has(category.name) ||
+              activeTopic === category.name ||
+              (isFiltering && deferredQuery.length > 0 && index < 2 && expandedCategories.size === 0);
 
-              return (
-                <CategoryRow
-                  key={category.name}
-                  category={category}
-                  matchingProblems={matchingProblems}
-                  isFiltering={isFiltering}
-                  isExpanded={isExpanded}
-                  onToggleExpand={toggleExpand}
-                  solvedSet={solvedSet}
-                  savedSet={savedSet}
-                  onToggleSolved={handleToggleSolved}
-                  onToggleSaved={handleToggleSaved}
-                />
-              );
-            })}
-          </div>
-
-          {filteredCategories.length > visibleCategoryCount && (
-            <div className="dsa-category-pagination">
-              <span className="dsa-pagination-meta">
-                Showing <b>{visibleCategoryCount}</b> of <b>{filteredCategories.length}</b> categories
-              </span>
-              <div className="dsa-pagination-actions">
-                <button
-                  type="button"
-                  className="dsa-load-more-btn"
-                  onClick={() => setVisibleCategoryCount((n) => n + CATEGORY_INCREMENT)}
-                >
-                  Load {Math.min(CATEGORY_INCREMENT, filteredCategories.length - visibleCategoryCount)} more categories (
-                  {filteredCategories.length - visibleCategoryCount} remaining)
-                </button>
-                <button
-                  type="button"
-                  className="dsa-text-btn"
-                  onClick={() => setVisibleCategoryCount(filteredCategories.length)}
-                >
-                  Show all
-                </button>
-              </div>
-            </div>
-          )}
-        </>
+            return (
+              <CategoryRow
+                key={category.name}
+                category={category}
+                matchingProblems={matchingProblems}
+                isFiltering={isFiltering}
+                isExpanded={isExpanded}
+                onToggleExpand={toggleExpand}
+                solvedSet={solvedSet}
+                savedSet={savedSet}
+                onToggleSolved={handleToggleSolved}
+                onToggleSaved={handleToggleSaved}
+              />
+            );
+          })}
+        </div>
       )}
     </div>
   );

@@ -11,6 +11,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import PlatformIcon from './PlatformIcon';
+import DsaProgressWheel from './DsaProgressWheel';
 
 function formatCountdown(startTimeSeconds) {
   if (!startTimeSeconds) return 'Scheduled';
@@ -55,6 +56,8 @@ export default function OverviewDashboard({
   solved,
   solvedAt,
   saved,
+  problems = [],
+  solvedSet,
   problemsCount,
   platformCounts,
   lastSync,
@@ -186,7 +189,7 @@ export default function OverviewDashboard({
         </div>
       </div>
 
-      {/* Browse by Category Section (Sarab Screenshot 3) */}
+      {/* Browse by Category Section (Minimal & Concise) */}
       <section className="sarab-section">
         <div className="sarab-section-heading">
           <span className="sarab-script-eyebrow">What We Practice</span>
@@ -194,7 +197,6 @@ export default function OverviewDashboard({
             Browse by <span>Category</span>
           </h2>
           <div className="sarab-heading-bar" />
-          <p>Jump straight into core DSA topics or explore live contest schedules across platforms.</p>
         </div>
 
         <div className="sarab-category-showcase">
@@ -207,60 +209,9 @@ export default function OverviewDashboard({
             >
               <span className="sarab-cat-tag">{cat.tag}</span>
               <b>{cat.name}</b>
-              <small>{cat.desc}</small>
             </button>
           ))}
         </div>
-      </section>
-
-      {/* KPI Strip */}
-      <section className="kpi-grid" aria-label="Key metrics">
-        <button type="button" className="kpi-card" onClick={() => onNavigate('Past contests')}>
-          <div className="kpi-top">
-            <span className="kpi-label">Total Contests</span>
-            <Trophy size={15} className="kpi-icon blue" />
-          </div>
-          <strong className="kpi-value">{totalContests.toLocaleString()}</strong>
-          <span className="kpi-sub">Synced from 3 platforms</span>
-        </button>
-
-        <button type="button" className="kpi-card" onClick={() => onNavigate('Upcoming')}>
-          <div className="kpi-top">
-            <span className="kpi-label">Upcoming</span>
-            <CalendarDays size={15} className="kpi-icon indigo" />
-          </div>
-          <strong className="kpi-value">{upcoming.length.toLocaleString()}</strong>
-          <span className="kpi-sub">Scheduled rounds</span>
-        </button>
-
-        <button type="button" className="kpi-card" onClick={() => onNavigate('Completed contests')}>
-          <div className="kpi-top">
-            <span className="kpi-label">Completed Contests</span>
-            <CheckCircle2 size={15} className="kpi-icon green" />
-          </div>
-          <strong className="kpi-value">{completed.length.toLocaleString()}</strong>
-          <span className="kpi-sub">Tracked in workspace</span>
-        </button>
-
-        <button type="button" className="kpi-card" onClick={() => onNavigate('Problems')}>
-          <div className="kpi-top">
-            <span className="kpi-label">Problems Solved</span>
-            <Code2 size={15} className="kpi-icon green" />
-          </div>
-          <strong className="kpi-value">{solved.length.toLocaleString()}</strong>
-          <span className="kpi-sub">
-            {problemsCount > 0 ? `of ${problemsCount.toLocaleString()} indexed` : 'Open Problems to load'}
-          </span>
-        </button>
-
-        <button type="button" className="kpi-card" onClick={() => onNavigate('Bookmarked')}>
-          <div className="kpi-top">
-            <span className="kpi-label">Bookmarked</span>
-            <Bookmark size={15} className="kpi-icon amber" />
-          </div>
-          <strong className="kpi-value">{saved.length.toLocaleString()}</strong>
-          <span className="kpi-sub">Saved for review</span>
-        </button>
       </section>
 
       {/* 3-Column Bento Showcase */}
@@ -343,30 +294,12 @@ export default function OverviewDashboard({
 
         <article className="bento-card">
           <div className="bento-head">
-            <span className="bento-title">7-Day Practice Trend</span>
-            <span className="bento-muted">{weeklyActivity.total} solved this week</span>
-          </div>
-          <div className="trend-bars">
-            {weeklyActivity.days.map((d, i) => (
-              <div key={d.label + i} className="trend-day">
-                <div className="trend-track">
-                  <span
-                    style={{
-                      height: `${d.count > 0 ? Math.max(14, Math.round((d.count / weeklyActivity.max) * 100)) : 6}%`,
-                      opacity: d.count > 0 ? 1 : 0.35,
-                    }}
-                    title={`${d.label}: ${d.count} solved`}
-                  />
-                </div>
-                <small>{d.label}</small>
-              </div>
-            ))}
-          </div>
-          <div className="bento-foot-actions">
+            <span className="bento-title">DSA Progress</span>
             <button type="button" className="bento-link" onClick={() => onNavigate('Problems')}>
-              <Layers size={13} /> Open DSA Problem Sheet →
+              Open Sheet →
             </button>
           </div>
+          <DsaProgressWheel problems={problems} solvedSet={solvedSet} />
         </article>
       </section>
     </div>
