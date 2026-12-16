@@ -1229,10 +1229,10 @@ export default function App() {
                     {isAdmin && <span className="admin-pill-badge">ADMIN</span>}
                   </div>
                   <p>
-                    Hey, I&apos;m Prakash! I got tired of juggling ten different tabs across Codeforces,
-                    CodeChef, LeetCode, and scattered DSA sheets just to keep track of my daily practice —
-                    so I built DSA Contest Arena as one focused home to stay consistent, upsolve after
-                    contests, and actually see progress add up over time.
+                    Hey, I&apos;m Prakash — a developer from Hyderabad who loves building clean,
+                    fast software, solving DSA problems, and competing in coding contests. I enjoy
+                    turning everyday ideas into practical products and sharpening my problem-solving
+                    skills one day at a time.
                   </p>
                   <div className="feature-actions" style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
                     <a
