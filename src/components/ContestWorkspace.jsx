@@ -87,12 +87,8 @@ export default function ContestWorkspace({
   const contestTabs = [
     { id: 'Past contests', label: 'Past Contests' },
     { id: 'Upcoming', label: 'Upcoming', count: upcomingCount },
-    ...(isAdmin
-      ? [
-          { id: 'Completed contests', label: 'Completed', count: completedCount },
-          { id: 'Bookmarked', label: 'Bookmarked', count: bookmarkedCount },
-        ]
-      : []),
+    { id: 'Completed contests', label: 'Completed', count: completedCount },
+    { id: 'Bookmarked', label: 'Bookmarked', count: bookmarkedCount },
   ];
 
   return (
@@ -293,30 +289,26 @@ export default function ContestWorkspace({
                   </div>
 
                   <div className="cw-row-actions">
-                    {isAdmin && (
-                      <>
-                        <button
-                          type="button"
-                          className={`cw-icon-action${isDone ? ' done' : ''}`}
-                          onClick={() => onToggleCompleted(id)}
-                          title={isDone ? 'Completed — click to undo' : 'Mark contest completed'}
-                          aria-label={isDone ? 'Mark contest incomplete' : 'Mark contest completed'}
-                          aria-pressed={isDone}
-                        >
-                          <Check size={14} strokeWidth={2.5} />
-                        </button>
-                        <button
-                          type="button"
-                          className={`cw-icon-action${isMarked ? ' marked' : ''}`}
-                          onClick={() => onToggleSaved(id)}
-                          title={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
-                          aria-label={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
-                          aria-pressed={isMarked}
-                        >
-                          <Bookmark size={14} fill={isMarked ? 'currentColor' : 'none'} />
-                        </button>
-                      </>
-                    )}
+                    <button
+                      type="button"
+                      className={`cw-icon-action${isDone ? ' done' : ''}`}
+                      onClick={() => onToggleCompleted(id)}
+                      title={isDone ? 'Completed — click to undo' : 'Mark contest completed'}
+                      aria-label={isDone ? 'Mark contest incomplete' : 'Mark contest completed'}
+                      aria-pressed={isDone}
+                    >
+                      <Check size={14} strokeWidth={2.5} />
+                    </button>
+                    <button
+                      type="button"
+                      className={`cw-icon-action${isMarked ? ' marked' : ''}`}
+                      onClick={() => onToggleSaved(id)}
+                      title={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
+                      aria-label={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
+                      aria-pressed={isMarked}
+                    >
+                      <Bookmark size={14} fill={isMarked ? 'currentColor' : 'none'} />
+                    </button>
                     <a
                       href={c.url || '#'}
                       target="_blank"
@@ -348,29 +340,25 @@ export default function ContestWorkspace({
                     <span>{c.platform}</span>
                   </span>
                   <div className="card-actions">
-                    {isAdmin && (
-                      <>
-                        <button
-                          type="button"
-                          className={`complete-mark${isDone ? ' done' : ''}`}
-                          title={isDone ? 'Completed — click to undo' : 'Mark contest as completed'}
-                          aria-label={isDone ? 'Mark contest incomplete' : 'Mark contest completed'}
-                          aria-pressed={isDone}
-                          onClick={() => onToggleCompleted(id)}
-                        >
-                          <Check size={14} strokeWidth={2.6} />
-                        </button>
-                        <button
-                          type="button"
-                          className={`bookmark${isMarked ? ' marked' : ''}`}
-                          title={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
-                          aria-label={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
-                          onClick={() => onToggleSaved(id)}
-                        >
-                          <Bookmark size={15} fill={isMarked ? 'currentColor' : 'none'} />
-                        </button>
-                      </>
-                    )}
+                    <button
+                      type="button"
+                      className={`complete-mark${isDone ? ' done' : ''}`}
+                      title={isDone ? 'Completed — click to undo' : 'Mark contest as completed'}
+                      aria-label={isDone ? 'Mark contest incomplete' : 'Mark contest completed'}
+                      aria-pressed={isDone}
+                      onClick={() => onToggleCompleted(id)}
+                    >
+                      <Check size={14} strokeWidth={2.6} />
+                    </button>
+                    <button
+                      type="button"
+                      className={`bookmark${isMarked ? ' marked' : ''}`}
+                      title={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
+                      aria-label={isMarked ? 'Remove bookmark' : 'Bookmark contest'}
+                      onClick={() => onToggleSaved(id)}
+                    >
+                      <Bookmark size={15} fill={isMarked ? 'currentColor' : 'none'} />
+                    </button>
                   </div>
                 </div>
                 <h3>{c.name}</h3>

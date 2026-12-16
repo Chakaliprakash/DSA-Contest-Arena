@@ -32,7 +32,7 @@ export default function Topbar({
     { id: 'Overview', label: 'Overview' },
     { id: 'Problems', label: 'Problems' },
     { id: 'Past contests', label: 'Contests', badge: upcomingCount > 0 ? upcomingCount : null, activeMatch: isContestSection },
-    ...(isAdmin ? [{ id: 'Progress & Recommendations', label: 'Analytics' }] : []),
+    { id: 'Progress & Recommendations', label: 'Analytics' },
     { id: 'About', label: 'About' },
   ];
 

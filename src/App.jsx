@@ -774,7 +774,7 @@ export default function App() {
 
   useEffect(() => {
     if (problemsLoaded) return;
-    if (tab === 'Problems' || (isAdmin && tab === 'Progress & Recommendations')) {
+    if (tab === 'Problems' || tab === 'Progress & Recommendations') {
       loadProblems();
       return;
     }
@@ -786,7 +786,7 @@ export default function App() {
       const timerId = window.setTimeout(() => loadProblems(), 250);
       return () => window.clearTimeout(timerId);
     }
-  }, [tab, problemsLoaded, isAdmin]);
+  }, [tab, problemsLoaded]);
 
   useEffect(() => {
     writeStorage('arena-theme', theme);
@@ -1039,7 +1039,8 @@ export default function App() {
     'Past contests',
     'Problems',
     'Upcoming',
-    ...(isAdmin ? ['Completed contests', 'Bookmarked'] : []),
+    'Completed contests',
+    'Bookmarked',
     'Progress & Recommendations',
     'About',
     'Install app',
@@ -1449,11 +1450,7 @@ export default function App() {
 
               {tab === 'Progress & Recommendations' && (
                 <>
-                  {!isAdmin ? (
-                    <div className="feature-card">
-                      Sign in as admin to view personalised recommendations, or use the Overview &amp; Problems tabs directly.
-                    </div>
-                  ) : problemsLoading && !problemsLoaded ? (
+                  {problemsLoading && !problemsLoaded ? (
                     <div className="feature-card">
                       <RefreshCw className="spin" /> Loading problem catalogue…
                     </div>
