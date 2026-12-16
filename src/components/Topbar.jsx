@@ -182,7 +182,7 @@ export default function Topbar({
                 <button
                   type="button"
                   className="admin-pill-badge"
-                  onClick={() => onTabChange('About')}
+                  onClick={() => onSelectTab('About')}
                   title="Open Admin & Signed-in Users"
                   style={{ cursor: 'pointer', border: 'none' }}
                 >
