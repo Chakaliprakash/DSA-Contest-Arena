@@ -279,6 +279,31 @@ function RecommendationWorkspace({ problems, solved, onLoad, loading }) {
   );
 }
 
+const TAB_TO_HASH = {
+  Overview: '#overview',
+  Problems: '#problems',
+  'Past contests': '#contests',
+  Upcoming: '#upcoming',
+  'Completed contests': '#completed',
+  Bookmarked: '#bookmarked',
+  'Progress & Recommendations': '#analytics',
+  About: '#about',
+  'Install app': '#install',
+  'Sync health': '#sync',
+};
+
+const HASH_TO_TAB = Object.fromEntries(Object.entries(TAB_TO_HASH).map(([k, v]) => [v, k]));
+
+const getInitialTab = () => {
+  try {
+    const fromHash = HASH_TO_TAB[window.location.hash.toLowerCase()];
+    if (fromHash) return fromHash;
+    const saved = localStorage.getItem('arena-active-tab');
+    if (saved && TAB_TO_HASH[saved]) return saved;
+  } catch {}
+  return 'Overview';
+};
+
 export default function App() {
   const [contests, setContests] = useState([]);
   const [problems, setProblems] = useState([]);
@@ -287,7 +312,7 @@ export default function App() {
   const [division, setDivision] = useState('All divisions');
   const [query, setQuery] = useState('');
   const [sortOrder, setSortOrder] = useState('desc');
-  const [tab, setTab] = useState('Overview');
+  const [tab, setTab] = useState(getInitialTab);
   const [solved, setSolved] = useState(() => readStorage('arena-solved', []));
   const [solvedAt, setSolvedAt] = useState(() => readStorage('arena-solved-at', {}));
   const [saved, setSaved] = useState(() => readStorage('arena-saved', []));
@@ -466,6 +491,23 @@ export default function App() {
       }
       return nextTab;
     });
+  }, []);
+
+  useEffect(() => {
+    writeStorage('arena-active-tab', tab);
+    const targetHash = TAB_TO_HASH[tab];
+    if (targetHash && window.location.hash.toLowerCase() !== targetHash) {
+      window.history.replaceState(null, '', targetHash);
+    }
+  }, [tab]);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      const next = HASH_TO_TAB[window.location.hash.toLowerCase()];
+      if (next) setTab(next);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
   const focusGlobalSearch = useCallback(() => {
