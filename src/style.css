@@ -3220,20 +3220,20 @@ select:focus-visible {
 
 .sarab-hero-showcase {
   display: grid;
-  grid-template-columns: repeat(2, minmax(140px, 1fr));
-  gap: 12px;
-  min-width: 300px;
+  grid-template-columns: repeat(3, minmax(96px, 1fr));
+  gap: 8px;
+  min-width: 320px;
 }
 
 .sarab-float-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 16px;
-  padding: 14px 16px;
+  border-radius: 12px;
+  padding: 10px 12px;
   box-shadow: var(--shadow-md);
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .sarab-float-card.wide {
@@ -3241,28 +3241,51 @@ select:focus-visible {
 }
 
 .sarab-float-card b {
-  font-size: 20px;
+  font-size: 17px;
   font-weight: 800;
   color: var(--ink-primary);
   font-variant-numeric: tabular-nums;
 }
 
 .sarab-float-card.wide b {
-  font-size: 13.5px;
+  font-size: 12.5px;
   font-weight: 700;
 }
 
 .sarab-float-card small {
-  font-size: 11px;
+  font-size: 10px;
   color: var(--ink-muted);
 }
 
 .sarab-float-badge {
   align-self: flex-start;
-  font-size: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9.5px;
   font-weight: 700;
-  padding: 2px 8px;
+  padding: 2px 7px;
   border-radius: 999px;
+}
+
+.sarab-float-badge.live {
+  background: rgba(220, 38, 38, 0.12);
+  color: #DC2626;
+}
+
+.live-dot-pulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #DC2626;
+  box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.65);
+  animation: liveDotPulse 1.6s ease-out infinite;
+}
+
+@keyframes liveDotPulse {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.65); }
+  70% { box-shadow: 0 0 0 6px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
 }
 
 .sarab-float-badge.hot {

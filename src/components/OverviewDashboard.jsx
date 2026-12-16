@@ -152,22 +152,30 @@ export default function OverviewDashboard({
           </div>
         </div>
 
-        {/* Floating Stat Highlight Cards (Sarab Hero Visual Style) */}
+        {/* Floating Stat Highlight Cards */}
         <div className="sarab-hero-showcase">
           <div className="sarab-float-card">
-            <span className="sarab-float-badge hot">Live Feed</span>
+            <span className="sarab-float-badge live">
+              <i className="live-dot-pulse" aria-hidden="true" />
+              Live Feed
+            </span>
             <b>{totalContests.toLocaleString()}</b>
             <small>Indexed Contests</small>
           </div>
           <div className="sarab-float-card">
+            <span className="sarab-float-badge done">Contests</span>
+            <b>{completed.length.toLocaleString()}</b>
+            <small>Contests Done</small>
+          </div>
+          <div className="sarab-float-card">
             <span className="sarab-float-badge done">Solved</span>
             <b>{solved.length.toLocaleString()}</b>
-            <small>Problems Completed</small>
+            <small>Problems Done</small>
           </div>
           {nextUpcoming && (
             <div className="sarab-float-card wide">
               <div className="sarab-float-row">
-                <PlatformIcon platform={nextUpcoming.platform} size={14} />
+                <PlatformIcon platform={nextUpcoming.platform} size={13} />
                 <span>{nextUpcoming.platform}</span>
                 <em className="sarab-countdown-tag">{formatCountdown(nextUpcoming.startTimeSeconds)}</em>
               </div>
