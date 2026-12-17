@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-15T21:32:02.788Z",
+  "lastSynced": "2026-12-17T08:19:03.276Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -10203,6 +10203,16 @@
       "url": "https://www.codechef.com/problems/ANOSTR"
     },
     {
+      "id": "cc-BADGEMAX",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Anonymous Badges",
+      "index": "BADGEMAX",
+      "rating": 1121,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BADGEMAX"
+    },
+    {
       "id": "cc-SHUFFLE",
       "platform": "CodeChef",
       "contestId": "cc-LTIME83",
@@ -13161,6 +13171,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/ART_CHEF"
+    },
+    {
+      "id": "cc-COMEBACKS",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Artist Comebacks",
+      "index": "COMEBACKS",
+      "rating": 743,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/COMEBACKS"
     },
     {
       "id": "cc-AMR14J",
@@ -16501,6 +16521,16 @@
       "rating": 1442,
       "tags": [],
       "url": "https://www.codechef.com/problems/BLDST"
+    },
+    {
+      "id": "cc-BALLELIM",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Ball Elimination",
+      "index": "BALLELIM",
+      "rating": 1853,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BALLELIM"
     },
     {
       "id": "cc-BALLENGY",
@@ -46023,6 +46053,16 @@
       "url": "https://www.codechef.com/problems/IOPC15A"
     },
     {
+      "id": "cc-CITYORDER",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Circular Commute",
+      "index": "CITYORDER",
+      "rating": 1630,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CITYORDER"
+    },
+    {
       "id": "cc-CIRMERGE",
       "platform": "CodeChef",
       "contestId": "cc-JULY19",
@@ -74433,6 +74473,16 @@
       "url": "https://www.codechef.com/problems/CO218TSB"
     },
     {
+      "id": "cc-WHIPLASH",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Faster!",
+      "index": "WHIPLASH",
+      "rating": 1354,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/WHIPLASH"
+    },
+    {
       "id": "cc-NT03",
       "platform": "CodeChef",
       "contestId": null,
@@ -75901,6 +75951,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/FINWAR"
+    },
+    {
+      "id": "cc-FIGHTLIST",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Final Wishlist",
+      "index": "FIGHTLIST",
+      "rating": 1796,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/FIGHTLIST"
     },
     {
       "id": "cc-PERMRANGES",
@@ -78651,6 +78711,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/FIV555"
+    },
+    {
+      "id": "cc-FIVESETS",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Five Setters",
+      "index": "FIVESETS",
+      "rating": 424,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/FIVESETS"
     },
     {
       "id": "cc-FIXTHE",
@@ -97911,6 +97981,26 @@
       "rating": 1681,
       "tags": [],
       "url": "https://www.codechef.com/problems/INCWINDOW"
+    },
+    {
+      "id": "cc-GOODRUN3",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Increasing Windows (Easy)",
+      "index": "GOODRUN3",
+      "rating": 2077,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GOODRUN3"
+    },
+    {
+      "id": "cc-GOODRUNK",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Increasing Windows (Hard)",
+      "index": "GOODRUNK",
+      "rating": 2063,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GOODRUNK"
     },
     {
       "id": "cc-INCXORQUERY",
@@ -149171,6 +149261,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/CF1941"
+    },
+    {
+      "id": "cc-POWFUSE",
+      "platform": "CodeChef",
+      "contestId": "cc-START269",
+      "name": "Power Fusion",
+      "index": "POWFUSE",
+      "rating": 2084,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/POWFUSE"
     },
     {
       "id": "cc-PRIMEBIT",
@@ -217731,6 +217831,8 @@
       "tags": [
         "dfs and similar",
         "dsu",
+        "graphs",
+        "hashing",
         "implementation",
         "trees"
       ],
@@ -220774,6 +220876,7 @@
         "divide and conquer",
         "hashing",
         "meet-in-the-middle",
+        "probabilities",
         "shortest paths",
         "trees"
       ],
@@ -220799,6 +220902,7 @@
       "index": "C",
       "rating": null,
       "tags": [
+        "binary search",
         "data structures",
         "implementation",
         "math",
@@ -283966,7 +284070,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21743,
+    "CodeChef": 21753,
     "Codeforces": 278,
     "LeetCode": 4143
   }
