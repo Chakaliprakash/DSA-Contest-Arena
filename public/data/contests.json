@@ -1,7 +1,17 @@
 {
-  "lastSynced": "2026-12-17T08:19:03.276Z",
+  "lastSynced": "2026-12-18T08:00:18.002Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
+    {
+      "id": "2307",
+      "platform": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1799332500,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2307"
+    },
     {
       "id": "cc-START272",
       "platform": "CodeChef",
@@ -11,6 +21,16 @@
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START272"
+    },
+    {
+      "id": "2306",
+      "platform": "Codeforces",
+      "name": "Hello 2027",
+      "startTimeSeconds": 1799159700,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "",
+      "url": "https://codeforces.com/contest/2306"
     },
     {
       "id": "lc-biweekly-contest-199",
@@ -111,6 +131,16 @@
       "durationSeconds": 10800,
       "division": "Div. 3",
       "url": "https://codeforces.com/contest/2304"
+    },
+    {
+      "id": "cc-DSAMONDAY034",
+      "platform": "CodeChef",
+      "name": "Monday Munch - DSA Challenge 034 (Rated)",
+      "startTimeSeconds": 1797859800,
+      "phase": "BEFORE",
+      "durationSeconds": 10800,
+      "division": "",
+      "url": "https://www.codechef.com/DSAMONDAY034"
     },
     {
       "id": "2299",
@@ -1414,9 +1444,9 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 55,
-    "LeetCode": 34,
-    "Codeforces": 52
+    "Codeforces": 54,
+    "CodeChef": 56,
+    "LeetCode": 34
   },
   "sourceErrors": []
 }

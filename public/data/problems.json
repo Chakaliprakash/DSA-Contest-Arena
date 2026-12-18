@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-17T08:19:03.276Z",
+  "lastSynced": "2026-12-18T08:00:18.002Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -219874,6 +219874,7 @@
       "rating": null,
       "tags": [
         "binary search",
+        "brute force",
         "dfs and similar",
         "graphs",
         "implementation",
