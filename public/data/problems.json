@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-18T08:00:18.002Z",
+  "lastSynced": "2026-12-19T07:44:40.015Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217533,27 +217533,10 @@
       "url": "https://www.codechef.com/problems/INCP004"
     },
     {
-      "id": "cf-2278-G-0s and 1s",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "0s and 1s",
-      "index": "G",
-      "rating": 2200,
-      "tags": [
-        "bitmasks",
-        "dfs and similar",
-        "dp",
-        "hashing",
-        "number theory",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/G"
-    },
-    {
-      "id": "cf-2261-G-1 2 3 and XOR, Where Did Every",
+      "id": "cf-2261-G-1 2 3 и XOR --- куда все подев",
       "platform": "Codeforces",
       "contestId": "2261",
-      "name": "1 2 3 and XOR, Where Did Everybody Go?",
+      "name": "1 2 3 и XOR --- куда все подевались?",
       "index": "G",
       "rating": 2800,
       "tags": [
@@ -217581,10 +217564,10 @@
       "url": "https://codeforces.com/problemset/problem/2259/C"
     },
     {
-      "id": "cf-2284-A1-15K4JR3B (Easy Version)",
+      "id": "cf-2284-A1-15K4JR3B (простая версия)",
       "platform": "Codeforces",
       "contestId": "2284",
-      "name": "15K4JR3B (Easy Version)",
+      "name": "15K4JR3B (простая версия)",
       "index": "A1",
       "rating": 800,
       "tags": [
@@ -217595,10 +217578,10 @@
       "url": "https://codeforces.com/problemset/problem/2284/A1"
     },
     {
-      "id": "cf-2284-A2-15K4JR3B (Hard Version)",
+      "id": "cf-2284-A2-15K4JR3B (сложная версия)",
       "platform": "Codeforces",
       "contestId": "2284",
-      "name": "15K4JR3B (Hard Version)",
+      "name": "15K4JR3B (сложная версия)",
       "index": "A2",
       "rating": 800,
       "tags": [
@@ -217609,10 +217592,10 @@
       "url": "https://codeforces.com/problemset/problem/2284/A2"
     },
     {
-      "id": "cf-2253-F-4-beauty",
+      "id": "cf-2253-F-4-красота",
       "platform": "Codeforces",
       "contestId": "2253",
-      "name": "4-beauty",
+      "name": "4-красота",
       "index": "F",
       "rating": 2600,
       "tags": [
@@ -217625,93 +217608,10 @@
       "url": "https://codeforces.com/problemset/problem/2253/F"
     },
     {
-      "id": "cf-2264-E1-A Prime Flood (Easy Version)",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "A Prime Flood (Easy Version)",
-      "index": "E1",
-      "rating": 2200,
-      "tags": [
-        "combinatorics",
-        "dp",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/E1"
-    },
-    {
-      "id": "cf-2264-E2-A Prime Flood (Hard Version)",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "A Prime Flood (Hard Version)",
-      "index": "E2",
-      "rating": 2700,
-      "tags": [
-        "brute force",
-        "combinatorics",
-        "dp",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/E2"
-    },
-    {
-      "id": "cf-2275-H-A Problem to Warm Up the Eyebr",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "A Problem to Warm Up the Eyebrows",
-      "index": "H",
-      "rating": 2400,
-      "tags": [
-        "combinatorics",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/H"
-    },
-    {
-      "id": "cf-2255-B-A Ribbon for Tomorrow",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "A Ribbon for Tomorrow",
-      "index": "B",
-      "rating": 1600,
-      "tags": [
-        "combinatorics",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/B"
-    },
-    {
-      "id": "cf-2297-D1-Add and Protect (easy version)",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Add and Protect (easy version)",
-      "index": "D1",
-      "rating": null,
-      "tags": [
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/D1"
-    },
-    {
-      "id": "cf-2297-D2-Add and Protect (hard version)",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Add and Protect (hard version)",
-      "index": "D2",
-      "rating": null,
-      "tags": [
-        "chinese remainder theorem",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/D2"
-    },
-    {
-      "id": "cf-2268-D-AghaBalaSar and Hamed",
+      "id": "cf-2268-D-AghaBalaSar и Хамед",
       "platform": "Codeforces",
       "contestId": "2268",
-      "name": "AghaBalaSar and Hamed",
+      "name": "AghaBalaSar и Хамед",
       "index": "D",
       "rating": 2600,
       "tags": [
@@ -217720,49 +217620,6 @@
         "trees"
       ],
       "url": "https://codeforces.com/problemset/problem/2268/D"
-    },
-    {
-      "id": "cf-2252-B-Always Changing",
-      "platform": "Codeforces",
-      "contestId": "2252",
-      "name": "Always Changing",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "dp",
-        "greedy",
-        "math",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2252/B"
-    },
-    {
-      "id": "cf-2266-C-AND, OR, Sort!",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "AND, OR, Sort!",
-      "index": "C",
-      "rating": 1000,
-      "tags": [
-        "greedy",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/C"
-    },
-    {
-      "id": "cf-2279-C-Anti-Productive",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "Anti-Productive",
-      "index": "C",
-      "rating": 1800,
-      "tags": [
-        "brute force",
-        "greedy",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/C"
     },
     {
       "id": "cf-2296-A-Arcade Lights",
@@ -217777,323 +217634,6 @@
         "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/A"
-    },
-    {
-      "id": "cf-2280-A-Are They the Same?",
-      "platform": "Codeforces",
-      "contestId": "2280",
-      "name": "Are They the Same?",
-      "index": "A",
-      "rating": 1000,
-      "tags": [
-        "brute force",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2280/A"
-    },
-    {
-      "id": "cf-2285-E-Arithmetic Subarray",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Arithmetic Subarray",
-      "index": "E",
-      "rating": 2500,
-      "tags": [
-        "data structures",
-        "greedy",
-        "implementation",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/E"
-    },
-    {
-      "id": "cf-2271-E-Array Emptying",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Array Emptying",
-      "index": "E",
-      "rating": 2100,
-      "tags": [
-        "binary search",
-        "data structures",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/E"
-    },
-    {
-      "id": "cf-2297-E-Array Generator",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Array Generator",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "dfs and similar",
-        "dsu",
-        "graphs",
-        "hashing",
-        "implementation",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/E"
-    },
-    {
-      "id": "cf-2252-D-Array Replacement",
-      "platform": "Codeforces",
-      "contestId": "2252",
-      "name": "Array Replacement",
-      "index": "D",
-      "rating": 1700,
-      "tags": [
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2252/D"
-    },
-    {
-      "id": "cf-2273-D-Aura Battle",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Aura Battle",
-      "index": "D",
-      "rating": 2600,
-      "tags": [
-        "brute force",
-        "implementation",
-        "interactive",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/D"
-    },
-    {
-      "id": "cf-2290-E-Avalanche",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Avalanche",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "dp",
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/E"
-    },
-    {
-      "id": "cf-2267-D-Backrooms Hill",
-      "platform": "Codeforces",
-      "contestId": "2267",
-      "name": "Backrooms Hill",
-      "index": "D",
-      "rating": 1400,
-      "tags": [
-        "constructive algorithms",
-        "dp",
-        "greedy",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/D"
-    },
-    {
-      "id": "cf-2279-B-Balanced Subsets",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "Balanced Subsets",
-      "index": "B",
-      "rating": 1700,
-      "tags": [
-        "bitmasks",
-        "combinatorics",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/B"
-    },
-    {
-      "id": "cf-2295-B-Banana Boxes",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Banana Boxes",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/B"
-    },
-    {
-      "id": "cf-2282-F-Beacons",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Beacons",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "*special",
-        "dp",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/F"
-    },
-    {
-      "id": "cf-2271-F-Beautiful Pillers",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Beautiful Pillers",
-      "index": "F",
-      "rating": 2300,
-      "tags": [
-        "constructive algorithms",
-        "data structures",
-        "dp",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/F"
-    },
-    {
-      "id": "cf-2257-F1-Beaver's Jumping Track (Easy V",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Beaver's Jumping Track (Easy Version)",
-      "index": "F1",
-      "rating": 2500,
-      "tags": [
-        "data structures",
-        "dp",
-        "matrices"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/F1"
-    },
-    {
-      "id": "cf-2257-F2-Beaver's Jumping Track (Hard V",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Beaver's Jumping Track (Hard Version)",
-      "index": "F2",
-      "rating": 2700,
-      "tags": [
-        "data structures",
-        "dp",
-        "matrices"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/F2"
-    },
-    {
-      "id": "cf-2257-D-Bermuda Rectangle",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Bermuda Rectangle",
-      "index": "D",
-      "rating": 1600,
-      "tags": [
-        "binary search",
-        "implementation",
-        "math",
-        "number theory",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/D"
-    },
-    {
-      "id": "cf-2295-D-Big Jumps",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Big Jumps",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "bitmasks",
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/D"
-    },
-    {
-      "id": "cf-2283-C-Big XOR",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Big XOR",
-      "index": "C",
-      "rating": 1300,
-      "tags": [
-        "bitmasks",
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/C"
-    },
-    {
-      "id": "cf-2259-F-Binary Bubble Sort Inversions",
-      "platform": "Codeforces",
-      "contestId": "2259",
-      "name": "Binary Bubble Sort Inversions",
-      "index": "F",
-      "rating": 1800,
-      "tags": [
-        "data structures",
-        "math",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/F"
-    },
-    {
-      "id": "cf-2283-D-Black, Gray and White",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Black, Gray and White",
-      "index": "D",
-      "rating": 1500,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "dfs and similar",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/D"
-    },
-    {
-      "id": "cf-2292-E-Blush",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Blush",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "bitmasks",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/E"
-    },
-    {
-      "id": "cf-2290-C-Books on a Shelf",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Books on a Shelf",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/C"
-    },
-    {
-      "id": "cf-2252-A-Boss Fight",
-      "platform": "Codeforces",
-      "contestId": "2252",
-      "name": "Boss Fight",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "data structures",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2252/A"
     },
     {
       "id": "cf-2296-B-Broken Log",
@@ -218113,24 +217653,6 @@
       "url": "https://codeforces.com/problemset/problem/2296/B"
     },
     {
-      "id": "cf-2257-E-Busy Beaver",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Busy Beaver",
-      "index": "E",
-      "rating": 2100,
-      "tags": [
-        "brute force",
-        "data structures",
-        "divide and conquer",
-        "dp",
-        "greedy",
-        "implementation",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/E"
-    },
-    {
       "id": "cf-2296-C-Cactus Oracle",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -218144,280 +217666,6 @@
       "url": "https://codeforces.com/problemset/problem/2296/C"
     },
     {
-      "id": "cf-2258-B1-Carrot Chopdown (Easy Version)",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Carrot Chopdown (Easy Version)",
-      "index": "B1",
-      "rating": 900,
-      "tags": [
-        "brute force",
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/B1"
-    },
-    {
-      "id": "cf-2258-B2-Carrot Chopdown (Hard Version)",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Carrot Chopdown (Hard Version)",
-      "index": "B2",
-      "rating": 1600,
-      "tags": [
-        "brute force",
-        "greedy",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/B2"
-    },
-    {
-      "id": "cf-2276-D-Caveman",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Caveman",
-      "index": "D",
-      "rating": 1400,
-      "tags": [
-        "combinatorics",
-        "graphs"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/D"
-    },
-    {
-      "id": "cf-2254-E-Chronostasis",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Chronostasis",
-      "index": "E",
-      "rating": 1500,
-      "tags": [
-        "binary search",
-        "data structures",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/E"
-    },
-    {
-      "id": "cf-2287-C-Cirno and the Math Problem",
-      "platform": "Codeforces",
-      "contestId": "2287",
-      "name": "Cirno and the Math Problem",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "dp",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2287/C"
-    },
-    {
-      "id": "cf-2267-E-Clean Substrings",
-      "platform": "Codeforces",
-      "contestId": "2267",
-      "name": "Clean Substrings",
-      "index": "E",
-      "rating": 2000,
-      "tags": [
-        "combinatorics",
-        "data structures",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/E"
-    },
-    {
-      "id": "cf-2261-D1-Come Be My Friend, Don't Be So",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Come Be My Friend, Don't Be So Scared (Easy Version)",
-      "index": "D1",
-      "rating": 1300,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/D1"
-    },
-    {
-      "id": "cf-2261-D2-Come Be My Friend, Don't Be So",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Come Be My Friend, Don't Be So Scared (Hard Version)",
-      "index": "D2",
-      "rating": 2400,
-      "tags": [
-        "constructive algorithms",
-        "data structures",
-        "dsu",
-        "graphs",
-        "hashing",
-        "trees",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/D2"
-    },
-    {
-      "id": "cf-2285-A-Composite Permutation",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Composite Permutation",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/A"
-    },
-    {
-      "id": "cf-2272-D-Connecting the Conflicts",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Connecting the Conflicts",
-      "index": "D",
-      "rating": 1700,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "dfs and similar",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/D"
-    },
-    {
-      "id": "cf-2275-G-Copper Squander",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Copper Squander",
-      "index": "G",
-      "rating": 1900,
-      "tags": [
-        "binary search",
-        "data structures",
-        "dsu",
-        "graphs",
-        "greedy",
-        "math",
-        "sortings",
-        "ternary search"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/G"
-    },
-    {
-      "id": "cf-2257-A-Creating Abbreviations",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Creating Abbreviations",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "brute force",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/A"
-    },
-    {
-      "id": "cf-2262-B-Culling Game",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Culling Game",
-      "index": "B",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "data structures",
-        "implementation",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/B"
-    },
-    {
-      "id": "cf-2297-B-Cut by GCD",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Cut by GCD",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/B"
-    },
-    {
-      "id": "cf-2260-E-Cyclic Balance",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Cyclic Balance",
-      "index": "E",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "constructive algorithms",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/E"
-    },
-    {
-      "id": "cf-2268-F-Deglado",
-      "platform": "Codeforces",
-      "contestId": "2268",
-      "name": "Deglado",
-      "index": "F",
-      "rating": 3500,
-      "tags": [
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2268/F"
-    },
-    {
-      "id": "cf-2266-H-Deque Malfunction",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Deque Malfunction",
-      "index": "H",
-      "rating": 2400,
-      "tags": [
-        "binary search",
-        "data structures",
-        "dp",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/H"
-    },
-    {
-      "id": "cf-2264-F-Deranged Calculator",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "Deranged Calculator",
-      "index": "F",
-      "rating": 2800,
-      "tags": [
-        "constructive algorithms",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/F"
-    },
-    {
-      "id": "cf-2282-I-Devices on a Circle",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Devices on a Circle",
-      "index": "I",
-      "rating": null,
-      "tags": [
-        "*special"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/I"
-    },
-    {
       "id": "cf-2296-D-DevOps Best Practices 2",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -218428,111 +217676,6 @@
         "data structures"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/D"
-    },
-    {
-      "id": "cf-2253-E-Diameter Intersections",
-      "platform": "Codeforces",
-      "contestId": "2253",
-      "name": "Diameter Intersections",
-      "index": "E",
-      "rating": 2200,
-      "tags": [
-        "brute force",
-        "dfs and similar",
-        "fft",
-        "graphs",
-        "implementation",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2253/E"
-    },
-    {
-      "id": "cf-2275-B-Did Not Go to Print",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Did Not Go to Print",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "data structures",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/B"
-    },
-    {
-      "id": "cf-2284-C2-Disgusting + GCD (Checker Vers",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "Disgusting + GCD (Checker Version)",
-      "index": "C2",
-      "rating": 1700,
-      "tags": [
-        "brute force",
-        "dp",
-        "graphs",
-        "greedy",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/C2"
-    },
-    {
-      "id": "cf-2284-C1-Disgusting + GCD (Constructive",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "Disgusting + GCD (Constructive Version)",
-      "index": "C1",
-      "rating": 1300,
-      "tags": [
-        "constructive algorithms",
-        "dp",
-        "graphs",
-        "greedy",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/C1"
-    },
-    {
-      "id": "cf-2285-B-Diverse String",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Diverse String",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "combinatorics",
-        "math",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/B"
-    },
-    {
-      "id": "cf-2293-B-Divisibility and XOR",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Divisibility and XOR",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "bitmasks",
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/B"
-    },
-    {
-      "id": "cf-2295-E-Division Path",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Division Path",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "dp",
-        "graphs"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/E"
     },
     {
       "id": "cf-2258-E-DivMEX",
@@ -218549,120 +217692,6 @@
       "url": "https://codeforces.com/problemset/problem/2258/E"
     },
     {
-      "id": "cf-2294-A-Domino String",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Domino String",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/A"
-    },
-    {
-      "id": "cf-2256-B-Domino Tiles",
-      "platform": "Codeforces",
-      "contestId": "2256",
-      "name": "Domino Tiles",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2256/B"
-    },
-    {
-      "id": "cf-2294-C-Double Split Experiment",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Double Split Experiment",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "brute force",
-        "data structures",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/C"
-    },
-    {
-      "id": "cf-2264-D-Dr. Agos's Dark Mode",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "Dr. Agos's Dark Mode",
-      "index": "D",
-      "rating": 1900,
-      "tags": [
-        "brute force",
-        "chinese remainder theorem",
-        "constructive algorithms",
-        "math",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/D"
-    },
-    {
-      "id": "cf-2294-D-Drama",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Drama",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "dfs and similar",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/D"
-    },
-    {
-      "id": "cf-2277-C-Edge Addeleting",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Edge Addeleting",
-      "index": "C",
-      "rating": 1300,
-      "tags": [
-        "dfs and similar",
-        "greedy",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/C"
-    },
-    {
-      "id": "cf-2260-F-Edge Three-Coloring",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Edge Three-Coloring",
-      "index": "F",
-      "rating": 2500,
-      "tags": [
-        "brute force",
-        "dfs and similar",
-        "dsu",
-        "graphs",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/F"
-    },
-    {
-      "id": "cf-2276-G-Elimination of Players",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Elimination of Players",
-      "index": "G",
-      "rating": 2100,
-      "tags": [
-        "combinatorics",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/G"
-    },
-    {
       "id": "cf-2296-E-Enchanted Typewriter",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -218673,139 +217702,6 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/E"
-    },
-    {
-      "id": "cf-2254-B-Evanescent",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Evanescent",
-      "index": "B",
-      "rating": 900,
-      "tags": [
-        "implementation",
-        "strings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/B"
-    },
-    {
-      "id": "cf-2255-C-Even If the World Turns",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "Even If the World Turns",
-      "index": "C",
-      "rating": 2100,
-      "tags": [
-        "communication",
-        "constructive algorithms",
-        "expression parsing",
-        "greedy",
-        "interactive",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/C"
-    },
-    {
-      "id": "cf-2282-G-Exam Preparation",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Exam Preparation",
-      "index": "G",
-      "rating": null,
-      "tags": [
-        "*special",
-        "greedy",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/G"
-    },
-    {
-      "id": "cf-2282-D-Exchange Log",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Exchange Log",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "*special",
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/D"
-    },
-    {
-      "id": "cf-2248-E-Excuse for Breaks",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "Excuse for Breaks",
-      "index": "E",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "brute force",
-        "greedy",
-        "math",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/E"
-    },
-    {
-      "id": "cf-2290-H-Extra Road",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Extra Road",
-      "index": "H",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "dfs and similar",
-        "greedy",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/H"
-    },
-    {
-      "id": "cf-2266-D-Falling Concrete",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Falling Concrete",
-      "index": "D",
-      "rating": 1400,
-      "tags": [
-        "constructive algorithms",
-        "data structures",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/D"
-    },
-    {
-      "id": "cf-2258-C-Far Cities",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Far Cities",
-      "index": "C",
-      "rating": 1600,
-      "tags": [
-        "interactive",
-        "trees",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/C"
-    },
-    {
-      "id": "cf-2267-B-Fashionable Array",
-      "platform": "Codeforces",
-      "contestId": "2267",
-      "name": "Fashionable Array",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/B"
     },
     {
       "id": "cf-2296-F-Final Answer",
@@ -218820,90 +217716,6 @@
         "probabilities"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/F"
-    },
-    {
-      "id": "cf-2292-C-Finding Shapes in the Clouds",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Finding Shapes in the Clouds",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/C"
-    },
-    {
-      "id": "cf-2262-A1-Floor of MEX (Easy Version)",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Floor of MEX (Easy Version)",
-      "index": "A1",
-      "rating": 1200,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/A1"
-    },
-    {
-      "id": "cf-2262-A2-Floor of MEX (Hard Version)",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Floor of MEX (Hard Version)",
-      "index": "A2",
-      "rating": 1800,
-      "tags": [
-        "dp",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/A2"
-    },
-    {
-      "id": "cf-2278-A-Fraction and Six",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Fraction and Six",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "implementation",
-        "sortings",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/A"
-    },
-    {
-      "id": "cf-2272-B-Frogs Jump",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Frogs Jump",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/B"
-    },
-    {
-      "id": "cf-2284-F-Fun Times",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "Fun Times",
-      "index": "F",
-      "rating": 2700,
-      "tags": [
-        "combinatorics",
-        "data structures",
-        "dp",
-        "math",
-        "matrices"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/F"
     },
     {
       "id": "cf-2296-G-Garland Giveaway",
@@ -218924,10 +217736,10 @@
       "url": "https://codeforces.com/problemset/problem/2296/G"
     },
     {
-      "id": "cf-2267-C-GCD Treasury",
+      "id": "cf-2267-C-GCD сокровищница",
       "platform": "Codeforces",
       "contestId": "2267",
-      "name": "GCD Treasury",
+      "name": "GCD сокровищница",
       "index": "C",
       "rating": 1200,
       "tags": [
@@ -218936,102 +217748,6 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2267/C"
-    },
-    {
-      "id": "cf-2252-E-Generational Triplets",
-      "platform": "Codeforces",
-      "contestId": "2252",
-      "name": "Generational Triplets",
-      "index": "E",
-      "rating": 2100,
-      "tags": [
-        "bitmasks",
-        "combinatorics",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2252/E"
-    },
-    {
-      "id": "cf-2257-B-Gigantomachy",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Gigantomachy",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/B"
-    },
-    {
-      "id": "cf-2266-A-Good Contest",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Good Contest",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/A"
-    },
-    {
-      "id": "cf-2248-D-Good Pair Queries",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "Good Pair Queries",
-      "index": "D",
-      "rating": 1400,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/D"
-    },
-    {
-      "id": "cf-2276-E-Good Substrings",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Good Substrings",
-      "index": "E",
-      "rating": 1800,
-      "tags": [
-        "combinatorics",
-        "data structures",
-        "dp",
-        "greedy",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/E"
-    },
-    {
-      "id": "cf-2292-B-Grapefruit Juice",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Grapefruit Juice",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/B"
-    },
-    {
-      "id": "cf-2271-G-Grid Filling",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Grid Filling",
-      "index": "G",
-      "rating": 3100,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/G"
     },
     {
       "id": "cf-2296-H-Hannibal's Hammocks",
@@ -219047,109 +217763,6 @@
       "url": "https://codeforces.com/problemset/problem/2296/H"
     },
     {
-      "id": "cf-2261-A-Hey, It's Me, Souvlakity",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Hey, It's Me, Souvlakity",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/A"
-    },
-    {
-      "id": "cf-2294-F-Homecoming",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Homecoming",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "implementation",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/F"
-    },
-    {
-      "id": "cf-2255-A-Hot Potatoes at the Fairy Ware",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "Hot Potatoes at the Fairy Warehouse",
-      "index": "A",
-      "rating": 1200,
-      "tags": [
-        "games",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/A"
-    },
-    {
-      "id": "cf-2255-D-How Long Until Nothing Remains",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "How Long Until Nothing Remains?",
-      "index": "D",
-      "rating": 2300,
-      "tags": [
-        "binary search",
-        "bitmasks",
-        "data structures",
-        "greedy",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/D"
-    },
-    {
-      "id": "cf-2253-D-Hypercarp and Interdimensional",
-      "platform": "Codeforces",
-      "contestId": "2253",
-      "name": "Hypercarp and Interdimensional Jumps",
-      "index": "D",
-      "rating": 1800,
-      "tags": [
-        "binary search",
-        "brute force",
-        "geometry",
-        "greedy",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2253/D"
-    },
-    {
-      "id": "cf-2253-B-Hypercarp and the Control Pane",
-      "platform": "Codeforces",
-      "contestId": "2253",
-      "name": "Hypercarp and the Control Panel",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "brute force",
-        "data structures",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2253/B"
-    },
-    {
-      "id": "cf-2261-C-I Know About a Million Things",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "I Know About a Million Things",
-      "index": "C",
-      "rating": 1000,
-      "tags": [
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/C"
-    },
-    {
       "id": "cf-2296-I-Ice Skating",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -219159,62 +217772,10 @@
       "tags": [
         "binary search",
         "dp",
+        "implementation",
         "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/I"
-    },
-    {
-      "id": "cf-2275-A-In Search of Convenience",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "In Search of Convenience",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "geometry",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/A"
-    },
-    {
-      "id": "cf-2259-G-Index Removal",
-      "platform": "Codeforces",
-      "contestId": "2259",
-      "name": "Index Removal",
-      "index": "G",
-      "rating": 1900,
-      "tags": [
-        "binary search",
-        "data structures",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/G"
-    },
-    {
-      "id": "cf-2297-A-Insert a Number",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Insert a Number",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/A"
-    },
-    {
-      "id": "cf-2284-B-Introduction to the Niche Inte",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "Introduction to the Niche Internet",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/B"
     },
     {
       "id": "cf-2296-J-Janus's Lock",
@@ -219232,10 +217793,10 @@
       "url": "https://codeforces.com/problemset/problem/2296/J"
     },
     {
-      "id": "cf-2268-A-K Is Important",
+      "id": "cf-2268-A-K имеет значение",
       "platform": "Codeforces",
       "contestId": "2268",
-      "name": "K Is Important",
+      "name": "K имеет значение",
       "index": "A",
       "rating": 1200,
       "tags": [
@@ -219243,66 +217804,6 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2268/A"
-    },
-    {
-      "id": "cf-2295-A-Keys and Lockers",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Keys and Lockers",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/A"
-    },
-    {
-      "id": "cf-2268-E-Kia Kio and Tree of Life",
-      "platform": "Codeforces",
-      "contestId": "2268",
-      "name": "Kia Kio and Tree of Life",
-      "index": "E",
-      "rating": 2700,
-      "tags": [
-        "data structures",
-        "fft",
-        "math",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2268/E"
-    },
-    {
-      "id": "cf-2268-C-KiaKio and Energy Intervals",
-      "platform": "Codeforces",
-      "contestId": "2268",
-      "name": "KiaKio and Energy Intervals",
-      "index": "C",
-      "rating": 2300,
-      "tags": [
-        "binary search",
-        "bitmasks",
-        "data structures",
-        "divide and conquer",
-        "dsu",
-        "greedy",
-        "trees",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2268/C"
-    },
-    {
-      "id": "cf-2269-B-KiaKio and Squared Numbers",
-      "platform": "Codeforces",
-      "contestId": "2269",
-      "name": "KiaKio and Squared Numbers",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "brute force",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2269/B"
     },
     {
       "id": "cf-2296-K-Kirino's Patrol",
@@ -219319,106 +217820,6 @@
       "url": "https://codeforces.com/problemset/problem/2296/K"
     },
     {
-      "id": "cf-2264-B-Knife's Pill Farm",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "Knife's Pill Farm",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "data structures",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/B"
-    },
-    {
-      "id": "cf-2294-B-Koshary II",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Koshary II",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/B"
-    },
-    {
-      "id": "cf-2290-G1-Lakeside Trail (Easy Version)",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Lakeside Trail (Easy Version)",
-      "index": "G1",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "brute force",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/G1"
-    },
-    {
-      "id": "cf-2290-G2-Lakeside Trail (Hard Version)",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Lakeside Trail (Hard Version)",
-      "index": "G2",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "dp",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/G2"
-    },
-    {
-      "id": "cf-2273-A-Lavencia Oranges",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Lavencia Oranges",
-      "index": "A",
-      "rating": 1300,
-      "tags": [
-        "binary search",
-        "constructive algorithms",
-        "dp",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/A"
-    },
-    {
-      "id": "cf-2297-F-Left Right, Right Left...",
-      "platform": "Codeforces",
-      "contestId": "2297",
-      "name": "Left Right, Right Left...",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "data structures",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2297/F"
-    },
-    {
-      "id": "cf-2290-D-Letters Down",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Letters Down",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "data structures",
-        "dsu",
-        "greedy",
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/D"
-    },
-    {
       "id": "cf-2296-L-Library of Infinity",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -219429,68 +217830,10 @@
       "url": "https://codeforces.com/problemset/problem/2296/L"
     },
     {
-      "id": "cf-2278-D-Lock and Unlock",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Lock and Unlock",
-      "index": "D",
-      "rating": 1200,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/D"
-    },
-    {
-      "id": "cf-2264-C-Madamant's Skating Dynasty",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "Madamant's Skating Dynasty",
-      "index": "C",
-      "rating": 1400,
-      "tags": [
-        "combinatorics",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/C"
-    },
-    {
-      "id": "cf-2258-D-Magic Tiles",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Magic Tiles",
-      "index": "D",
-      "rating": 2500,
-      "tags": [
-        "dp",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/D"
-    },
-    {
-      "id": "cf-2294-E-Magnetic",
-      "platform": "Codeforces",
-      "contestId": "2294",
-      "name": "Magnetic",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "constructive algorithms",
-        "dfs and similar",
-        "dp",
-        "graphs",
-        "greedy",
-        "shortest paths",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2294/E"
-    },
-    {
-      "id": "cf-2254-C1-Marenol (easy version)",
+      "id": "cf-2254-C1-Marenol (простая версия)",
       "platform": "Codeforces",
       "contestId": "2254",
-      "name": "Marenol (easy version)",
+      "name": "Marenol (простая версия)",
       "index": "C1",
       "rating": 1000,
       "tags": [
@@ -219499,10 +217842,10 @@
       "url": "https://codeforces.com/problemset/problem/2254/C1"
     },
     {
-      "id": "cf-2254-C2-Marenol (hard version)",
+      "id": "cf-2254-C2-Marenol (сложная версия)",
       "platform": "Codeforces",
       "contestId": "2254",
-      "name": "Marenol (hard version)",
+      "name": "Marenol (сложная версия)",
       "index": "C2",
       "rating": 1200,
       "tags": [
@@ -219512,32 +217855,6 @@
       "url": "https://codeforces.com/problemset/problem/2254/C2"
     },
     {
-      "id": "cf-2287-E1-Marisa Kirisame and the Game (",
-      "platform": "Codeforces",
-      "contestId": "2287",
-      "name": "Marisa Kirisame and the Game (Easy Version)",
-      "index": "E1",
-      "rating": null,
-      "tags": [
-        "dp",
-        "games"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2287/E1"
-    },
-    {
-      "id": "cf-2287-E2-Marisa Kirisame and the Game (",
-      "platform": "Codeforces",
-      "contestId": "2287",
-      "name": "Marisa Kirisame and the Game (Hard Version)",
-      "index": "E2",
-      "rating": null,
-      "tags": [
-        "dp",
-        "games"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2287/E2"
-    },
-    {
       "id": "cf-2296-M-Matching Skies",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -219545,155 +217862,16 @@
       "index": "M",
       "rating": null,
       "tags": [
-        "constructive algorithms"
+        "constructive algorithms",
+        "graph matchings"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/M"
     },
     {
-      "id": "cf-2278-C-Math and Physics",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Math and Physics",
-      "index": "C",
-      "rating": 1000,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/C"
-    },
-    {
-      "id": "cf-2248-F-Matrix Elimination",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "Matrix Elimination",
-      "index": "F",
-      "rating": 2500,
-      "tags": [
-        "binary search",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/F"
-    },
-    {
-      "id": "cf-2273-C-Matrix Puzzle",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Matrix Puzzle",
-      "index": "C",
-      "rating": 2100,
-      "tags": [
-        "brute force",
-        "data structures",
-        "implementation",
-        "math",
-        "matrices"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/C"
-    },
-    {
-      "id": "cf-2285-C-Max Substitution",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Max Substitution",
-      "index": "C",
-      "rating": 1400,
-      "tags": [
-        "combinatorics",
-        "data structures",
-        "math",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/C"
-    },
-    {
-      "id": "cf-2272-A-Maximize One MEX",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Maximize One MEX",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/A"
-    },
-    {
-      "id": "cf-2248-C-Maximize the Score",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "Maximize the Score",
-      "index": "C",
-      "rating": 1300,
-      "tags": [
-        "dp",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/C"
-    },
-    {
-      "id": "cf-2260-C-Maximize XOR, Minimize Operati",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Maximize XOR, Minimize Operations",
-      "index": "C",
-      "rating": 1300,
-      "tags": [
-        "bitmasks",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/C"
-    },
-    {
-      "id": "cf-2272-E-Memory Cell Interception",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Memory Cell Interception",
-      "index": "E",
-      "rating": 2100,
-      "tags": [
-        "binary search",
-        "greedy",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/E"
-    },
-    {
-      "id": "cf-2248-B-Merge to Match",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "Merge to Match",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/B"
-    },
-    {
-      "id": "cf-2279-D-Meta Graph",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "Meta Graph",
-      "index": "D",
-      "rating": 2300,
-      "tags": [
-        "constructive algorithms",
-        "dp",
-        "graphs",
-        "shortest paths"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/D"
-    },
-    {
-      "id": "cf-2297-C-MEX and XOR",
+      "id": "cf-2297-C-MEX и XOR",
       "platform": "Codeforces",
       "contestId": "2297",
-      "name": "MEX and XOR",
+      "name": "MEX и XOR",
       "index": "C",
       "rating": null,
       "tags": [
@@ -219703,22 +217881,10 @@
       "url": "https://codeforces.com/problemset/problem/2297/C"
     },
     {
-      "id": "cf-2271-B-MEX Game",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "MEX Game",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "games"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/B"
-    },
-    {
-      "id": "cf-2259-D-MEX Multiset",
+      "id": "cf-2259-D-MEX мультимножеств",
       "platform": "Codeforces",
       "contestId": "2259",
-      "name": "MEX Multiset",
+      "name": "MEX мультимножеств",
       "index": "D",
       "rating": 1200,
       "tags": [
@@ -219726,86 +217892,6 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2259/D"
-    },
-    {
-      "id": "cf-2266-F-MEX Replacement",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "MEX Replacement",
-      "index": "F",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "brute force",
-        "greedy",
-        "implementation",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/F"
-    },
-    {
-      "id": "cf-2263-B-Min Matrices",
-      "platform": "Codeforces",
-      "contestId": "2263",
-      "name": "Min Matrices",
-      "index": "B",
-      "rating": 900,
-      "tags": [
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2263/B"
-    },
-    {
-      "id": "cf-2263-A-Min Max Game",
-      "platform": "Codeforces",
-      "contestId": "2263",
-      "name": "Min Max Game",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "games"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2263/A"
-    },
-    {
-      "id": "cf-2283-F-Minimize the Graph",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Minimize the Graph",
-      "index": "F",
-      "rating": 2300,
-      "tags": [
-        "brute force",
-        "data structures",
-        "graphs",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/F"
-    },
-    {
-      "id": "cf-2282-H-Minimum Initial String",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Minimum Initial String",
-      "index": "H",
-      "rating": null,
-      "tags": [
-        "*special"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/H"
-    },
-    {
-      "id": "cf-2293-F-Minus 1 and Minus 2",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Minus 1 and Minus 2",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "data structures"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/F"
     },
     {
       "id": "cf-2259-B-Minus Two",
@@ -219821,472 +217907,6 @@
       "url": "https://codeforces.com/problemset/problem/2259/B"
     },
     {
-      "id": "cf-2292-H-Missed Call",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Missed Call",
-      "index": "H",
-      "rating": null,
-      "tags": [
-        "dp",
-        "graphs",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/H"
-    },
-    {
-      "id": "cf-2266-G-Modular Tree",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Modular Tree",
-      "index": "G",
-      "rating": 2200,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "greedy",
-        "math",
-        "number theory",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/G"
-    },
-    {
-      "id": "cf-2278-F-Modulo and Counting",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Modulo and Counting",
-      "index": "F",
-      "rating": 1900,
-      "tags": [
-        "dp",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/F"
-    },
-    {
-      "id": "cf-2295-F-Monkey Jumps",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Monkey Jumps",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "brute force",
-        "dfs and similar",
-        "graphs",
-        "implementation",
-        "shortest paths",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/F"
-    },
-    {
-      "id": "cf-2260-B-Monocarp and Projects",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Monocarp and Projects",
-      "index": "B",
-      "rating": 900,
-      "tags": [
-        "brute force",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/B"
-    },
-    {
-      "id": "cf-2260-A-Monocarp's Contest",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Monocarp's Contest",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/A"
-    },
-    {
-      "id": "cf-2259-A-Moo Language School",
-      "platform": "Codeforces",
-      "contestId": "2259",
-      "name": "Moo Language School",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "brute force",
-        "greedy",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/A"
-    },
-    {
-      "id": "cf-2285-F-Mooclear Reactor 3",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Mooclear Reactor 3",
-      "index": "F",
-      "rating": 2600,
-      "tags": [
-        "data structures",
-        "divide and conquer",
-        "dsu",
-        "graphs"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/F"
-    },
-    {
-      "id": "cf-2284-E-My Mind Is Going",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "My Mind Is Going",
-      "index": "E",
-      "rating": 2700,
-      "tags": [
-        "binary search",
-        "dfs and similar",
-        "graphs",
-        "interactive"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/E"
-    },
-    {
-      "id": "cf-2282-A-Nearest Exit",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Nearest Exit",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "*special",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/A"
-    },
-    {
-      "id": "cf-2267-G-New LRT",
-      "platform": "Codeforces",
-      "contestId": "2267",
-      "name": "New LRT",
-      "index": "G",
-      "rating": 2600,
-      "tags": [
-        "divide and conquer",
-        "dp",
-        "fft"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/G"
-    },
-    {
-      "id": "cf-2254-G-Nightcrawler",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Nightcrawler",
-      "index": "G",
-      "rating": 2200,
-      "tags": [
-        "data structures",
-        "dfs and similar",
-        "dp",
-        "greedy",
-        "sortings",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/G"
-    },
-    {
-      "id": "cf-2248-G-No Balance Left",
-      "platform": "Codeforces",
-      "contestId": "2248",
-      "name": "No Balance Left",
-      "index": "G",
-      "rating": 3000,
-      "tags": [
-        "bitmasks",
-        "dp",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2248/G"
-    },
-    {
-      "id": "cf-2277-D1-Number Operating (Easy Version",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Number Operating (Easy Version)",
-      "index": "D1",
-      "rating": 1700,
-      "tags": [
-        "binary search",
-        "bitmasks",
-        "brute force",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/D1"
-    },
-    {
-      "id": "cf-2277-D2-Number Operating (Hard Version",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Number Operating (Hard Version)",
-      "index": "D2",
-      "rating": 2300,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "divide and conquer",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/D2"
-    },
-    {
-      "id": "cf-2283-A-Numbers on the Board",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Numbers on the Board",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy",
-        "math",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/A"
-    },
-    {
-      "id": "cf-2258-A-Odd Eraser",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Odd Eraser",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/A"
-    },
-    {
-      "id": "cf-2261-H-Oh Tree Tree Tree, No Need to ",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Oh Tree Tree Tree, No Need to Leave",
-      "index": "H",
-      "rating": 3500,
-      "tags": [
-        "bitmasks",
-        "communication",
-        "constructive algorithms",
-        "dfs and similar",
-        "interactive",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/H"
-    },
-    {
-      "id": "cf-2283-G-Order Statistics on the Graph",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Order Statistics on the Graph",
-      "index": "G",
-      "rating": 2700,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/G"
-    },
-    {
-      "id": "cf-2262-E-Paired Bracket Sequences",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Paired Bracket Sequences",
-      "index": "E",
-      "rating": 3100,
-      "tags": [
-        "combinatorics",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/E"
-    },
-    {
-      "id": "cf-2273-F-Pancho's Permutation",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Pancho's Permutation",
-      "index": "F",
-      "rating": 3500,
-      "tags": [
-        "constructive algorithms",
-        "dp",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/F"
-    },
-    {
-      "id": "cf-2283-E-Partition of a Binary String",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Partition of a Binary String",
-      "index": "E",
-      "rating": 1900,
-      "tags": [
-        "combinatorics",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/E"
-    },
-    {
-      "id": "cf-2287-D-Patchouli Knowledge and the St",
-      "platform": "Codeforces",
-      "contestId": "2287",
-      "name": "Patchouli Knowledge and the String",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "brute force",
-        "fft",
-        "hashing",
-        "probabilities",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2287/D"
-    },
-    {
-      "id": "cf-2276-A-Perfect Sandwiches",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Perfect Sandwiches",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/A"
-    },
-    {
-      "id": "cf-2276-F-Permutation Coloring Game",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Permutation Coloring Game",
-      "index": "F",
-      "rating": 2400,
-      "tags": [
-        "brute force",
-        "dp",
-        "dsu",
-        "games",
-        "greedy",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/F"
-    },
-    {
-      "id": "cf-2271-H1-Personal Issues (Easy Version)",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Personal Issues (Easy Version)",
-      "index": "H1",
-      "rating": 2800,
-      "tags": [
-        "dp",
-        "games",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/H1"
-    },
-    {
-      "id": "cf-2271-H2-Personal Issues (Hard Version)",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Personal Issues (Hard Version)",
-      "index": "H2",
-      "rating": 3300,
-      "tags": [
-        "games",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/H2"
-    },
-    {
-      "id": "cf-2292-A-Picnic for Two",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Picnic for Two",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/A"
-    },
-    {
-      "id": "cf-2292-F-Pink-Black",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Pink-Black",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "constructive algorithms",
-        "dfs and similar",
-        "dsu",
-        "graphs"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/F"
-    },
-    {
-      "id": "cf-2261-F1-Plegma II: Ask Me Any Cell (Ea",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Plegma II: Ask Me Any Cell (Easy Version)",
-      "index": "F1",
-      "rating": 2500,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/F1"
-    },
-    {
-      "id": "cf-2261-F2-Plegma II: Ask Me Any Cell (Ha",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "Plegma II: Ask Me Any Cell (Hard Version)",
-      "index": "F2",
-      "rating": 3300,
-      "tags": [
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/F2"
-    },
-    {
-      "id": "cf-2258-F-Plus Minus Tree",
-      "platform": "Codeforces",
-      "contestId": "2258",
-      "name": "Plus Minus Tree",
-      "index": "F",
-      "rating": 3000,
-      "tags": [
-        "data structures",
-        "dfs and similar",
-        "dp",
-        "graphs",
-        "greedy",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2258/F"
-    },
-    {
       "id": "cf-2262-D-PLUSworld",
       "platform": "Codeforces",
       "contestId": "2262",
@@ -220299,474 +217919,6 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2262/D"
-    },
-    {
-      "id": "cf-2275-D-Precision Alignment",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Precision Alignment",
-      "index": "D",
-      "rating": 1300,
-      "tags": [
-        "binary search",
-        "brute force",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/D"
-    },
-    {
-      "id": "cf-2274-B-Prefix",
-      "platform": "Codeforces",
-      "contestId": "2274",
-      "name": "Prefix",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2274/B"
-    },
-    {
-      "id": "cf-2266-E-Prime Destruction",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Prime Destruction",
-      "index": "E",
-      "rating": 1400,
-      "tags": [
-        "brute force",
-        "dp",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/E"
-    },
-    {
-      "id": "cf-2289-B-Problem from Chebarkul",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "Problem from Chebarkul",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "data structures",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/B"
-    },
-    {
-      "id": "cf-2289-A-Problem from Dolgoderevenskoye",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "Problem from Dolgoderevenskoye",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/A"
-    },
-    {
-      "id": "cf-2289-F-Problem from Malinovka",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "Problem from Malinovka",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "brute force",
-        "implementation",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/F"
-    },
-    {
-      "id": "cf-2289-C-Problem from Ust-Katav",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "Problem from Ust-Katav",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "data structures"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/C"
-    },
-    {
-      "id": "cf-2289-D-Problem from Yuzhnouralsk",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "Problem from Yuzhnouralsk",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "data structures",
-        "greedy",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/D"
-    },
-    {
-      "id": "cf-2272-G-Ranges",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Ranges",
-      "index": "G",
-      "rating": 2400,
-      "tags": [
-        "data structures",
-        "divide and conquer",
-        "dsu"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/G"
-    },
-    {
-      "id": "cf-2262-F-Rank Removal",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Rank Removal",
-      "index": "F",
-      "rating": 3500,
-      "tags": [
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/F"
-    },
-    {
-      "id": "cf-2288-C-Reimu Hakurei and the Youkai",
-      "platform": "Codeforces",
-      "contestId": "2288",
-      "name": "Reimu Hakurei and the Youkai",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2288/C"
-    },
-    {
-      "id": "cf-2275-E-Repentance Is Already on the W",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Repentance Is Already on the Way",
-      "index": "E",
-      "rating": 1500,
-      "tags": [
-        "dp",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/E"
-    },
-    {
-      "id": "cf-2276-B-Replace and Compress",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Replace and Compress",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/B"
-    },
-    {
-      "id": "cf-2279-A-Reverse and Double",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "Reverse and Double",
-      "index": "A",
-      "rating": 1400,
-      "tags": [
-        "binary search",
-        "brute force",
-        "data structures",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/A"
-    },
-    {
-      "id": "cf-2285-D-Reverse Partition",
-      "platform": "Codeforces",
-      "contestId": "2285",
-      "name": "Reverse Partition",
-      "index": "D",
-      "rating": 1800,
-      "tags": [
-        "binary search",
-        "combinatorics",
-        "data structures",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2285/D"
-    },
-    {
-      "id": "cf-2283-B-Rhythmic String",
-      "platform": "Codeforces",
-      "contestId": "2283",
-      "name": "Rhythmic String",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "brute force",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2283/B"
-    },
-    {
-      "id": "cf-2254-A-Riptide",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Riptide",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "implementation",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/A"
-    },
-    {
-      "id": "cf-2252-C-Risky Tower",
-      "platform": "Codeforces",
-      "contestId": "2252",
-      "name": "Risky Tower",
-      "index": "C",
-      "rating": 1400,
-      "tags": [
-        "binary search",
-        "brute force",
-        "data structures",
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2252/C"
-    },
-    {
-      "id": "cf-2273-B-Robot Championship",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Robot Championship",
-      "index": "B",
-      "rating": 1900,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/B"
-    },
-    {
-      "id": "cf-2271-A-Robot Odd Moves",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Robot Odd Moves",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/A"
-    },
-    {
-      "id": "cf-2264-A-Rumb Needs a Hand",
-      "platform": "Codeforces",
-      "contestId": "2264",
-      "name": "Rumb Needs a Hand",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "implementation",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/A"
-    },
-    {
-      "id": "cf-2287-B-Satori Komeiji and the Metro",
-      "platform": "Codeforces",
-      "contestId": "2287",
-      "name": "Satori Komeiji and the Metro",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "greedy",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2287/B"
-    },
-    {
-      "id": "cf-2269-A-SauSaGe Bank",
-      "platform": "Codeforces",
-      "contestId": "2269",
-      "name": "SauSaGe Bank",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2269/A"
-    },
-    {
-      "id": "cf-2279-E-Save Me!",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "Save Me!",
-      "index": "E",
-      "rating": 2800,
-      "tags": [
-        "brute force",
-        "dfs and similar",
-        "matrices",
-        "meet-in-the-middle"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/E"
-    },
-    {
-      "id": "cf-2280-B-Secret String Patterns",
-      "platform": "Codeforces",
-      "contestId": "2280",
-      "name": "Secret String Patterns",
-      "index": "B",
-      "rating": 1000,
-      "tags": [
-        "interactive"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2280/B"
-    },
-    {
-      "id": "cf-2282-E-Semester",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Semester",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "*special",
-        "binary search",
-        "data structures",
-        "dp"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/E"
-    },
-    {
-      "id": "cf-2277-B-Sequence Decreasing",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Sequence Decreasing",
-      "index": "B",
-      "rating": 900,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/B"
-    },
-    {
-      "id": "cf-2282-J-Shifting Points",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Shifting Points",
-      "index": "J",
-      "rating": null,
-      "tags": [
-        "*special"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/J"
-    },
-    {
-      "id": "cf-2295-G-Shortest Statement Ever",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Shortest Statement Ever",
-      "index": "G",
-      "rating": null,
-      "tags": [
-        "combinatorics",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/G"
-    },
-    {
-      "id": "cf-2260-D-Signs of Prefix Sums",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Signs of Prefix Sums",
-      "index": "D",
-      "rating": 1700,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "dfs and similar",
-        "dp",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/D"
-    },
-    {
-      "id": "cf-2254-D-Silhouette",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Silhouette",
-      "index": "D",
-      "rating": 1300,
-      "tags": [
-        "constructive algorithms",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/D"
-    },
-    {
-      "id": "cf-2273-E-Six-Seven Bags",
-      "platform": "Codeforces",
-      "contestId": "2273",
-      "name": "Six-Seven Bags",
-      "index": "E",
-      "rating": 2900,
-      "tags": [
-        "brute force",
-        "greedy",
-        "interactive"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/E"
-    },
-    {
-      "id": "cf-2292-G-Soft Memories",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Soft Memories",
-      "index": "G",
-      "rating": null,
-      "tags": [
-        "greedy",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/G"
-    },
-    {
-      "id": "cf-2260-G-Sortable Permutations",
-      "platform": "Codeforces",
-      "contestId": "2260",
-      "name": "Sortable Permutations",
-      "index": "G",
-      "rating": 2900,
-      "tags": [
-        "brute force",
-        "combinatorics",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/G"
     },
     {
       "id": "cf-2252-F-Spectral Components",
@@ -220785,610 +217937,10 @@
       "url": "https://codeforces.com/problemset/problem/2252/F"
     },
     {
-      "id": "cf-2257-C-Spying on the Beaver",
-      "platform": "Codeforces",
-      "contestId": "2257",
-      "name": "Spying on the Beaver",
-      "index": "C",
-      "rating": 1200,
-      "tags": [
-        "constructive algorithms",
-        "dfs and similar",
-        "dsu",
-        "graphs",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2257/C"
-    },
-    {
-      "id": "cf-2278-B-Stakes and Shapes",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Stakes and Shapes",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/B"
-    },
-    {
-      "id": "cf-2293-A-Sticky Key",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Sticky Key",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/A"
-    },
-    {
-      "id": "cf-2290-B-Stubborn Pen",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Stubborn Pen",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/B"
-    },
-    {
-      "id": "cf-2276-C-Subarrays",
-      "platform": "Codeforces",
-      "contestId": "2276",
-      "name": "Subarrays",
-      "index": "C",
-      "rating": 1100,
-      "tags": [
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/C"
-    },
-    {
-      "id": "cf-2282-B-Subscription Extensions",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "Subscription Extensions",
-      "index": "B",
-      "rating": null,
-      "tags": [
-        "*special",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/B"
-    },
-    {
-      "id": "cf-2293-E-Subsegment Inversion",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Subsegment Inversion",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "bitmasks",
-        "divide and conquer",
-        "hashing",
-        "meet-in-the-middle",
-        "probabilities",
-        "shortest paths",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/E"
-    },
-    {
-      "id": "cf-2277-A-Subset Selecting",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Subset Selecting",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/A"
-    },
-    {
-      "id": "cf-2293-C-Suitable Pairs",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Suitable Pairs",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "data structures",
-        "implementation",
-        "math",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/C"
-    },
-    {
-      "id": "cf-2253-C-Sum of Distinct Values in a Ma",
-      "platform": "Codeforces",
-      "contestId": "2253",
-      "name": "Sum of Distinct Values in a Matrix",
-      "index": "C",
-      "rating": 1500,
-      "tags": [
-        "greedy",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2253/C"
-    },
-    {
-      "id": "cf-2278-E-Swap and Negate",
-      "platform": "Codeforces",
-      "contestId": "2278",
-      "name": "Swap and Negate",
-      "index": "E",
-      "rating": 1400,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/E"
-    },
-    {
-      "id": "cf-2271-D-Target Infection",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "Target Infection",
-      "index": "D",
-      "rating": 1700,
-      "tags": [
-        "binary search",
-        "brute force",
-        "greedy",
-        "implementation",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/D"
-    },
-    {
-      "id": "cf-2275-F-Tea Blend",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Tea Blend",
-      "index": "F",
-      "rating": 1800,
-      "tags": [
-        "hashing",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/F"
-    },
-    {
-      "id": "cf-2295-C-Tedious Problem",
-      "platform": "Codeforces",
-      "contestId": "2295",
-      "name": "Tedious Problem",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "dp",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2295/C"
-    },
-    {
-      "id": "cf-2253-A-The Best Card",
-      "platform": "Codeforces",
-      "contestId": "2253",
-      "name": "The Best Card",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2253/A"
-    },
-    {
-      "id": "cf-2289-E-The Problem from Silach",
-      "platform": "Codeforces",
-      "contestId": "2289",
-      "name": "The Problem from Silach",
-      "index": "E",
-      "rating": null,
-      "tags": [
-        "brute force",
-        "data structures",
-        "dp",
-        "dsu",
-        "trees",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2289/E"
-    },
-    {
-      "id": "cf-2274-A-The Projections of Paco",
-      "platform": "Codeforces",
-      "contestId": "2274",
-      "name": "The Projections of Paco",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "hashing",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2274/A"
-    },
-    {
-      "id": "cf-2279-F-The Stones of Nim",
-      "platform": "Codeforces",
-      "contestId": "2279",
-      "name": "The Stones of Nim",
-      "index": "F",
-      "rating": 3400,
-      "tags": [
-        "bitmasks",
-        "graphs",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2279/F"
-    },
-    {
-      "id": "cf-2284-D-The Theorem of Two Cans",
-      "platform": "Codeforces",
-      "contestId": "2284",
-      "name": "The Theorem of Two Cans",
-      "index": "D",
-      "rating": 2000,
-      "tags": [
-        "communication",
-        "constructive algorithms",
-        "dfs and similar",
-        "graphs",
-        "interactive",
-        "math",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2284/D"
-    },
-    {
-      "id": "cf-2256-A-Three Numbers on the Blackboar",
-      "platform": "Codeforces",
-      "contestId": "2256",
-      "name": "Three Numbers on the Blackboard",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2256/A"
-    },
-    {
-      "id": "cf-2290-A-Three Piles",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Three Piles",
-      "index": "A",
-      "rating": null,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/A"
-    },
-    {
-      "id": "cf-2266-B-Three Piles",
-      "platform": "Codeforces",
-      "contestId": "2266",
-      "name": "Three Piles",
-      "index": "B",
-      "rating": 800,
-      "tags": [
-        "games",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2266/B"
-    },
-    {
-      "id": "cf-2277-F-Token Re-Moving",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Token Re-Moving",
-      "index": "F",
-      "rating": 2400,
-      "tags": [
-        "data structures",
-        "dfs and similar",
-        "dsu",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/F"
-    },
-    {
-      "id": "cf-2262-C-Traveling the World",
-      "platform": "Codeforces",
-      "contestId": "2262",
-      "name": "Traveling the World",
-      "index": "C",
-      "rating": 2300,
-      "tags": [
-        "combinatorics",
-        "constructive algorithms",
-        "graphs",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/C"
-    },
-    {
-      "id": "cf-2259-E-Treasure Map Destruction (Cons",
-      "platform": "Codeforces",
-      "contestId": "2259",
-      "name": "Treasure Map Destruction (Constructive Version)",
-      "index": "E",
-      "rating": 1500,
-      "tags": [
-        "2-sat",
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/E"
-    },
-    {
-      "id": "cf-2259-H-Treasure Map Destruction (Coun",
-      "platform": "Codeforces",
-      "contestId": "2259",
-      "name": "Treasure Map Destruction (Counting Version)",
-      "index": "H",
-      "rating": 2200,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "dsu",
-        "graphs",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/H"
-    },
-    {
-      "id": "cf-2277-E-Tree Guessing",
-      "platform": "Codeforces",
-      "contestId": "2277",
-      "name": "Tree Guessing",
-      "index": "E",
-      "rating": 2400,
-      "tags": [
-        "constructive algorithms",
-        "interactive",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/E"
-    },
-    {
-      "id": "cf-2272-F-Tree Reduction Game",
-      "platform": "Codeforces",
-      "contestId": "2272",
-      "name": "Tree Reduction Game",
-      "index": "F",
-      "rating": 2300,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "games",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/F"
-    },
-    {
-      "id": "cf-2267-A-Turn Into a Palindrome",
+      "id": "cf-2267-F1-XOR трансформации (простая вер",
       "platform": "Codeforces",
       "contestId": "2267",
-      "name": "Turn Into a Palindrome",
-      "index": "A",
-      "rating": 800,
-      "tags": [
-        "greedy",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/A"
-    },
-    {
-      "id": "cf-2292-D-Unexpected Precipitation",
-      "platform": "Codeforces",
-      "contestId": "2292",
-      "name": "Unexpected Precipitation",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "dp",
-        "games"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2292/D"
-    },
-    {
-      "id": "cf-2275-C-Unrequited Love",
-      "platform": "Codeforces",
-      "contestId": "2275",
-      "name": "Unrequited Love",
-      "index": "C",
-      "rating": 1000,
-      "tags": [
-        "brute force",
-        "data structures"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/C"
-    },
-    {
-      "id": "cf-2290-F-Value Counters",
-      "platform": "Codeforces",
-      "contestId": "2290",
-      "name": "Value Counters",
-      "index": "F",
-      "rating": null,
-      "tags": [
-        "binary search",
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2290/F"
-    },
-    {
-      "id": "cf-2293-D-Weight of All Permutations",
-      "platform": "Codeforces",
-      "contestId": "2293",
-      "name": "Weight of All Permutations",
-      "index": "D",
-      "rating": null,
-      "tags": [
-        "combinatorics",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2293/D"
-    },
-    {
-      "id": "cf-2268-B-What a SauSaGe! It's All Meat",
-      "platform": "Codeforces",
-      "contestId": "2268",
-      "name": "What a SauSaGe! It's All Meat",
-      "index": "B",
-      "rating": 1500,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "data structures",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2268/B"
-    },
-    {
-      "id": "cf-2261-E-What Does the Cow Say?",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "What Does the Cow Say?",
-      "index": "E",
-      "rating": 1800,
-      "tags": [
-        "binary search",
-        "data structures",
-        "dfs and similar",
-        "greedy",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/E"
-    },
-    {
-      "id": "cf-2255-E1-What Will Remain at the End? (",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "What Will Remain at the End? (Easy Version)",
-      "index": "E1",
-      "rating": 2900,
-      "tags": [
-        "brute force",
-        "data structures"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/E1"
-    },
-    {
-      "id": "cf-2255-E2-What Will Remain at the End? (",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "What Will Remain at the End? (Hard Version)",
-      "index": "E2",
-      "rating": 3400,
-      "tags": [
-        "data structures"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/E2"
-    },
-    {
-      "id": "cf-2261-B-What's the Capital of France?",
-      "platform": "Codeforces",
-      "contestId": "2261",
-      "name": "What's the Capital of France?",
-      "index": "B",
-      "rating": 1100,
-      "tags": [
-        "bitmasks",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/B"
-    },
-    {
-      "id": "cf-2254-F-Whiplash",
-      "platform": "Codeforces",
-      "contestId": "2254",
-      "name": "Whiplash",
-      "index": "F",
-      "rating": 1900,
-      "tags": [
-        "bitmasks",
-        "constructive algorithms",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2254/F"
-    },
-    {
-      "id": "cf-2282-C-White Regions",
-      "platform": "Codeforces",
-      "contestId": "2282",
-      "name": "White Regions",
-      "index": "C",
-      "rating": null,
-      "tags": [
-        "*special",
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2282/C"
-    },
-    {
-      "id": "cf-2255-F-Who Will Witness the End?",
-      "platform": "Codeforces",
-      "contestId": "2255",
-      "name": "Who Will Witness the End?",
-      "index": "F",
-      "rating": 3100,
-      "tags": [
-        "fft",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2255/F"
-    },
-    {
-      "id": "cf-2271-C-XOR Problem",
-      "platform": "Codeforces",
-      "contestId": "2271",
-      "name": "XOR Problem",
-      "index": "C",
-      "rating": 1400,
-      "tags": [
-        "bitmasks",
-        "constructive algorithms",
-        "graphs",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/C"
-    },
-    {
-      "id": "cf-2267-F1-XOR Transformations (Easy Vers",
-      "platform": "Codeforces",
-      "contestId": "2267",
-      "name": "XOR Transformations (Easy Version)",
+      "name": "XOR трансформации (простая версия)",
       "index": "F1",
       "rating": 1700,
       "tags": [
@@ -221400,10 +217952,10 @@
       "url": "https://codeforces.com/problemset/problem/2267/F1"
     },
     {
-      "id": "cf-2267-F2-XOR Transformations (Hard Vers",
+      "id": "cf-2267-F2-XOR трансформации (сложная вер",
       "platform": "Codeforces",
       "contestId": "2267",
-      "name": "XOR Transformations (Hard Version)",
+      "name": "XOR трансформации (сложная версия)",
       "index": "F2",
       "rating": 2300,
       "tags": [
@@ -221420,10 +217972,662 @@
       "url": "https://codeforces.com/problemset/problem/2267/F2"
     },
     {
-      "id": "cf-2272-C-Yet Another Black Cell Problem",
+      "id": "cf-2279-C-Антипродуктивный",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Антипродуктивный",
+      "index": "C",
+      "rating": 1800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/C"
+    },
+    {
+      "id": "cf-2273-A-Апельсины Лавенсии",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Апельсины Лавенсии",
+      "index": "A",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/A"
+    },
+    {
+      "id": "cf-2285-E-Арифметический подмассив",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Арифметический подмассив",
+      "index": "E",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/E"
+    },
+    {
+      "id": "cf-2269-A-Банк SauSaGe",
+      "platform": "Codeforces",
+      "contestId": "2269",
+      "name": "Банк SauSaGe",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2269/A"
+    },
+    {
+      "id": "cf-2282-C-Белые регионы",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Белые регионы",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/C"
+    },
+    {
+      "id": "cf-2257-D-Бермудский прямоугольник",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Бермудский прямоугольник",
+      "index": "D",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "number theory",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/D"
+    },
+    {
+      "id": "cf-2273-D-Битва аур",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Битва аур",
+      "index": "D",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "implementation",
+        "interactive",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/D"
+    },
+    {
+      "id": "cf-2282-A-Ближайший выход",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Ближайший выход",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/A"
+    },
+    {
+      "id": "cf-2278-D-Блокировка и разблокировка",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Блокировка и разблокировка",
+      "index": "D",
+      "rating": 1200,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/D"
+    },
+    {
+      "id": "cf-2257-F1-Бобр на тренировке (простая ве",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Бобр на тренировке (простая версия)",
+      "index": "F1",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dp",
+        "matrices"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/F1"
+    },
+    {
+      "id": "cf-2257-F2-Бобр на тренировке (сложная ве",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Бобр на тренировке (сложная версия)",
+      "index": "F2",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dp",
+        "matrices"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/F2"
+    },
+    {
+      "id": "cf-2295-D-Большие прыжки",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Большие прыжки",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/D"
+    },
+    {
+      "id": "cf-2283-C-Большой XOR",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Большой XOR",
+      "index": "C",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/C"
+    },
+    {
+      "id": "cf-2290-D-Буквы вниз",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Буквы вниз",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/D"
+    },
+    {
+      "id": "cf-2275-A-В поисках удобства",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "В поисках удобства",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "geometry",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/A"
+    },
+    {
+      "id": "cf-2284-B-Введение в нижний интернет",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Введение в нижний интернет",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/B"
+    },
+    {
+      "id": "cf-2293-D-Вес всех перестановок",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Вес всех перестановок",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "combinatorics",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/D"
+    },
+    {
+      "id": "cf-2297-F-Влево вправо, вправо влево...",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Влево вправо, вправо влево...",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/F"
+    },
+    {
+      "id": "cf-2294-F-Возвращение домой",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Возвращение домой",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/F"
+    },
+    {
+      "id": "cf-2258-D-Волшебные плитки",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Волшебные плитки",
+      "index": "D",
+      "rating": 2500,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/D"
+    },
+    {
+      "id": "cf-2268-B-Вот это SauSaGe! Сплошное мясо",
+      "platform": "Codeforces",
+      "contestId": "2268",
+      "name": "Вот это SauSaGe! Сплошное мясо",
+      "index": "B",
+      "rating": 1500,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2268/B"
+    },
+    {
+      "id": "cf-2297-A-Вставьте число",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Вставьте число",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/A"
+    },
+    {
+      "id": "cf-2277-A-Выбор подмножеств",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Выбор подмножеств",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/A"
+    },
+    {
+      "id": "cf-2276-G-Выбывание игроков",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Выбывание игроков",
+      "index": "G",
+      "rating": 2100,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/G"
+    },
+    {
+      "id": "cf-2297-E-Генератор массивов",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Генератор массивов",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "hashing",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/E"
+    },
+    {
+      "id": "cf-2252-E-Генерация троек",
+      "platform": "Codeforces",
+      "contestId": "2252",
+      "name": "Генерация троек",
+      "index": "E",
+      "rating": 2100,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2252/E"
+    },
+    {
+      "id": "cf-2257-B-Гигантомахия",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Гигантомахия",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/B"
+    },
+    {
+      "id": "cf-2253-D-Гиперкарп и межпространственны",
+      "platform": "Codeforces",
+      "contestId": "2253",
+      "name": "Гиперкарп и межпространственные прыжки",
+      "index": "D",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "brute force",
+        "geometry",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2253/D"
+    },
+    {
+      "id": "cf-2253-B-Гиперкарп и панель управления",
+      "platform": "Codeforces",
+      "contestId": "2253",
+      "name": "Гиперкарп и панель управления",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "brute force",
+        "data structures",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2253/B"
+    },
+    {
+      "id": "cf-2267-D-Горка в закулисье",
+      "platform": "Codeforces",
+      "contestId": "2267",
+      "name": "Горка в закулисье",
+      "index": "D",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/D"
+    },
+    {
+      "id": "cf-2255-A-Горячая картошка на складе фей",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Горячая картошка на складе фей",
+      "index": "A",
+      "rating": 1200,
+      "tags": [
+        "games",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/A"
+    },
+    {
+      "id": "cf-2292-B-Грейпфрутовый сок",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Грейпфрутовый сок",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/B"
+    },
+    {
+      "id": "cf-2261-D1-Давай дружить, не бойся (прост",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Давай дружить, не бойся (простая версия)",
+      "index": "D1",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/D1"
+    },
+    {
+      "id": "cf-2261-D2-Давай дружить, не бойся (сложн",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Давай дружить, не бойся (сложная версия)",
+      "index": "D2",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dsu",
+        "graphs",
+        "hashing",
+        "trees",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/D2"
+    },
+    {
+      "id": "cf-2255-C-Даже если весь мир перевернётс",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Даже если весь мир перевернётся",
+      "index": "C",
+      "rating": 2100,
+      "tags": [
+        "communication",
+        "constructive algorithms",
+        "expression parsing",
+        "greedy",
+        "interactive",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/C"
+    },
+    {
+      "id": "cf-2258-C-Далёкие города",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Далёкие города",
+      "index": "C",
+      "rating": 1600,
+      "tags": [
+        "interactive",
+        "trees",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/C"
+    },
+    {
+      "id": "cf-2268-F-Дегладо",
+      "platform": "Codeforces",
+      "contestId": "2268",
+      "name": "Дегладо",
+      "index": "F",
+      "rating": 3500,
+      "tags": [
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2268/F"
+    },
+    {
+      "id": "cf-2293-B-Делимость и XOR",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Делимость и XOR",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/B"
+    },
+    {
+      "id": "cf-2264-C-Династия фигуристов Мадамант",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Династия фигуристов Мадамант",
+      "index": "C",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/C"
+    },
+    {
+      "id": "cf-2297-D1-Добавить и защитить (лёгкая ве",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Добавить и защитить (лёгкая версия)",
+      "index": "D1",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/D1"
+    },
+    {
+      "id": "cf-2297-D2-Добавить и защитить (сложная в",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Добавить и защитить (сложная версия)",
+      "index": "D2",
+      "rating": null,
+      "tags": [
+        "chinese remainder theorem",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/D2"
+    },
+    {
+      "id": "cf-2277-C-Добавление и удаление рёбер",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Добавление и удаление рёбер",
+      "index": "C",
+      "rating": 1300,
+      "tags": [
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/C"
+    },
+    {
+      "id": "cf-2294-D-Драма",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Драма",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/D"
+    },
+    {
+      "id": "cf-2278-A-Дробь six",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Дробь six",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "sortings",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/A"
+    },
+    {
+      "id": "cf-2295-C-Душная задача",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Душная задача",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/C"
+    },
+    {
+      "id": "cf-2288-A-Ёму Компаку и поединок",
+      "platform": "Codeforces",
+      "contestId": "2288",
+      "name": "Ёму Компаку и поединок",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2288/A"
+    },
+    {
+      "id": "cf-2272-C-Ещё одна задача про чёрные кле",
       "platform": "Codeforces",
       "contestId": "2272",
-      "name": "Yet Another Black Cell Problem",
+      "name": "Ещё одна задача про чёрные клетки",
       "index": "C",
       "rating": 1300,
       "tags": [
@@ -221435,10 +218639,2415 @@
       "url": "https://codeforces.com/problemset/problem/2272/C"
     },
     {
-      "id": "cf-2248-A-You Delete, I Delete",
+      "id": "cf-2282-D-Журнал обменов",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Журнал обменов",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "*special",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/D"
+    },
+    {
+      "id": "cf-2275-H-Задача для разминки бровей",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Задача для разминки бровей",
+      "index": "H",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/H"
+    },
+    {
+      "id": "cf-2289-A-Задача из Долгодеревенского",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Долгодеревенского",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/A"
+    },
+    {
+      "id": "cf-2289-F-Задача из Малиновки",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Малиновки",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/F"
+    },
+    {
+      "id": "cf-2289-E-Задача из Силача",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Силача",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/E"
+    },
+    {
+      "id": "cf-2289-C-Задача из Усть-Катава",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Усть-Катава",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/C"
+    },
+    {
+      "id": "cf-2289-B-Задача из Чебаркуля",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Чебаркуля",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/B"
+    },
+    {
+      "id": "cf-2289-D-Задача из Южноуральска",
+      "platform": "Codeforces",
+      "contestId": "2289",
+      "name": "Задача из Южноуральска",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2289/D"
+    },
+    {
+      "id": "cf-2271-C-Задача про XOR",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Задача про XOR",
+      "index": "C",
+      "rating": 1400,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/C"
+    },
+    {
+      "id": "cf-2293-A-Залипающая клавиша",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Залипающая клавиша",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/A"
+    },
+    {
+      "id": "cf-2266-F-Замена MEX",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Замена MEX",
+      "index": "F",
+      "rating": 2000,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/F"
+    },
+    {
+      "id": "cf-2276-B-Замена и сжатие",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Замена и сжатие",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/B"
+    },
+    {
+      "id": "cf-2285-C-Замена максимума",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Замена максимума",
+      "index": "C",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/C"
+    },
+    {
+      "id": "cf-2252-D-Замены в массиве",
+      "platform": "Codeforces",
+      "contestId": "2252",
+      "name": "Замены в массиве",
+      "index": "D",
+      "rating": 1700,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2252/D"
+    },
+    {
+      "id": "cf-2290-H-Запасная дорога",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Запасная дорога",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/H"
+    },
+    {
+      "id": "cf-2271-G-Заполнение таблицы",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Заполнение таблицы",
+      "index": "G",
+      "rating": 3100,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/G"
+    },
+    {
+      "id": "cf-2248-D-Запросы хороших пар",
       "platform": "Codeforces",
       "contestId": "2248",
-      "name": "You Delete, I Delete",
+      "name": "Запросы хороших пар",
+      "index": "D",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/D"
+    },
+    {
+      "id": "cf-2260-D-Знаки префиксных сумм",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Знаки префиксных сумм",
+      "index": "D",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/D"
+    },
+    {
+      "id": "cf-2266-C-И, ИЛИ, сортировка!",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "И, ИЛИ, сортировка!",
+      "index": "C",
+      "rating": 1000,
+      "tags": [
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/C"
+    },
+    {
+      "id": "cf-2271-B-Игра в MEX",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Игра в MEX",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/B"
+    },
+    {
+      "id": "cf-2272-F-Игра в сокращение дерева",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Игра в сокращение дерева",
+      "index": "F",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "games",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/F"
+    },
+    {
+      "id": "cf-2263-A-Игра минимумов и максимумов",
+      "platform": "Codeforces",
+      "contestId": "2263",
+      "name": "Игра минимумов и максимумов",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2263/A"
+    },
+    {
+      "id": "cf-2262-B-Игра на выбывание",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Игра на выбывание",
+      "index": "B",
+      "rating": 2000,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/B"
+    },
+    {
+      "id": "cf-2276-F-Игра с раскрашиванием перестан",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Игра с раскрашиванием перестановки",
+      "index": "F",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "dp",
+        "dsu",
+        "games",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/F"
+    },
+    {
+      "id": "cf-2276-A-Идеальные бутерброды",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Идеальные бутерброды",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/A"
+    },
+    {
+      "id": "cf-2248-E-Извинение за перерывы",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "Извинение за перерывы",
+      "index": "E",
+      "rating": 2000,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/E"
+    },
+    {
+      "id": "cf-2259-F-Инверсии бинарной пузырьковой ",
+      "platform": "Codeforces",
+      "contestId": "2259",
+      "name": "Инверсии бинарной пузырьковой сортировки",
+      "index": "F",
+      "rating": 1800,
+      "tags": [
+        "data structures",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2259/F"
+    },
+    {
+      "id": "cf-2293-E-Инвертирование подотрезка",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Инвертирование подотрезка",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "divide and conquer",
+        "hashing",
+        "meet-in-the-middle",
+        "probabilities",
+        "shortest paths",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/E"
+    },
+    {
+      "id": "cf-2264-F-Калькулятор беспорядков",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Калькулятор беспорядков",
+      "index": "F",
+      "rating": 2800,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/F"
+    },
+    {
+      "id": "cf-2279-F-Камни Нима",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Камни Нима",
+      "index": "F",
+      "rating": 3400,
+      "tags": [
+        "bitmasks",
+        "graphs",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/F"
+    },
+    {
+      "id": "cf-2268-E-Киа, Кио и Древо жизни",
+      "platform": "Codeforces",
+      "contestId": "2268",
+      "name": "Киа, Кио и Древо жизни",
+      "index": "E",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "fft",
+        "math",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2268/E"
+    },
+    {
+      "id": "cf-2269-B-Киа, Кио и числа-квадраты",
+      "platform": "Codeforces",
+      "contestId": "2269",
+      "name": "Киа, Кио и числа-квадраты",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "brute force",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2269/B"
+    },
+    {
+      "id": "cf-2268-C-Киа, Кио и энергетические отре",
+      "platform": "Codeforces",
+      "contestId": "2268",
+      "name": "Киа, Кио и энергетические отрезки",
+      "index": "C",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "greedy",
+        "trees",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2268/C"
+    },
+    {
+      "id": "cf-2295-A-Ключи и шкафчики",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Ключи и шкафчики",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/A"
+    },
+    {
+      "id": "cf-2290-C-Книги на полке",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Книги на полке",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/C"
+    },
+    {
+      "id": "cf-2254-F-Кнут",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Кнут",
+      "index": "F",
+      "rating": 1900,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/F"
+    },
+    {
+      "id": "cf-2260-A-Контест Монокарпа",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Контест Монокарпа",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/A"
+    },
+    {
+      "id": "cf-2295-B-Коробки с бананами",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Коробки с бананами",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/B"
+    },
+    {
+      "id": "cf-2294-B-Кошари II",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Кошари II",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/B"
+    },
+    {
+      "id": "cf-2271-F-Красивые столблетки",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Красивые столблетки",
+      "index": "F",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/F"
+    },
+    {
+      "id": "cf-2255-F-Кто станет свидетелем конца?",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Кто станет свидетелем конца?",
+      "index": "F",
+      "rating": 3100,
+      "tags": [
+        "fft",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/F"
+    },
+    {
+      "id": "cf-2290-E-Лавина",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Лавина",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "dp",
+        "games",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/E"
+    },
+    {
+      "id": "cf-2255-B-Лента для завтрашнего дня",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Лента для завтрашнего дня",
+      "index": "B",
+      "rating": 1600,
+      "tags": [
+        "combinatorics",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/B"
+    },
+    {
+      "id": "cf-2271-H1-Личные проблемы (простая верси",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Личные проблемы (простая версия)",
+      "index": "H1",
+      "rating": 2800,
+      "tags": [
+        "dp",
+        "games",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/H1"
+    },
+    {
+      "id": "cf-2271-H2-Личные проблемы (сложная верси",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Личные проблемы (сложная версия)",
+      "index": "H2",
+      "rating": 3300,
+      "tags": [
+        "games",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/H2"
+    },
+    {
+      "id": "cf-2253-A-Лучшая карта",
+      "platform": "Codeforces",
+      "contestId": "2253",
+      "name": "Лучшая карта",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2253/A"
+    },
+    {
+      "id": "cf-2294-E-Магнит",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Магнит",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/E"
+    },
+    {
+      "id": "cf-2272-A-Максимизация одного MEX",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Максимизация одного MEX",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/A"
+    },
+    {
+      "id": "cf-2260-C-Максимизируй XOR, минимизируй ",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Максимизируй XOR, минимизируй операции",
+      "index": "C",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/C"
+    },
+    {
+      "id": "cf-2248-C-Максимизируйте счёт",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "Максимизируйте счёт",
+      "index": "C",
+      "rating": 1300,
+      "tags": [
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/C"
+    },
+    {
+      "id": "cf-2287-E1-Мариса Кирисамэ и игра (проста",
+      "platform": "Codeforces",
+      "contestId": "2287",
+      "name": "Мариса Кирисамэ и игра (простая версия)",
+      "index": "E1",
+      "rating": null,
+      "tags": [
+        "dp",
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2287/E1"
+    },
+    {
+      "id": "cf-2287-E2-Мариса Кирисамэ и игра (сложна",
+      "platform": "Codeforces",
+      "contestId": "2287",
+      "name": "Мариса Кирисамэ и игра (сложная версия)",
+      "index": "E2",
+      "rating": null,
+      "tags": [
+        "dp",
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2287/E2"
+    },
+    {
+      "id": "cf-2278-C-Математика и физика",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Математика и физика",
+      "index": "C",
+      "rating": 1000,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/C"
+    },
+    {
+      "id": "cf-2273-C-Матричная головоломка",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Матричная головоломка",
+      "index": "C",
+      "rating": 2100,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation",
+        "math",
+        "matrices"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/C"
+    },
+    {
+      "id": "cf-2282-F-Маяки",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Маяки",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "*special",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/F"
+    },
+    {
+      "id": "cf-2275-G-Медяное расточительство",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Медяное расточительство",
+      "index": "G",
+      "rating": 1900,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dsu",
+        "graphs",
+        "greedy",
+        "math",
+        "sortings",
+        "ternary search"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/G"
+    },
+    {
+      "id": "cf-2279-D-Мета-граф",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Мета-граф",
+      "index": "D",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "graphs",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/D"
+    },
+    {
+      "id": "cf-2273-E-Мешки с монетами 6-7",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Мешки с монетами 6-7",
+      "index": "E",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "greedy",
+        "interactive"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/E"
+    },
+    {
+      "id": "cf-2282-H-Минимальная исходная строка",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Минимальная исходная строка",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/H"
+    },
+    {
+      "id": "cf-2283-F-Минимизация графа",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Минимизация графа",
+      "index": "F",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "data structures",
+        "graphs",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/F"
+    },
+    {
+      "id": "cf-2263-B-Минимумы матриц",
+      "platform": "Codeforces",
+      "contestId": "2263",
+      "name": "Минимумы матриц",
+      "index": "B",
+      "rating": 900,
+      "tags": [
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2263/B"
+    },
+    {
+      "id": "cf-2293-F-Минус 1 и минус 2",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Минус 1 и минус 2",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/F"
+    },
+    {
+      "id": "cf-2267-B-Модный массив",
+      "platform": "Codeforces",
+      "contestId": "2267",
+      "name": "Модный массив",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/B"
+    },
+    {
+      "id": "cf-2266-G-Модульное дерево",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Модульное дерево",
+      "index": "G",
+      "rating": 2200,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "math",
+        "number theory",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/G"
+    },
+    {
+      "id": "cf-2284-E-Мой разум гибнет",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Мой разум гибнет",
+      "index": "E",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "interactive"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/E"
+    },
+    {
+      "id": "cf-2260-B-Монокарп и проекты",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Монокарп и проекты",
+      "index": "B",
+      "rating": 900,
+      "tags": [
+        "brute force",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/B"
+    },
+    {
+      "id": "cf-2285-F-Му-ядерный реактор 3",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Му-ядерный реактор 3",
+      "index": "F",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/F"
+    },
+    {
+      "id": "cf-2292-G-Мягкие воспоминания",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Мягкие воспоминания",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/G"
+    },
+    {
+      "id": "cf-2248-G-На балансе пусто",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "На балансе пусто",
+      "index": "G",
+      "rating": 3000,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/G"
+    },
+    {
+      "id": "cf-2257-C-Наблюдение за бобром",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Наблюдение за бобром",
+      "index": "C",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/C"
+    },
+    {
+      "id": "cf-2258-B1-Нарезка моркови (простая верси",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Нарезка моркови (простая версия)",
+      "index": "B1",
+      "rating": 900,
+      "tags": [
+        "brute force",
+        "games",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/B1"
+    },
+    {
+      "id": "cf-2258-B2-Нарезка моркови (сложная верси",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Нарезка моркови (сложная версия)",
+      "index": "B2",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/B2"
+    },
+    {
+      "id": "cf-2284-F-Наступает, братва",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Наступает, братва",
+      "index": "F",
+      "rating": 2700,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dp",
+        "math",
+        "matrices"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/F"
+    },
+    {
+      "id": "cf-2275-B-Не пошло в печать",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Не пошло в печать",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "data structures",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/B"
+    },
+    {
+      "id": "cf-2266-H-Неисправность дека",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Неисправность дека",
+      "index": "H",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/H"
+    },
+    {
+      "id": "cf-2292-D-Непредвиденные осадки",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Непредвиденные осадки",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "dp",
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/D"
+    },
+    {
+      "id": "cf-2275-C-Неразделённая любовь",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Неразделённая любовь",
+      "index": "C",
+      "rating": 1000,
+      "tags": [
+        "brute force",
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/C"
+    },
+    {
+      "id": "cf-2271-A-Нечётные ходы робота",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Нечётные ходы робота",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/A"
+    },
+    {
+      "id": "cf-2258-A-Нечётный ластик",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Нечётный ластик",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/A"
+    },
+    {
+      "id": "cf-2267-G-Новый ЛРТ",
+      "platform": "Codeforces",
+      "contestId": "2267",
+      "name": "Новый ЛРТ",
+      "index": "G",
+      "rating": 2600,
+      "tags": [
+        "divide and conquer",
+        "dp",
+        "fft"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/G"
+    },
+    {
+      "id": "cf-2254-G-Ночной змей",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Ночной змей",
+      "index": "G",
+      "rating": 2200,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "sortings",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/G"
+    },
+    {
+      "id": "cf-2278-G-Нули и единицы",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Нули и единицы",
+      "index": "G",
+      "rating": 2200,
+      "tags": [
+        "bitmasks",
+        "dfs and similar",
+        "dp",
+        "hashing",
+        "number theory",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/G"
+    },
+    {
+      "id": "cf-2261-H-О дерево, дерево, дерево, не в",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "О дерево, дерево, дерево, не выпадай",
+      "index": "H",
+      "rating": 3500,
+      "tags": [
+        "bitmasks",
+        "communication",
+        "constructive algorithms",
+        "dfs and similar",
+        "interactive",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/H"
+    },
+    {
+      "id": "cf-2278-E-Обмен и смена знака",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Обмен и смена знака",
+      "index": "E",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/E"
+    },
+    {
+      "id": "cf-2285-D-Обратное разбиение",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Обратное разбиение",
+      "index": "D",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/D"
+    },
+    {
+      "id": "cf-2262-A1-Округление MEX вниз (простая в",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Округление MEX вниз (простая версия)",
+      "index": "A1",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/A1"
+    },
+    {
+      "id": "cf-2262-A2-Округление MEX вниз (сложная в",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Округление MEX вниз (сложная версия)",
+      "index": "A2",
+      "rating": 1800,
+      "tags": [
+        "dp",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/A2"
+    },
+    {
+      "id": "cf-2284-C2-Омерзительно + GCD (версия с ч",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Омерзительно + GCD (версия с чекером)",
+      "index": "C2",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "dp",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/C2"
+    },
+    {
+      "id": "cf-2284-C1-Омерзительно + GCD (конструкти",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Омерзительно + GCD (конструктивная версия)",
+      "index": "C1",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/C1"
+    },
+    {
+      "id": "cf-2280-A-Они одинаковые?",
+      "platform": "Codeforces",
+      "contestId": "2280",
+      "name": "Они одинаковые?",
+      "index": "A",
+      "rating": 1000,
+      "tags": [
+        "brute force",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2280/A"
+    },
+    {
+      "id": "cf-2277-D1-Операции с числами (простая ве",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Операции с числами (простая версия)",
+      "index": "D1",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "brute force",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/D1"
+    },
+    {
+      "id": "cf-2277-D2-Операции с числами (сложная ве",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Операции с числами (сложная версия)",
+      "index": "D2",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "divide and conquer",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/D2"
+    },
+    {
+      "id": "cf-2271-E-Опустошение массива",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Опустошение массива",
+      "index": "E",
+      "rating": 2100,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/E"
+    },
+    {
+      "id": "cf-2278-F-Остатки и подсчёт",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Остатки и подсчёт",
+      "index": "F",
+      "rating": 1900,
+      "tags": [
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/F"
+    },
+    {
+      "id": "cf-2272-G-Отрезки",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Отрезки",
+      "index": "G",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/G"
+    },
+    {
+      "id": "cf-2266-D-Падающий бетон",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Падающий бетон",
+      "index": "D",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/D"
+    },
+    {
+      "id": "cf-2262-E-Парные скобочные последователь",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Парные скобочные последовательности",
+      "index": "E",
+      "rating": 3100,
+      "tags": [
+        "combinatorics",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/E"
+    },
+    {
+      "id": "cf-2280-B-Паттерн секретной строки",
+      "platform": "Codeforces",
+      "contestId": "2280",
+      "name": "Паттерн секретной строки",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "interactive"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2280/B"
+    },
+    {
+      "id": "cf-2287-D-Пачули Нолидж и строка",
+      "platform": "Codeforces",
+      "contestId": "2287",
+      "name": "Пачули Нолидж и строка",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2287/D"
+    },
+    {
+      "id": "cf-2253-E-Пересечение диаметров",
+      "platform": "Codeforces",
+      "contestId": "2253",
+      "name": "Пересечение диаметров",
+      "index": "E",
+      "rating": 2200,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "fft",
+        "graphs",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2253/E"
+    },
+    {
+      "id": "cf-2273-F-Перестановка Панчо",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Перестановка Панчо",
+      "index": "F",
+      "rating": 3500,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/F"
+    },
+    {
+      "id": "cf-2272-E-Перехват ячейки памяти",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Перехват ячейки памяти",
+      "index": "E",
+      "rating": 2100,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/E"
+    },
+    {
+      "id": "cf-2276-D-Пещерный человек",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Пещерный человек",
+      "index": "D",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/D"
+    },
+    {
+      "id": "cf-2292-A-Пикник для двоих",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Пикник для двоих",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/A"
+    },
+    {
+      "id": "cf-2261-F1-Плегма II: спроси меня о любой",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Плегма II: спроси меня о любой клетке (простая версия)",
+      "index": "F1",
+      "rating": 2500,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/F1"
+    },
+    {
+      "id": "cf-2261-F2-Плегма II: спроси меня о любой",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Плегма II: спроси меня о любой клетке (сложная версия)",
+      "index": "F2",
+      "rating": 3300,
+      "tags": [
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/F2"
+    },
+    {
+      "id": "cf-2256-B-Плитки домино",
+      "platform": "Codeforces",
+      "contestId": "2256",
+      "name": "Плитки домино",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2256/B"
+    },
+    {
+      "id": "cf-2258-F-Плюс-минус дерево",
+      "platform": "Codeforces",
+      "contestId": "2258",
+      "name": "Плюс-минус дерево",
+      "index": "F",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/F"
+    },
+    {
+      "id": "cf-2277-F-Повторное перемещение фишек",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Повторное перемещение фишек",
+      "index": "F",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/F"
+    },
+    {
+      "id": "cf-2282-G-Подготовка к экзамену",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Подготовка к экзамену",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "*special",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/G"
+    },
+    {
+      "id": "cf-2295-E-Поделись путём",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Поделись путём",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "dp",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/E"
+    },
+    {
+      "id": "cf-2276-C-Подотрезки",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Подотрезки",
+      "index": "C",
+      "rating": 1100,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/C"
+    },
+    {
+      "id": "cf-2293-C-Подходящие пары",
+      "platform": "Codeforces",
+      "contestId": "2293",
+      "name": "Подходящие пары",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2293/C"
+    },
+    {
+      "id": "cf-2292-C-Поиск очертаний в облаках",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Поиск очертаний в облаках",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/C"
+    },
+    {
+      "id": "cf-2252-B-Постоянные изменения",
+      "platform": "Codeforces",
+      "contestId": "2252",
+      "name": "Постоянные изменения",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "dp",
+        "greedy",
+        "math",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2252/B"
+    },
+    {
+      "id": "cf-2267-A-Превратить в палиндром",
+      "platform": "Codeforces",
+      "contestId": "2267",
+      "name": "Превратить в палиндром",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/A"
+    },
+    {
+      "id": "cf-2274-B-Префикс",
+      "platform": "Codeforces",
+      "contestId": "2274",
+      "name": "Префикс",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2274/B"
+    },
+    {
+      "id": "cf-2254-A-Прилив",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Прилив",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/A"
+    },
+    {
+      "id": "cf-2282-B-Продление подписок",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Продление подписок",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/B"
+    },
+    {
+      "id": "cf-2274-A-Проекции Пако",
+      "platform": "Codeforces",
+      "contestId": "2274",
+      "name": "Проекции Пако",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "hashing",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2274/A"
+    },
+    {
+      "id": "cf-2292-H-Пропущенный звонок",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Пропущенный звонок",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/H"
+    },
+    {
+      "id": "cf-2264-E1-Простое наводнение (простая ве",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Простое наводнение (простая версия)",
+      "index": "E1",
+      "rating": 2200,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/E1"
+    },
+    {
+      "id": "cf-2264-E2-Простое наводнение (сложная ве",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Простое наводнение (сложная версия)",
+      "index": "E2",
+      "rating": 2700,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/E2"
+    },
+    {
+      "id": "cf-2272-B-Прыжки лягушек",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Прыжки лягушек",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/B"
+    },
+    {
+      "id": "cf-2295-F-Прыжки обезьяны",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Прыжки обезьяны",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/F"
+    },
+    {
+      "id": "cf-2262-C-Путешествие по миру",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Путешествие по миру",
+      "index": "C",
+      "rating": 2300,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/C"
+    },
+    {
+      "id": "cf-2283-E-Разбиение бинарной строки",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Разбиение бинарной строки",
+      "index": "E",
+      "rating": 1900,
+      "tags": [
+        "combinatorics",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/E"
+    },
+    {
+      "id": "cf-2279-A-Разверни и удвой",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Разверни и удвой",
+      "index": "A",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/A"
+    },
+    {
+      "id": "cf-2285-B-Разнообразная строка",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Разнообразная строка",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/B"
+    },
+    {
+      "id": "cf-2297-B-Разрез по НОД",
+      "platform": "Codeforces",
+      "contestId": "2297",
+      "name": "Разрез по НОД",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/B"
+    },
+    {
+      "id": "cf-2259-E-Разрушение  карты сокровищ (ко",
+      "platform": "Codeforces",
+      "contestId": "2259",
+      "name": "Разрушение  карты сокровищ (конструктивная версия)",
+      "index": "E",
+      "rating": 1500,
+      "tags": [
+        "2-sat",
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2259/E"
+    },
+    {
+      "id": "cf-2259-H-Разрушение карты сокровищ (вер",
+      "platform": "Codeforces",
+      "contestId": "2259",
+      "name": "Разрушение карты сокровищ (версия подсчёта)",
+      "index": "H",
+      "rating": 2200,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2259/H"
+    },
+    {
+      "id": "cf-2266-E-Разрушение простых",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Разрушение простых",
+      "index": "E",
+      "rating": 1400,
+      "tags": [
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/E"
+    },
+    {
+      "id": "cf-2264-A-Рамбу нужна рука",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Рамбу нужна рука",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/A"
+    },
+    {
+      "id": "cf-2275-E-Раскаяние уже в пути",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Раскаяние уже в пути",
+      "index": "E",
+      "rating": 1500,
+      "tags": [
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/E"
+    },
+    {
+      "id": "cf-2260-F-Раскраска рёбер в три цвета",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Раскраска рёбер в три цвета",
+      "index": "F",
+      "rating": 2500,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/F"
+    },
+    {
+      "id": "cf-2252-C-Рискованная башня",
+      "platform": "Codeforces",
+      "contestId": "2252",
+      "name": "Рискованная башня",
+      "index": "C",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2252/C"
+    },
+    {
+      "id": "cf-2283-B-Ритмичная строка",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Ритмичная строка",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/B"
+    },
+    {
+      "id": "cf-2292-F-Розово-чёрный",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Розово-чёрный",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/F"
+    },
+    {
+      "id": "cf-2292-E-Румянец",
+      "platform": "Codeforces",
+      "contestId": "2292",
+      "name": "Румянец",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2292/E"
+    },
+    {
+      "id": "cf-2288-C-Рэйму Хакурэй и ёкаи",
+      "platform": "Codeforces",
+      "contestId": "2288",
+      "name": "Рэйму Хакурэй и ёкаи",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2288/C"
+    },
+    {
+      "id": "cf-2295-G-Самое короткое условие ",
+      "platform": "Codeforces",
+      "contestId": "2295",
+      "name": "Самое короткое условие ",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "combinatorics",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/G"
+    },
+    {
+      "id": "cf-2287-B-Сатори Комэйдзи и метро",
+      "platform": "Codeforces",
+      "contestId": "2287",
+      "name": "Сатори Комэйдзи и метро",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2287/B"
+    },
+    {
+      "id": "cf-2279-B-Сбалансированные подмножества",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Сбалансированные подмножества",
+      "index": "B",
+      "rating": 1700,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/B"
+    },
+    {
+      "id": "cf-2282-J-Сдвиг точек",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Сдвиг точек",
+      "index": "J",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/J"
+    },
+    {
+      "id": "cf-2282-E-Семестр",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Семестр",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/E"
+    },
+    {
+      "id": "cf-2254-D-Силуэт",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Силуэт",
+      "index": "D",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/D"
+    },
+    {
+      "id": "cf-2255-D-Сколько времени пройдет, пока ",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Сколько времени пройдет, пока ничего не останется?",
+      "index": "D",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/D"
+    },
+    {
+      "id": "cf-2248-B-Слияние для совпадения",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "Слияние для совпадения",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/B"
+    },
+    {
+      "id": "cf-2272-D-Соединение конфликтов",
+      "platform": "Codeforces",
+      "contestId": "2272",
+      "name": "Соединение конфликтов",
+      "index": "D",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2272/D"
+    },
+    {
+      "id": "cf-2257-A-Создание аббревиатур",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Создание аббревиатур",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/A"
+    },
+    {
+      "id": "cf-2254-B-Сокращение",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Сокращение",
+      "index": "B",
+      "rating": 900,
+      "tags": [
+        "implementation",
+        "strings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/B"
+    },
+    {
+      "id": "cf-2260-G-Сортируемые перестановки",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Сортируемые перестановки",
+      "index": "G",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/G"
+    },
+    {
+      "id": "cf-2285-A-Составная перестановка",
+      "platform": "Codeforces",
+      "contestId": "2285",
+      "name": "Составная перестановка",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2285/A"
+    },
+    {
+      "id": "cf-2279-E-Спаси меня!",
+      "platform": "Codeforces",
+      "contestId": "2279",
+      "name": "Спаси меня!",
+      "index": "E",
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "matrices",
+        "meet-in-the-middle"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/E"
+    },
+    {
+      "id": "cf-2278-B-Ставки и фигуры",
+      "platform": "Codeforces",
+      "contestId": "2278",
+      "name": "Ставки и фигуры",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2278/B"
+    },
+    {
+      "id": "cf-2283-G-Статистика на графе",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Статистика на графе",
+      "index": "G",
+      "rating": 2700,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/G"
+    },
+    {
+      "id": "cf-2261-B-Столица Франции?",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Столица Франции?",
+      "index": "B",
+      "rating": 1100,
+      "tags": [
+        "bitmasks",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/B"
+    },
+    {
+      "id": "cf-2294-A-Строка-домино",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Строка-домино",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2294/A"
+    },
+    {
+      "id": "cf-2253-C-Сумма различных в матрице",
+      "platform": "Codeforces",
+      "contestId": "2253",
+      "name": "Сумма различных в матрице",
+      "index": "C",
+      "rating": 1500,
+      "tags": [
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2253/C"
+    },
+    {
+      "id": "cf-2290-F-Счётчики значений",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Счётчики значений",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/F"
+    },
+    {
+      "id": "cf-2264-D-Тёмная тема доктора Агоса",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Тёмная тема доктора Агоса",
+      "index": "D",
+      "rating": 1900,
+      "tags": [
+        "brute force",
+        "chinese remainder theorem",
+        "constructive algorithms",
+        "math",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/D"
+    },
+    {
+      "id": "cf-2284-D-Теорема о двух кружках",
+      "platform": "Codeforces",
+      "contestId": "2284",
+      "name": "Теорема о двух кружках",
+      "index": "D",
+      "rating": 2000,
+      "tags": [
+        "communication",
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "interactive",
+        "math",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/D"
+    },
+    {
+      "id": "cf-2290-A-Три кучки",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Три кучки",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/A"
+    },
+    {
+      "id": "cf-2266-B-Три кучки",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Три кучки",
+      "index": "B",
+      "rating": 800,
+      "tags": [
+        "games",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/B"
+    },
+    {
+      "id": "cf-2256-A-Три числа на доске",
+      "platform": "Codeforces",
+      "contestId": "2256",
+      "name": "Три числа на доске",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2256/A"
+    },
+    {
+      "id": "cf-2290-G1-Тропа вокруг озера (простая ве",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Тропа вокруг озера (простая версия)",
+      "index": "G1",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/G1"
+    },
+    {
+      "id": "cf-2290-G2-Тропа вокруг озера (сложная ве",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Тропа вокруг озера (сложная версия)",
+      "index": "G2",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/G2"
+    },
+    {
+      "id": "cf-2248-A-Ты удаляешь, я удаляю",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "Ты удаляешь, я удаляю",
       "index": "A",
       "rating": 800,
       "tags": [
@@ -221447,23 +221056,388 @@
       "url": "https://codeforces.com/problemset/problem/2248/A"
     },
     {
-      "id": "cf-2288-A-Youmu Konpaku and the Duel",
+      "id": "cf-2259-G-Убрали индекс",
       "platform": "Codeforces",
-      "contestId": "2288",
-      "name": "Youmu Konpaku and the Duel",
+      "contestId": "2259",
+      "name": "Убрали индекс",
+      "index": "G",
+      "rating": 1900,
+      "tags": [
+        "binary search",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2259/G"
+    },
+    {
+      "id": "cf-2277-E-Угадывание дерева",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Угадывание дерева",
+      "index": "E",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/E"
+    },
+    {
+      "id": "cf-2262-F-Удаление ранга",
+      "platform": "Codeforces",
+      "contestId": "2262",
+      "name": "Удаление ранга",
+      "index": "F",
+      "rating": 3500,
+      "tags": [
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2262/F"
+    },
+    {
+      "id": "cf-2277-B-Уменьшение последовательности",
+      "platform": "Codeforces",
+      "contestId": "2277",
+      "name": "Уменьшение последовательности",
+      "index": "B",
+      "rating": 900,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/B"
+    },
+    {
+      "id": "cf-2290-B-Упрямая ручка",
+      "platform": "Codeforces",
+      "contestId": "2290",
+      "name": "Упрямая ручка",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2290/B"
+    },
+    {
+      "id": "cf-2257-E-Усердный Бобёр",
+      "platform": "Codeforces",
+      "contestId": "2257",
+      "name": "Усердный Бобёр",
+      "index": "E",
+      "rating": 2100,
+      "tags": [
+        "brute force",
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2257/E"
+    },
+    {
+      "id": "cf-2248-F-Устранение матрицы",
+      "platform": "Codeforces",
+      "contestId": "2248",
+      "name": "Устранение матрицы",
+      "index": "F",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2248/F"
+    },
+    {
+      "id": "cf-2282-I-Устройства на кольце",
+      "platform": "Codeforces",
+      "contestId": "2282",
+      "name": "Устройства на кольце",
+      "index": "I",
+      "rating": null,
+      "tags": [
+        "*special"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2282/I"
+    },
+    {
+      "id": "cf-2264-B-Ферма пилюль Найфа",
+      "platform": "Codeforces",
+      "contestId": "2264",
+      "name": "Ферма пилюль Найфа",
+      "index": "B",
+      "rating": 1000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2264/B"
+    },
+    {
+      "id": "cf-2252-A-Финальная битва",
+      "platform": "Codeforces",
+      "contestId": "2252",
+      "name": "Финальная битва",
       "index": "A",
+      "rating": 800,
+      "tags": [
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2252/A"
+    },
+    {
+      "id": "cf-2276-E-Хорошие подстроки",
+      "platform": "Codeforces",
+      "contestId": "2276",
+      "name": "Хорошие подстроки",
+      "index": "E",
+      "rating": 1800,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dp",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2276/E"
+    },
+    {
+      "id": "cf-2266-A-Хороший контест",
+      "platform": "Codeforces",
+      "contestId": "2266",
+      "name": "Хороший контест",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2266/A"
+    },
+    {
+      "id": "cf-2254-E-Хроностаз",
+      "platform": "Codeforces",
+      "contestId": "2254",
+      "name": "Хроностаз",
+      "index": "E",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2254/E"
+    },
+    {
+      "id": "cf-2271-D-Целевое заражение",
+      "platform": "Codeforces",
+      "contestId": "2271",
+      "name": "Целевое заражение",
+      "index": "D",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "implementation",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2271/D"
+    },
+    {
+      "id": "cf-2260-E-Циклический баланс",
+      "platform": "Codeforces",
+      "contestId": "2260",
+      "name": "Циклический баланс",
+      "index": "E",
+      "rating": 2000,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "dp",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2260/E"
+    },
+    {
+      "id": "cf-2275-F-Чайный купаж",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Чайный купаж",
+      "index": "F",
+      "rating": 1800,
+      "tags": [
+        "hashing",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/F"
+    },
+    {
+      "id": "cf-2273-B-Чемпионат роботов",
+      "platform": "Codeforces",
+      "contestId": "2273",
+      "name": "Чемпионат роботов",
+      "index": "B",
+      "rating": 1900,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2273/B"
+    },
+    {
+      "id": "cf-2283-D-Чёрный, серый и белый",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Чёрный, серый и белый",
+      "index": "D",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/D"
+    },
+    {
+      "id": "cf-2287-C-Чирно и задача по математике",
+      "platform": "Codeforces",
+      "contestId": "2287",
+      "name": "Чирно и задача по математике",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2287/C"
+    },
+    {
+      "id": "cf-2283-A-Числа на доске",
+      "platform": "Codeforces",
+      "contestId": "2283",
+      "name": "Числа на доске",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/A"
+    },
+    {
+      "id": "cf-2267-E-Чистые подстроки",
+      "platform": "Codeforces",
+      "contestId": "2267",
+      "name": "Чистые подстроки",
+      "index": "E",
+      "rating": 2000,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/E"
+    },
+    {
+      "id": "cf-2261-E-Что говорит корова?",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Что говорит корова?",
+      "index": "E",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/E"
+    },
+    {
+      "id": "cf-2255-E1-Что останется в конце? (проста",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Что останется в конце? (простая версия)",
+      "index": "E1",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/E1"
+    },
+    {
+      "id": "cf-2255-E2-Что останется в конце? (сложна",
+      "platform": "Codeforces",
+      "contestId": "2255",
+      "name": "Что останется в конце? (сложная версия)",
+      "index": "E2",
+      "rating": 3400,
+      "tags": [
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2255/E2"
+    },
+    {
+      "id": "cf-2259-A-Школа языка Му",
+      "platform": "Codeforces",
+      "contestId": "2259",
+      "name": "Школа языка Му",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2259/A"
+    },
+    {
+      "id": "cf-2261-A-Эй, это я, Сувлакити",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Эй, это я, Сувлакити",
+      "index": "A",
+      "rating": 800,
+      "tags": [
+        "games",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/A"
+    },
+    {
+      "id": "cf-2294-C-Эксперимент с двойным разбиени",
+      "platform": "Codeforces",
+      "contestId": "2294",
+      "name": "Эксперимент с двойным разбиением",
+      "index": "C",
       "rating": null,
       "tags": [
         "brute force",
+        "data structures",
         "math"
       ],
-      "url": "https://codeforces.com/problemset/problem/2288/A"
+      "url": "https://codeforces.com/problemset/problem/2294/C"
     },
     {
-      "id": "cf-2287-A1-Yukari Yakumo and the Boundary",
+      "id": "cf-2287-A1-Юкари Якумо и камни границы (п",
       "platform": "Codeforces",
       "contestId": "2287",
-      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "name": "Юкари Якумо и камни границы (простая версия)",
       "index": "A1",
       "rating": null,
       "tags": [
@@ -221473,10 +221447,10 @@
       "url": "https://codeforces.com/problemset/problem/2287/A1"
     },
     {
-      "id": "cf-2287-A2-Yukari Yakumo and the Boundary",
+      "id": "cf-2287-A2-Юкари Якумо и камни границы (с",
       "platform": "Codeforces",
       "contestId": "2287",
-      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+      "name": "Юкари Якумо и камни границы (сложная версия)",
       "index": "A2",
       "rating": null,
       "tags": [
@@ -221484,6 +221458,34 @@
         "interactive"
       ],
       "url": "https://codeforces.com/problemset/problem/2287/A2"
+    },
+    {
+      "id": "cf-2275-D-Юстировка",
+      "platform": "Codeforces",
+      "contestId": "2275",
+      "name": "Юстировка",
+      "index": "D",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/D"
+    },
+    {
+      "id": "cf-2261-C-Я знаю миллион вещей",
+      "platform": "Codeforces",
+      "contestId": "2261",
+      "name": "Я знаю миллион вещей",
+      "index": "C",
+      "rating": 1000,
+      "tags": [
+        "games",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2261/C"
     },
     {
       "id": "lc-count-symmetric-integers",
