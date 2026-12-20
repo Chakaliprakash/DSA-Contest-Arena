@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-19T07:44:40.015Z",
+  "lastSynced": "2026-12-20T07:54:39.428Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -157,7 +157,7 @@
       "platform": "LeetCode",
       "name": "Weekly Contest 533",
       "startTimeSeconds": 1797733800,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/weekly-contest-533/"
@@ -167,7 +167,7 @@
       "platform": "LeetCode",
       "name": "Biweekly Contest 198",
       "startTimeSeconds": 1797690600,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/biweekly-contest-198/"
