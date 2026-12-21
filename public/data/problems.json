@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-20T07:54:39.428Z",
+  "lastSynced": "2026-12-21T08:43:52.180Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217940,6 +217940,18 @@
       "url": "https://codeforces.com/problemset/problem/2282/F"
     },
     {
+      "id": "cf-2299-B-Bead Necklaces",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Bead Necklaces",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/B"
+    },
+    {
       "id": "cf-2271-F-Beautiful Pillers",
       "platform": "Codeforces",
       "contestId": "2271",
@@ -218132,6 +218144,19 @@
       "url": "https://codeforces.com/problemset/problem/2257/E"
     },
     {
+      "id": "cf-2299-M-Cable Car Survey",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Cable Car Survey",
+      "index": "M",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "geometry"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/M"
+    },
+    {
       "id": "cf-2296-C-Cactus Oracle",
       "platform": "Codeforces",
       "contestId": "2296",
@@ -218185,6 +218210,20 @@
         "graphs"
       ],
       "url": "https://codeforces.com/problemset/problem/2276/D"
+    },
+    {
+      "id": "cf-2299-G-Christmas Tree Decoration",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Christmas Tree Decoration",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "graphs",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/G"
     },
     {
       "id": "cf-2254-E-Chronostasis",
@@ -218276,6 +218315,19 @@
       "url": "https://codeforces.com/problemset/problem/2285/A"
     },
     {
+      "id": "cf-2299-F-Connect the Dots",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Connect the Dots",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "2-sat",
+        "geometry"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/F"
+    },
+    {
       "id": "cf-2272-D-Connecting the Conflicts",
       "platform": "Codeforces",
       "contestId": "2272",
@@ -218289,6 +218341,18 @@
         "dp"
       ],
       "url": "https://codeforces.com/problemset/problem/2272/D"
+    },
+    {
+      "id": "cf-2299-N-Convex Frogs",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Convex Frogs",
+      "index": "N",
+      "rating": null,
+      "tags": [
+        "geometry"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/N"
     },
     {
       "id": "cf-2275-G-Copper Squander",
@@ -218978,6 +219042,16 @@
       "url": "https://codeforces.com/problemset/problem/2266/A"
     },
     {
+      "id": "cf-2299-E-Good Order",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Good Order",
+      "index": "E",
+      "rating": null,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/2299/E"
+    },
+    {
       "id": "cf-2248-D-Good Pair Queries",
       "platform": "Codeforces",
       "contestId": "2248",
@@ -219046,6 +219120,18 @@
         "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2296/H"
+    },
+    {
+      "id": "cf-2299-H-Harry Doing Pottery",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Harry Doing Pottery",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/H"
     },
     {
       "id": "cf-2261-A-Hey, It's Me, Souvlakity",
@@ -219431,6 +219517,19 @@
       "url": "https://codeforces.com/problemset/problem/2296/L"
     },
     {
+      "id": "cf-2299-K-Lily Pads",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Lily Pads",
+      "index": "K",
+      "rating": null,
+      "tags": [
+        "graphs",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/K"
+    },
+    {
       "id": "cf-2278-D-Lock and Unlock",
       "platform": "Codeforces",
       "contestId": "2278",
@@ -219676,6 +219775,18 @@
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2248/B"
+    },
+    {
+      "id": "cf-2299-A-Messy Candles",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Messy Candles",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/A"
     },
     {
       "id": "cf-2279-D-Meta Graph",
@@ -219984,6 +220095,16 @@
       "url": "https://codeforces.com/problemset/problem/2267/G"
     },
     {
+      "id": "cf-2299-D-Night Tours",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Night Tours",
+      "index": "D",
+      "rating": null,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/2299/D"
+    },
+    {
       "id": "cf-2254-G-Nightcrawler",
       "platform": "Codeforces",
       "contestId": "2254",
@@ -220101,6 +220222,19 @@
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2283/G"
+    },
+    {
+      "id": "cf-2299-L-Packing Hats",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Packing Hats",
+      "index": "L",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/L"
     },
     {
       "id": "cf-2262-E-Paired Bracket Sequences",
@@ -220415,6 +220549,19 @@
       "url": "https://codeforces.com/problemset/problem/2289/D"
     },
     {
+      "id": "cf-2299-C-Railway Modernization",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Railway Modernization",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "dp",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/C"
+    },
+    {
       "id": "cf-2272-G-Ranges",
       "platform": "Codeforces",
       "contestId": "2272",
@@ -220439,6 +220586,20 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2262/F"
+    },
+    {
+      "id": "cf-2299-J-Ranking LLMs",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "Ranking LLMs",
+      "index": "J",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/J"
     },
     {
       "id": "cf-2288-C-Reimu Hakurei and the Youkai",
@@ -220997,6 +221158,19 @@
         "number theory"
       ],
       "url": "https://codeforces.com/problemset/problem/2253/A"
+    },
+    {
+      "id": "cf-2299-I-The Hole Story",
+      "platform": "Codeforces",
+      "contestId": "2299",
+      "name": "The Hole Story",
+      "index": "I",
+      "rating": null,
+      "tags": [
+        "geometry",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/I"
     },
     {
       "id": "cf-2289-E-The Problem from Silach",
@@ -284163,7 +284337,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21753,
-    "Codeforces": 278,
+    "Codeforces": 292,
     "LeetCode": 4151
   }
 }

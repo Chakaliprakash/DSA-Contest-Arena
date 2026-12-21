@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-20T07:54:39.428Z",
+  "lastSynced": "2026-12-21T08:43:52.180Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -147,7 +147,7 @@
       "platform": "Codeforces",
       "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "startTimeSeconds": 1797757500,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 18000,
       "division": "",
       "url": "https://codeforces.com/contest/2299"
