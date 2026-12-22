@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-21T08:43:52.180Z",
+  "lastSynced": "2026-12-22T08:43:44.665Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -29793,6 +29793,16 @@
       "url": "https://www.codechef.com/problems/CATCHSM"
     },
     {
+      "id": "cc-DISRUN",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Catch the Bus",
+      "index": "DISRUN",
+      "rating": 1500,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DISRUN"
+    },
+    {
       "id": "cc-APOC2_07",
       "platform": "CodeChef",
       "contestId": null,
@@ -34943,16 +34953,6 @@
       "url": "https://www.codechef.com/problems/CHEFGR"
     },
     {
-      "id": "cc-GROUPS",
-      "platform": "CodeChef",
-      "contestId": "cc-MARCH21",
-      "name": "Chef and Groups",
-      "index": "GROUPS",
-      "rating": 1176,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/GROUPS"
-    },
-    {
       "id": "cc-GROFR",
       "platform": "CodeChef",
       "contestId": "cc-DSAMONDAY016",
@@ -34961,6 +34961,16 @@
       "rating": 1176,
       "tags": [],
       "url": "https://www.codechef.com/problems/GROFR"
+    },
+    {
+      "id": "cc-GROUPS",
+      "platform": "CodeChef",
+      "contestId": "cc-MARCH21",
+      "name": "Chef and Groups",
+      "index": "GROUPS",
+      "rating": 1176,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GROUPS"
     },
     {
       "id": "cc-TRICONT",
@@ -63001,6 +63011,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/ALET02"
+    },
+    {
+      "id": "cc-CSTWLK",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Distinct Edge Walk",
+      "index": "CSTWLK",
+      "rating": 1750,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CSTWLK"
     },
     {
       "id": "cc-DISTELE",
@@ -118633,6 +118653,16 @@
       "url": "https://www.codechef.com/problems/GOC_JGI2"
     },
     {
+      "id": "cc-MIDMATCH",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Max Median",
+      "index": "MIDMATCH",
+      "rating": 1647,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MIDMATCH"
+    },
+    {
       "id": "cc-MAXMEX",
       "platform": "CodeChef",
       "contestId": "cc-COOK119",
@@ -127771,6 +127801,16 @@
       "rating": 1234,
       "tags": [],
       "url": "https://www.codechef.com/problems/MODEFREQ"
+    },
+    {
+      "id": "cc-MDFRQ",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Mode of Frequencies",
+      "index": "MDFRQ",
+      "rating": 1234,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MDFRQ"
     },
     {
       "id": "cc-MODE",
@@ -182583,6 +182623,16 @@
       "url": "https://www.codechef.com/problems/ASNPLN"
     },
     {
+      "id": "cc-STRKCNT",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Streak Count",
+      "index": "STRKCNT",
+      "rating": 1009,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/STRKCNT"
+    },
+    {
       "id": "cc-STKSTR",
       "platform": "CodeChef",
       "contestId": "cc-START172",
@@ -209941,6 +209991,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/PES23"
+    },
+    {
+      "id": "cc-VOWUN",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Vowel Partition",
+      "index": "VOWUN",
+      "rating": 1694,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/VOWUN"
     },
     {
       "id": "cc-CDEC2204",
@@ -284336,7 +284396,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21753,
+    "CodeChef": 21759,
     "Codeforces": 292,
     "LeetCode": 4151
   }
