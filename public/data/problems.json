@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-22T08:43:44.665Z",
+  "lastSynced": "2026-12-23T08:39:48.513Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217741,6 +217741,20 @@
       "url": "https://codeforces.com/problemset/problem/2255/B"
     },
     {
+      "id": "cf-2302-E-Acyclic to Acyclic",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Acyclic to Acyclic",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "graphs",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/E"
+    },
+    {
       "id": "cf-2297-D1-Add and Protect (easy version)",
       "platform": "Codeforces",
       "contestId": "2297",
@@ -218007,6 +218021,7 @@
       "index": "B",
       "rating": null,
       "tags": [
+        "constructive algorithms",
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2299/B"
@@ -219958,6 +219973,19 @@
       "url": "https://codeforces.com/problemset/problem/2283/F"
     },
     {
+      "id": "cf-2304-C-Minimum Difference",
+      "platform": "Codeforces",
+      "contestId": "2304",
+      "name": "Minimum Difference",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2304/C"
+    },
+    {
       "id": "cf-2282-H-Minimum Initial String",
       "platform": "Codeforces",
       "contestId": "2282",
@@ -220056,6 +220084,34 @@
         "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2295/F"
+    },
+    {
+      "id": "cf-2303-D1-Monkey on Trees (Easy Version)",
+      "platform": "Codeforces",
+      "contestId": "2303",
+      "name": "Monkey on Trees (Easy Version)",
+      "index": "D1",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2303/D1"
+    },
+    {
+      "id": "cf-2302-B-Monkey on Trees (Hard Version)",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Monkey on Trees (Hard Version)",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "dp",
+        "flows",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/B"
     },
     {
       "id": "cf-2260-B-Monocarp and Projects",
@@ -220268,6 +220324,32 @@
         "trees"
       ],
       "url": "https://codeforces.com/problemset/problem/2261/H"
+    },
+    {
+      "id": "cf-2303-C-One-Step Shuffle",
+      "platform": "Codeforces",
+      "contestId": "2303",
+      "name": "One-Step Shuffle",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2303/C"
+    },
+    {
+      "id": "cf-2302-A-Ooowl",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Ooowl",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/A"
     },
     {
       "id": "cf-2283-G-Order Statistics on the Graph",
@@ -220701,6 +220783,20 @@
       "url": "https://codeforces.com/problemset/problem/2276/B"
     },
     {
+      "id": "cf-2302-C-Respected Bosses",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Respected Bosses",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/C"
+    },
+    {
       "id": "cf-2279-A-Reverse and Double",
       "platform": "Codeforces",
       "contestId": "2279",
@@ -220729,6 +220825,20 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2285/D"
+    },
+    {
+      "id": "cf-2302-G-Reversing Tree Edges",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Reversing Tree Edges",
+      "index": "G",
+      "rating": null,
+      "tags": [
+        "dp",
+        "sortings",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/G"
     },
     {
       "id": "cf-2283-B-Rhythmic String",
@@ -220853,6 +220963,66 @@
         "meet-in-the-middle"
       ],
       "url": "https://codeforces.com/problemset/problem/2279/E"
+    },
+    {
+      "id": "cf-2302-H-Scales Game",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Scales Game",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "games",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/H"
+    },
+    {
+      "id": "cf-2302-D2-Second Derivative (Arbitrary A",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Second Derivative (Arbitrary Array)",
+      "index": "D2",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "dp",
+        "geometry",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/D2"
+    },
+    {
+      "id": "cf-2304-G1-Second Derivative (Permutation",
+      "platform": "Codeforces",
+      "contestId": "2304",
+      "name": "Second Derivative (Permutation, Small Constraints)",
+      "index": "G1",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2304/G1"
+    },
+    {
+      "id": "cf-2302-D1-Second Derivative (Permutation",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Second Derivative (Permutation)",
+      "index": "D1",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/D1"
     },
     {
       "id": "cf-2280-B-Secret String Patterns",
@@ -221233,6 +221403,20 @@
       "url": "https://codeforces.com/problemset/problem/2299/I"
     },
     {
+      "id": "cf-2303-A-The Last Piece",
+      "platform": "Codeforces",
+      "contestId": "2303",
+      "name": "The Last Piece",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "math",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2303/A"
+    },
+    {
       "id": "cf-2289-E-The Problem from Silach",
       "platform": "Codeforces",
       "contestId": "2289",
@@ -221336,6 +221520,19 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2266/B"
+    },
+    {
+      "id": "cf-2304-A-Tired Knights",
+      "platform": "Codeforces",
+      "contestId": "2304",
+      "name": "Tired Knights",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2304/A"
     },
     {
       "id": "cf-2277-F-Token Re-Moving",
@@ -221452,6 +221649,33 @@
         "games"
       ],
       "url": "https://codeforces.com/problemset/problem/2292/D"
+    },
+    {
+      "id": "cf-2302-F1-Unique Bid Auction (Easy Versi",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Unique Bid Auction (Easy Version)",
+      "index": "F1",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "graph matchings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/F1"
+    },
+    {
+      "id": "cf-2302-F2-Unique Bid Auction (Hard Versi",
+      "platform": "Codeforces",
+      "contestId": "2302",
+      "name": "Unique Bid Auction (Hard Version)",
+      "index": "F2",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/F2"
     },
     {
       "id": "cf-2275-C-Unrequited Love",
@@ -255471,6 +255695,17 @@
       "url": "https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/"
     },
     {
+      "id": "lc-maximum-score-with-switching-and-decay-penalties-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Maximum Score With Switching and Decay Penalties II",
+      "index": "4152",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-ii/"
+    },
+    {
       "id": "lc-maximum-score-words-formed-by-letters",
       "platform": "LeetCode",
       "contestId": null,
@@ -284397,7 +284632,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21759,
-    "Codeforces": 292,
-    "LeetCode": 4151
+    "Codeforces": 308,
+    "LeetCode": 4152
   }
 }
