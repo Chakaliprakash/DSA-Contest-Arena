@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-23T08:39:48.513Z",
+  "lastSynced": "2026-12-24T08:40:55.655Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -95,9 +95,9 @@
     {
       "id": "cc-START270",
       "platform": "CodeChef",
-      "name": "Starters 270",
+      "name": "Starters 270(Rated till 5 Star)",
       "startTimeSeconds": 1798036200,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START270"

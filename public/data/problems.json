@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-23T08:39:48.513Z",
+  "lastSynced": "2026-12-24T08:40:55.655Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -25063,6 +25063,16 @@
       "url": "https://www.codechef.com/problems/TRGR"
     },
     {
+      "id": "cc-BROKENKEYS",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Broken Keys",
+      "index": "BROKENKEYS",
+      "rating": 1280,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BROKENKEYS"
+    },
+    {
       "id": "cc-BRKNLIFE",
       "platform": "CodeChef",
       "contestId": "cc-START33",
@@ -29211,6 +29221,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/OMMI03"
+    },
+    {
+      "id": "cc-CARDREINS",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Card Reinsertion",
+      "index": "CARDREINS",
+      "rating": 1762,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CARDREINS"
     },
     {
       "id": "cc-REMOVECARDS",
@@ -34953,16 +34973,6 @@
       "url": "https://www.codechef.com/problems/CHEFGR"
     },
     {
-      "id": "cc-GROFR",
-      "platform": "CodeChef",
-      "contestId": "cc-DSAMONDAY016",
-      "name": "Chef and Groups",
-      "index": "GROFR",
-      "rating": 1176,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/GROFR"
-    },
-    {
       "id": "cc-GROUPS",
       "platform": "CodeChef",
       "contestId": "cc-MARCH21",
@@ -34971,6 +34981,16 @@
       "rating": 1176,
       "tags": [],
       "url": "https://www.codechef.com/problems/GROUPS"
+    },
+    {
+      "id": "cc-GROFR",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY016",
+      "name": "Chef and Groups",
+      "index": "GROFR",
+      "rating": 1176,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GROFR"
     },
     {
       "id": "cc-TRICONT",
@@ -70201,6 +70221,16 @@
       "rating": 1226,
       "tags": [],
       "url": "https://www.codechef.com/problems/DICEERMAX"
+    },
+    {
+      "id": "cc-ERASEBLOCKS",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Erase Blocks",
+      "index": "ERASEBLOCKS",
+      "rating": 1563,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/ERASEBLOCKS"
     },
     {
       "id": "cc-COADIES3",
@@ -106881,6 +106911,16 @@
       "rating": 2741,
       "tags": [],
       "url": "https://www.codechef.com/problems/LAMQUGAM"
+    },
+    {
+      "id": "cc-LAMPBUTTONS",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Lamp Buttons",
+      "index": "LAMPBUTTONS",
+      "rating": 1890,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LAMPBUTTONS"
     },
     {
       "id": "cc-LANDACQ",
@@ -144613,6 +144653,16 @@
       "url": "https://www.codechef.com/problems/PERMGCD"
     },
     {
+      "id": "cc-PERMGRID",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Permutation Grid",
+      "index": "PERMGRID",
+      "rating": 2277,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PERMGRID"
+    },
+    {
       "id": "cc-PERMJUMB",
       "platform": "CodeChef",
       "contestId": "cc-START259",
@@ -173283,6 +173333,16 @@
       "url": "https://www.codechef.com/problems/SHTARR"
     },
     {
+      "id": "cc-SHOOTSTREAK",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Shooting Streak",
+      "index": "SHOOTSTREAK",
+      "rating": 651,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SHOOTSTREAK"
+    },
+    {
       "id": "cc-PREE03",
       "platform": "CodeChef",
       "contestId": null,
@@ -186001,6 +186061,16 @@
       "rating": 2880,
       "tags": [],
       "url": "https://www.codechef.com/problems/SUMDIS"
+    },
+    {
+      "id": "cc-SUMOFDIST",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Sum of Distances",
+      "index": "SUMOFDIST",
+      "rating": 1035,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SUMOFDIST"
     },
     {
       "id": "cc-CNTEMPTY",
@@ -205863,6 +205933,16 @@
       "url": "https://www.codechef.com/problems/TWOCOUNTERS"
     },
     {
+      "id": "cc-TWOCOUPONS",
+      "platform": "CodeChef",
+      "contestId": "cc-START270",
+      "name": "Two Coupons",
+      "index": "TWOCOUPONS",
+      "rating": 153,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TWOCOUPONS"
+    },
+    {
       "id": "cc-TWODIFFPALIN",
       "platform": "CodeChef",
       "contestId": "cc-START57",
@@ -220109,6 +220189,7 @@
       "tags": [
         "dp",
         "flows",
+        "graphs",
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2302/B"
@@ -284631,7 +284712,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21759,
+    "CodeChef": 21767,
     "Codeforces": 308,
     "LeetCode": 4152
   }
