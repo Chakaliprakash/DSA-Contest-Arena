@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-24T08:40:55.655Z",
+  "lastSynced": "2026-12-25T08:52:46.906Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -219633,6 +219633,36 @@
       "url": "https://codeforces.com/problemset/problem/2273/A"
     },
     {
+      "id": "cf-2305-G1-Leaf Fall and a Bird (Easy Ver",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Leaf Fall and a Bird (Easy Version)",
+      "index": "G1",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/G1"
+    },
+    {
+      "id": "cf-2305-G2-Leaf Fall and a Bird (Hard Ver",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Leaf Fall and a Bird (Hard Version)",
+      "index": "G2",
+      "rating": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/G2"
+    },
+    {
       "id": "cf-2297-F-Left Right, Right Left...",
       "platform": "Codeforces",
       "contestId": "2297",
@@ -220334,6 +220364,21 @@
       "url": "https://codeforces.com/problemset/problem/2248/G"
     },
     {
+      "id": "cf-2305-E-No Trace",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "No Trace",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/E"
+    },
+    {
       "id": "cf-2277-D1-Number Operating (Easy Version",
       "platform": "Codeforces",
       "contestId": "2277",
@@ -220772,6 +220817,19 @@
       "url": "https://codeforces.com/problemset/problem/2289/D"
     },
     {
+      "id": "cf-2305-A-Quiet-Hour Alarm",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Quiet-Hour Alarm",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/A"
+    },
+    {
       "id": "cf-2299-C-Railway Modernization",
       "platform": "Codeforces",
       "contestId": "2299",
@@ -221133,6 +221191,20 @@
       "url": "https://codeforces.com/problemset/problem/2282/E"
     },
     {
+      "id": "cf-2305-D-Separate Lily Pads",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Separate Lily Pads",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/D"
+    },
+    {
       "id": "cf-2277-B-Sequence Decreasing",
       "platform": "Codeforces",
       "contestId": "2277",
@@ -221274,6 +221346,21 @@
         "trees"
       ],
       "url": "https://codeforces.com/problemset/problem/2257/C"
+    },
+    {
+      "id": "cf-2305-B-Stable Wall",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Stable Wall",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/B"
     },
     {
       "id": "cf-2278-B-Stakes and Shapes",
@@ -221631,6 +221718,34 @@
       "url": "https://codeforces.com/problemset/problem/2277/F"
     },
     {
+      "id": "cf-2305-H-Tool Rental",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Tool Rental",
+      "index": "H",
+      "rating": null,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/H"
+    },
+    {
+      "id": "cf-2305-F-Tour Guides",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Tour Guides",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/F"
+    },
+    {
       "id": "cf-2262-C-Traveling the World",
       "platform": "Codeforces",
       "contestId": "2262",
@@ -221896,6 +222011,20 @@
         "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2282/C"
+    },
+    {
+      "id": "cf-2305-C-Who Clapped?",
+      "platform": "Codeforces",
+      "contestId": "2305",
+      "name": "Who Clapped?",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/C"
     },
     {
       "id": "cf-2255-F-Who Will Witness the End?",
@@ -284713,7 +284842,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21767,
-    "Codeforces": 308,
+    "Codeforces": 317,
     "LeetCode": 4152
   }
 }

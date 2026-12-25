@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-24T08:40:55.655Z",
+  "lastSynced": "2026-12-25T08:52:46.906Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -31,6 +31,16 @@
       "durationSeconds": 10800,
       "division": "",
       "url": "https://codeforces.com/contest/2306"
+    },
+    {
+      "id": "lc-weekly-contest-535",
+      "platform": "LeetCode",
+      "name": "Weekly Contest 535",
+      "startTimeSeconds": 1798943400,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/weekly-contest-535/"
     },
     {
       "id": "lc-biweekly-contest-199",
@@ -86,8 +96,8 @@
       "id": "2305",
       "platform": "Codeforces",
       "name": "Codeforces Round 1143 (Div. 3)",
-      "startTimeSeconds": 1798122900,
-      "phase": "BEFORE",
+      "startTimeSeconds": 1798123500,
+      "phase": "FINISHED",
       "durationSeconds": 9000,
       "division": "Div. 3",
       "url": "https://codeforces.com/contest/2305"
@@ -1446,7 +1456,7 @@
   "sourceCounts": {
     "Codeforces": 54,
     "CodeChef": 56,
-    "LeetCode": 34
+    "LeetCode": 35
   },
   "sourceErrors": []
 }
