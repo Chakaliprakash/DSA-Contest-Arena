@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-25T08:52:46.906Z",
+  "lastSynced": "2026-12-26T08:30:07.695Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217828,8 +217828,13 @@
       "index": "E",
       "rating": null,
       "tags": [
+        "chinese remainder theorem",
         "constructive algorithms",
+        "dsu",
+        "fft",
+        "flows",
         "graphs",
+        "shortest paths",
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2302/E"
@@ -220374,6 +220379,8 @@
         "combinatorics",
         "data structures",
         "greedy",
+        "hashing",
+        "math",
         "sortings"
       ],
       "url": "https://codeforces.com/problemset/problem/2305/E"
@@ -221355,6 +221362,7 @@
       "index": "B",
       "rating": null,
       "tags": [
+        "bitmasks",
         "brute force",
         "greedy",
         "implementation",
@@ -221726,6 +221734,7 @@
       "rating": null,
       "tags": [
         "bitmasks",
+        "combinatorics",
         "dp",
         "greedy"
       ],
@@ -221741,7 +221750,8 @@
       "tags": [
         "data structures",
         "dp",
-        "greedy"
+        "greedy",
+        "two pointers"
       ],
       "url": "https://codeforces.com/problemset/problem/2305/F"
     },
@@ -222020,6 +222030,7 @@
       "index": "C",
       "rating": null,
       "tags": [
+        "constructive algorithms",
         "greedy",
         "implementation",
         "math"
