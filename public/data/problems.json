@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-26T08:30:07.695Z",
+  "lastSynced": "2026-12-27T08:38:38.829Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -218012,6 +218012,20 @@
       "url": "https://codeforces.com/problemset/problem/2252/D"
     },
     {
+      "id": "cf-2300-D-As for Me, I Like Myself Very ",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "As for Me, I Like Myself Very Much",
+      "index": "D",
+      "rating": null,
+      "tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/D"
+    },
+    {
       "id": "cf-2273-D-Aura Battle",
       "platform": "Codeforces",
       "contestId": "2273",
@@ -218172,6 +218186,20 @@
       "url": "https://codeforces.com/problemset/problem/2257/D"
     },
     {
+      "id": "cf-2300-C-Between Neighbors",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "Between Neighbors",
+      "index": "C",
+      "rating": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/C"
+    },
+    {
       "id": "cf-2295-D-Big Jumps",
       "platform": "Codeforces",
       "contestId": "2295",
@@ -218225,6 +218253,20 @@
         "trees"
       ],
       "url": "https://codeforces.com/problemset/problem/2283/D"
+    },
+    {
+      "id": "cf-2300-A-Blue Candies Only",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "Blue Candies Only",
+      "index": "A",
+      "rating": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/A"
     },
     {
       "id": "cf-2292-E-Blush",
@@ -218312,7 +218354,8 @@
       "rating": null,
       "tags": [
         "data structures",
-        "geometry"
+        "geometry",
+        "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2299/M"
     },
@@ -218588,6 +218631,21 @@
         "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2260/E"
+    },
+    {
+      "id": "cf-2300-F-Dead Explosion Permutation",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "Dead Explosion Permutation",
+      "index": "F",
+      "rating": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/F"
     },
     {
       "id": "cf-2268-F-Deglado",
@@ -219059,6 +219117,20 @@
         "strings"
       ],
       "url": "https://codeforces.com/problemset/problem/2292/C"
+    },
+    {
+      "id": "cf-2300-B-Fish Love Bottle",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "Fish Love Bottle",
+      "index": "B",
+      "rating": null,
+      "tags": [
+        "games",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/B"
     },
     {
       "id": "cf-2262-A1-Floor of MEX (Easy Version)",
@@ -220711,6 +220783,20 @@
         "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2262/D"
+    },
+    {
+      "id": "cf-2300-E-Pochita the Rock!",
+      "platform": "Codeforces",
+      "contestId": "2300",
+      "name": "Pochita the Rock!",
+      "index": "E",
+      "rating": null,
+      "tags": [
+        "data structures",
+        "interactive",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/E"
     },
     {
       "id": "cf-2275-D-Precision Alignment",
@@ -255624,6 +255710,17 @@
       "url": "https://leetcode.com/problems/maximum-pulse-value-after-one-subarray-rotation/"
     },
     {
+      "id": "lc-maximum-reachable-level",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Maximum Reachable Level",
+      "index": "4153",
+      "rating": null,
+      "difficulty": "Easy",
+      "tags": [],
+      "url": "https://leetcode.com/problems/maximum-reachable-level/"
+    },
+    {
       "id": "lc-maximum-repeating-substring",
       "platform": "LeetCode",
       "contestId": null,
@@ -267856,6 +267953,28 @@
       "url": "https://leetcode.com/problems/number-of-subarrays-with-and-value-of-k/"
     },
     {
+      "id": "lc-number-of-subarrays-with-bitwise-and-equal-to-gcd-i",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Number of Subarrays With Bitwise AND Equal to GCD I",
+      "index": "4155",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-i/"
+    },
+    {
+      "id": "lc-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Number of Subarrays With Bitwise AND Equal to GCD II",
+      "index": "4156",
+      "rating": null,
+      "difficulty": "Hard",
+      "tags": [],
+      "url": "https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/"
+    },
+    {
       "id": "lc-number-of-subarrays-with-bounded-maximum",
       "platform": "LeetCode",
       "contestId": null,
@@ -270323,6 +270442,17 @@
         "String"
       ],
       "url": "https://leetcode.com/problems/permutation-difference-between-two-strings/"
+    },
+    {
+      "id": "lc-permutation-difference-between-two-strings-ii",
+      "platform": "LeetCode",
+      "contestId": null,
+      "name": "Permutation Difference Between Two Strings II",
+      "index": "4154",
+      "rating": null,
+      "difficulty": "Medium",
+      "tags": [],
+      "url": "https://leetcode.com/problems/permutation-difference-between-two-strings-ii/"
     },
     {
       "id": "lc-permutation-in-string",
@@ -284853,7 +284983,7 @@
   ],
   "sourceCounts": {
     "CodeChef": 21767,
-    "Codeforces": 317,
-    "LeetCode": 4152
+    "Codeforces": 323,
+    "LeetCode": 4156
   }
 }

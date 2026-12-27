@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-26T08:30:07.695Z",
+  "lastSynced": "2026-12-27T08:38:38.829Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
@@ -87,7 +87,7 @@
       "platform": "LeetCode",
       "name": "Weekly Contest 534",
       "startTimeSeconds": 1798338600,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 5400,
       "division": "",
       "url": "https://leetcode.com/contest/weekly-contest-534/"
@@ -96,8 +96,8 @@
       "id": "2300",
       "platform": "Codeforces",
       "name": "Codeforces Round 1144 (Div. 2)",
-      "startTimeSeconds": 1798295700,
-      "phase": "BEFORE",
+      "startTimeSeconds": 1798296300,
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2300"
