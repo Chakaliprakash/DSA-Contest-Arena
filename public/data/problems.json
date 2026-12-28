@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-27T08:38:38.829Z",
+  "lastSynced": "2026-12-28T09:39:32.906Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -217828,10 +217828,8 @@
       "index": "E",
       "rating": null,
       "tags": [
-        "chinese remainder theorem",
         "constructive algorithms",
         "dsu",
-        "fft",
         "flows",
         "graphs",
         "shortest paths",
@@ -218195,6 +218193,7 @@
       "tags": [
         "binary search",
         "data structures",
+        "divide and conquer",
         "implementation"
       ],
       "url": "https://codeforces.com/problemset/problem/2300/C"
@@ -221224,7 +221223,8 @@
         "dp",
         "geometry",
         "math",
-        "sortings"
+        "sortings",
+        "ternary search"
       ],
       "url": "https://codeforces.com/problemset/problem/2302/D2"
     },
@@ -221252,7 +221252,10 @@
       "tags": [
         "binary search",
         "constructive algorithms",
-        "math"
+        "geometry",
+        "math",
+        "sortings",
+        "ternary search"
       ],
       "url": "https://codeforces.com/problemset/problem/2302/D1"
     },
