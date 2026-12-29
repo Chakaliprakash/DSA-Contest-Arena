@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-28T09:39:32.906Z",
+  "lastSynced": "2026-12-29T09:23:30.198Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -18218,7 +18218,7 @@
       "contestId": null,
       "name": "Beautiful Arrays",
       "index": "ICPC16B",
-      "rating": null,
+      "rating": 1620,
       "tags": [],
       "url": "https://www.codechef.com/problems/ICPC16B"
     },
@@ -22178,7 +22178,7 @@
       "contestId": null,
       "name": "Black and Red vertices of Tree",
       "index": "BLREDSET",
-      "rating": null,
+      "rating": 2150,
       "tags": [],
       "url": "https://www.codechef.com/problems/BLREDSET"
     },
@@ -40938,7 +40938,7 @@
       "contestId": null,
       "name": "Chef and XOR Queries",
       "index": "XORQUERY",
-      "rating": null,
+      "rating": 1950,
       "tags": [],
       "url": "https://www.codechef.com/problems/XORQUERY"
     },
@@ -48158,7 +48158,7 @@
       "contestId": null,
       "name": "Codie Bird",
       "index": "CODIE",
-      "rating": null,
+      "rating": 2470,
       "tags": [],
       "url": "https://www.codechef.com/problems/CODIE"
     },
@@ -62518,7 +62518,7 @@
       "contestId": null,
       "name": "Disconnecting Cities",
       "index": "DICITIES",
-      "rating": null,
+      "rating": 2250,
       "tags": [],
       "url": "https://www.codechef.com/problems/DICITIES"
     },
@@ -78453,6 +78453,16 @@
       "url": "https://www.codechef.com/problems/FRT"
     },
     {
+      "id": "cc-FANLA",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "First and Last",
+      "index": "FANLA",
+      "rating": null,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/FANLA"
+    },
+    {
       "id": "cc-CDEASY",
       "platform": "CodeChef",
       "contestId": null,
@@ -79278,7 +79288,7 @@
       "contestId": null,
       "name": "Flipping Coins",
       "index": "FLIPCOIN",
-      "rating": null,
+      "rating": 2250,
       "tags": [],
       "url": "https://www.codechef.com/problems/FLIPCOIN"
     },
@@ -83598,7 +83608,7 @@
       "contestId": null,
       "name": "Game on Tree",
       "index": "TRGAME",
-      "rating": null,
+      "rating": 2510,
       "tags": [],
       "url": "https://www.codechef.com/problems/TRGAME"
     },
@@ -119548,7 +119558,7 @@
       "contestId": null,
       "name": "Maximize Diversity of an Array",
       "index": "MAXDIVER",
-      "rating": null,
+      "rating": 1720,
       "tags": [],
       "url": "https://www.codechef.com/problems/MAXDIVER"
     },
@@ -120981,6 +120991,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/MXPS"
+    },
+    {
+      "id": "cc-MAXPUR",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "Maximum Purchases",
+      "index": "MAXPUR",
+      "rating": 1706,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXPUR"
     },
     {
       "id": "cc-MAX_RECT",
@@ -123378,7 +123398,7 @@
       "contestId": null,
       "name": "Method Resolution Order",
       "index": "MRO",
-      "rating": null,
+      "rating": 1950,
       "tags": [],
       "url": "https://www.codechef.com/problems/MRO"
     },
@@ -127618,7 +127638,7 @@
       "contestId": null,
       "name": "Mixtures",
       "index": "MIXTURES",
-      "rating": null,
+      "rating": 1650,
       "tags": [],
       "url": "https://www.codechef.com/problems/MIXTURES"
     },
@@ -134363,6 +134383,16 @@
       "url": "https://www.codechef.com/problems/DECSUBK"
     },
     {
+      "id": "cc-NODIVPA",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "Non-Divisible Path Sums",
+      "index": "NODIVPA",
+      "rating": 1838,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/NODIVPA"
+    },
+    {
       "id": "cc-DIVCOL",
       "platform": "CodeChef",
       "contestId": "cc-START143",
@@ -138458,7 +138488,7 @@
       "contestId": null,
       "name": "Ordering the Soldiers",
       "index": "ORDERS",
-      "rating": null,
+      "rating": 2050,
       "tags": [],
       "url": "https://www.codechef.com/problems/ORDERS"
     },
@@ -142531,6 +142561,16 @@
       "rating": 3109,
       "tags": [],
       "url": "https://www.codechef.com/problems/CLTREE"
+    },
+    {
+      "id": "cc-PABEMN",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "Paths Between Marked Nodes",
+      "index": "PABEMN",
+      "rating": 1944,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PABEMN"
     },
     {
       "id": "cc-C3005",
@@ -163368,7 +163408,7 @@
       "contestId": null,
       "name": "Rich Rhyme",
       "index": "KAN13C",
-      "rating": null,
+      "rating": 1450,
       "tags": [],
       "url": "https://www.codechef.com/problems/KAN13C"
     },
@@ -169048,7 +169088,7 @@
       "contestId": null,
       "name": "Science Fair",
       "index": "SCIENCEF",
-      "rating": null,
+      "rating": 2450,
       "tags": [],
       "url": "https://www.codechef.com/problems/SCIENCEF"
     },
@@ -171718,7 +171758,7 @@
       "contestId": "cc-DSAMONDAY016",
       "name": "Server Queue",
       "index": "SQUEU",
-      "rating": null,
+      "rating": 1620,
       "tags": [],
       "url": "https://www.codechef.com/problems/SQUEU"
     },
@@ -174373,6 +174413,16 @@
       "url": "https://www.codechef.com/problems/CRNM1207"
     },
     {
+      "id": "cc-SILMED",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "Silver Medal",
+      "index": "SILMED",
+      "rating": 305,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SILMED"
+    },
+    {
       "id": "cc-SIMARRAY",
       "platform": "CodeChef",
       "contestId": "cc-LTIME96",
@@ -175901,6 +175951,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/STRJHT"
+    },
+    {
+      "id": "cc-SMSTR",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY035",
+      "name": "Smallest String",
+      "index": "SMSTR",
+      "rating": 1192,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SMSTR"
     },
     {
       "id": "cc-SMALLSQ",
@@ -181818,7 +181878,7 @@
       "contestId": null,
       "name": "Stepping Up",
       "index": "STEPUP",
-      "rating": null,
+      "rating": 1650,
       "tags": [],
       "url": "https://www.codechef.com/problems/STEPUP"
     },
@@ -205718,7 +205778,7 @@
       "contestId": null,
       "name": "Twin Robots",
       "index": "TWINRO",
-      "rating": null,
+      "rating": 1850,
       "tags": [],
       "url": "https://www.codechef.com/problems/TWINRO"
     },
@@ -209048,7 +209108,7 @@
       "contestId": null,
       "name": "Vertex Cover",
       "index": "VRTXCOVR",
-      "rating": null,
+      "rating": 2150,
       "tags": [],
       "url": "https://www.codechef.com/problems/VRTXCOVR"
     },
@@ -218044,7 +218104,7 @@
       "contestId": "2290",
       "name": "Avalanche",
       "index": "E",
-      "rating": null,
+      "rating": 1300,
       "tags": [
         "dp",
         "games",
@@ -218102,7 +218162,7 @@
       "contestId": "2282",
       "name": "Beacons",
       "index": "F",
-      "rating": null,
+      "rating": 2000,
       "tags": [
         "*special",
         "dp",
@@ -218273,7 +218333,7 @@
       "contestId": "2292",
       "name": "Blush",
       "index": "E",
-      "rating": null,
+      "rating": 1600,
       "tags": [
         "binary search",
         "bitmasks",
@@ -218288,7 +218348,7 @@
       "contestId": "2290",
       "name": "Books on a Shelf",
       "index": "C",
-      "rating": null,
+      "rating": 900,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -218447,7 +218507,7 @@
       "contestId": "2287",
       "name": "Cirno and the Math Problem",
       "index": "C",
-      "rating": null,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "brute force",
@@ -218693,7 +218753,7 @@
       "contestId": "2282",
       "name": "Devices on a Circle",
       "index": "I",
-      "rating": null,
+      "rating": 2700,
       "tags": [
         "*special"
       ],
@@ -218795,7 +218855,7 @@
       "contestId": "2293",
       "name": "Divisibility and XOR",
       "index": "B",
-      "rating": null,
+      "rating": 1000,
       "tags": [
         "bitmasks",
         "constructive algorithms",
@@ -218836,7 +218896,7 @@
       "contestId": "2294",
       "name": "Domino String",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "greedy"
       ],
@@ -218861,7 +218921,7 @@
       "contestId": "2294",
       "name": "Double Split Experiment",
       "index": "C",
-      "rating": null,
+      "rating": 1200,
       "tags": [
         "brute force",
         "data structures",
@@ -218891,7 +218951,7 @@
       "contestId": "2294",
       "name": "Drama",
       "index": "D",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "bitmasks",
         "brute force",
@@ -218994,7 +219054,7 @@
       "contestId": "2282",
       "name": "Exam Preparation",
       "index": "G",
-      "rating": null,
+      "rating": 2300,
       "tags": [
         "*special",
         "greedy",
@@ -219008,7 +219068,7 @@
       "contestId": "2282",
       "name": "Exchange Log",
       "index": "D",
-      "rating": null,
+      "rating": 1800,
       "tags": [
         "*special",
         "constructive algorithms"
@@ -219037,7 +219097,7 @@
       "contestId": "2290",
       "name": "Extra Road",
       "index": "H",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "binary search",
         "dfs and similar",
@@ -219109,7 +219169,7 @@
       "contestId": "2292",
       "name": "Finding Shapes in the Clouds",
       "index": "C",
-      "rating": null,
+      "rating": 1000,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -219318,7 +219378,7 @@
       "contestId": "2292",
       "name": "Grapefruit Juice",
       "index": "B",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "greedy",
         "sortings"
@@ -219383,7 +219443,7 @@
       "contestId": "2294",
       "name": "Homecoming",
       "index": "F",
-      "rating": null,
+      "rating": 2600,
       "tags": [
         "dfs and similar",
         "dp",
@@ -219657,7 +219717,7 @@
       "contestId": "2294",
       "name": "Koshary II",
       "index": "B",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "constructive algorithms",
         "math"
@@ -219670,7 +219730,7 @@
       "contestId": "2290",
       "name": "Lakeside Trail (Easy Version)",
       "index": "G1",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "binary search",
         "brute force",
@@ -219684,7 +219744,7 @@
       "contestId": "2290",
       "name": "Lakeside Trail (Hard Version)",
       "index": "G2",
-      "rating": null,
+      "rating": 1900,
       "tags": [
         "binary search",
         "dp",
@@ -219757,7 +219817,7 @@
       "contestId": "2290",
       "name": "Letters Down",
       "index": "D",
-      "rating": null,
+      "rating": 1100,
       "tags": [
         "data structures",
         "dsu",
@@ -219836,7 +219896,7 @@
       "contestId": "2294",
       "name": "Magnetic",
       "index": "E",
-      "rating": null,
+      "rating": 2200,
       "tags": [
         "constructive algorithms",
         "dfs and similar",
@@ -219879,7 +219939,7 @@
       "contestId": "2287",
       "name": "Marisa Kirisame and the Game (Easy Version)",
       "index": "E1",
-      "rating": null,
+      "rating": 3400,
       "tags": [
         "dp",
         "games"
@@ -219892,7 +219952,7 @@
       "contestId": "2287",
       "name": "Marisa Kirisame and the Game (Hard Version)",
       "index": "E2",
-      "rating": null,
+      "rating": 3500,
       "tags": [
         "dp",
         "games"
@@ -220177,7 +220237,7 @@
       "contestId": "2282",
       "name": "Minimum Initial String",
       "index": "H",
-      "rating": null,
+      "rating": 2800,
       "tags": [
         "*special"
       ],
@@ -220189,7 +220249,7 @@
       "contestId": "2293",
       "name": "Minus 1 and Minus 2",
       "index": "F",
-      "rating": null,
+      "rating": 2900,
       "tags": [
         "data structures"
       ],
@@ -220214,7 +220274,7 @@
       "contestId": "2292",
       "name": "Missed Call",
       "index": "H",
-      "rating": null,
+      "rating": 2200,
       "tags": [
         "dp",
         "graphs",
@@ -220376,7 +220436,7 @@
       "contestId": "2282",
       "name": "Nearest Exit",
       "index": "A",
-      "rating": null,
+      "rating": 1100,
       "tags": [
         "*special",
         "implementation"
@@ -220629,7 +220689,7 @@
       "contestId": "2287",
       "name": "Patchouli Knowledge and the String",
       "index": "D",
-      "rating": null,
+      "rating": 2700,
       "tags": [
         "binary search",
         "brute force",
@@ -220704,7 +220764,7 @@
       "contestId": "2292",
       "name": "Picnic for Two",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "implementation",
         "math"
@@ -220717,7 +220777,7 @@
       "contestId": "2292",
       "name": "Pink-Black",
       "index": "F",
-      "rating": null,
+      "rating": 1900,
       "tags": [
         "constructive algorithms",
         "dfs and similar",
@@ -220845,7 +220905,7 @@
       "contestId": "2289",
       "name": "Problem from Chebarkul",
       "index": "B",
-      "rating": null,
+      "rating": 900,
       "tags": [
         "data structures",
         "implementation"
@@ -220858,7 +220918,7 @@
       "contestId": "2289",
       "name": "Problem from Dolgoderevenskoye",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "math",
         "number theory"
@@ -220871,7 +220931,7 @@
       "contestId": "2289",
       "name": "Problem from Malinovka",
       "index": "F",
-      "rating": null,
+      "rating": 2400,
       "tags": [
         "brute force",
         "implementation",
@@ -220886,7 +220946,7 @@
       "contestId": "2289",
       "name": "Problem from Ust-Katav",
       "index": "C",
-      "rating": null,
+      "rating": 1200,
       "tags": [
         "binary search",
         "data structures"
@@ -220899,7 +220959,7 @@
       "contestId": "2289",
       "name": "Problem from Yuzhnouralsk",
       "index": "D",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "data structures",
         "greedy",
@@ -220980,7 +221040,7 @@
       "contestId": "2288",
       "name": "Reimu Hakurei and the Youkai",
       "index": "C",
-      "rating": null,
+      "rating": 1200,
       "tags": [
         "greedy",
         "sortings"
@@ -221159,7 +221219,7 @@
       "contestId": "2287",
       "name": "Satori Komeiji and the Metro",
       "index": "B",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "binary search",
         "greedy",
@@ -221277,7 +221337,7 @@
       "contestId": "2282",
       "name": "Semester",
       "index": "E",
-      "rating": null,
+      "rating": 2100,
       "tags": [
         "*special",
         "binary search",
@@ -221319,7 +221379,7 @@
       "contestId": "2282",
       "name": "Shifting Points",
       "index": "J",
-      "rating": null,
+      "rating": 3200,
       "tags": [
         "*special"
       ],
@@ -221389,7 +221449,7 @@
       "contestId": "2292",
       "name": "Soft Memories",
       "index": "G",
-      "rating": null,
+      "rating": 1900,
       "tags": [
         "greedy",
         "sortings"
@@ -221478,7 +221538,7 @@
       "contestId": "2293",
       "name": "Sticky Key",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "implementation",
         "strings"
@@ -221491,7 +221551,7 @@
       "contestId": "2290",
       "name": "Stubborn Pen",
       "index": "B",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "implementation",
         "strings"
@@ -221517,7 +221577,7 @@
       "contestId": "2282",
       "name": "Subscription Extensions",
       "index": "B",
-      "rating": null,
+      "rating": 1300,
       "tags": [
         "*special",
         "implementation"
@@ -221530,7 +221590,7 @@
       "contestId": "2293",
       "name": "Subsegment Inversion",
       "index": "E",
-      "rating": null,
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "divide and conquer",
@@ -221560,7 +221620,7 @@
       "contestId": "2293",
       "name": "Suitable Pairs",
       "index": "C",
-      "rating": null,
+      "rating": 1200,
       "tags": [
         "binary search",
         "data structures",
@@ -221687,7 +221747,7 @@
       "contestId": "2289",
       "name": "The Problem from Silach",
       "index": "E",
-      "rating": null,
+      "rating": 2000,
       "tags": [
         "brute force",
         "data structures",
@@ -221765,7 +221825,7 @@
       "contestId": "2290",
       "name": "Three Piles",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "implementation",
         "math"
@@ -221938,7 +221998,7 @@
       "contestId": "2292",
       "name": "Unexpected Precipitation",
       "index": "D",
-      "rating": null,
+      "rating": 1200,
       "tags": [
         "dp",
         "games"
@@ -221991,7 +222051,7 @@
       "contestId": "2290",
       "name": "Value Counters",
       "index": "F",
-      "rating": null,
+      "rating": 1600,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -222005,7 +222065,7 @@
       "contestId": "2293",
       "name": "Weight of All Permutations",
       "index": "D",
-      "rating": null,
+      "rating": 1600,
       "tags": [
         "combinatorics",
         "math"
@@ -222103,7 +222163,7 @@
       "contestId": "2282",
       "name": "White Regions",
       "index": "C",
-      "rating": null,
+      "rating": 1700,
       "tags": [
         "*special",
         "greedy",
@@ -222223,7 +222283,7 @@
       "contestId": "2288",
       "name": "Youmu Konpaku and the Duel",
       "index": "A",
-      "rating": null,
+      "rating": 800,
       "tags": [
         "brute force",
         "math"
@@ -222236,7 +222296,7 @@
       "contestId": "2287",
       "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
       "index": "A1",
-      "rating": null,
+      "rating": 1000,
       "tags": [
         "dp",
         "greedy"
@@ -222249,7 +222309,7 @@
       "contestId": "2287",
       "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
       "index": "A2",
-      "rating": null,
+      "rating": 1600,
       "tags": [
         "constructive algorithms",
         "interactive"
@@ -284985,7 +285045,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21767,
+    "CodeChef": 21773,
     "Codeforces": 323,
     "LeetCode": 4156
   }
