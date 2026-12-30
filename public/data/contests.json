@@ -1,11 +1,21 @@
 {
-  "lastSynced": "2026-12-29T09:23:30.198Z",
+  "lastSynced": "2026-12-30T09:13:21.665Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
     {
+      "id": "2308",
+      "platform": "Codeforces",
+      "name": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "startTimeSeconds": 1799764500,
+      "phase": "BEFORE",
+      "durationSeconds": 7200,
+      "division": "Div. 2",
+      "url": "https://codeforces.com/contest/2308"
+    },
+    {
       "id": "2307",
       "platform": "Codeforces",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1145 (Div. 2)",
       "startTimeSeconds": 1799332500,
       "phase": "BEFORE",
       "durationSeconds": 7200,
@@ -55,7 +65,7 @@
     {
       "id": "cc-START271",
       "platform": "CodeChef",
-      "name": "Starters 271",
+      "name": "Starters 271(Rated till 6 Star)",
       "startTimeSeconds": 1798641000,
       "phase": "BEFORE",
       "durationSeconds": 7200,
@@ -67,7 +77,7 @@
       "platform": "Codeforces",
       "name": "Good Bye 2026",
       "startTimeSeconds": 1798554900,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 10800,
       "division": "",
       "url": "https://codeforces.com/contest/2301"
@@ -1464,7 +1474,7 @@
     }
   ],
   "sourceCounts": {
-    "Codeforces": 54,
+    "Codeforces": 55,
     "CodeChef": 57,
     "LeetCode": 35
   },
