@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import {
   ArrowUpRight,
   Bookmark,
@@ -12,6 +12,147 @@ import {
 } from 'lucide-react';
 import PlatformIcon from './PlatformIcon';
 import DsaProgressWheel from './DsaProgressWheel';
+import { ORBIT_LOGOS } from './LogoOrbitLanding';
+
+function ArenaHeroOrbit() {
+  const wrapRef = useRef(null);
+  const nodeRefs = useRef([]);
+  const angleRef = useRef({ outer: -Math.PI / 2, inner: -Math.PI / 2 });
+  const pointerRef = useRef({ x: 0, y: 0, tx: 0, ty: 0 });
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+    let rafId = 0;
+    let last = performance.now();
+    let inView = true;
+
+    const place = (dt) => {
+      const el = wrapRef.current;
+      if (!el) return;
+      const w = el.offsetWidth || 960;
+      const h = el.offsetHeight || 340;
+
+      pointerRef.current.x += (pointerRef.current.tx - pointerRef.current.x) * 0.08;
+      pointerRef.current.y += (pointerRef.current.ty - pointerRef.current.y) * 0.08;
+
+      if (!prefersReduced) {
+        angleRef.current.outer += dt * 0.00022;
+        angleRef.current.inner -= dt * 0.00028;
+      }
+
+      const rxOuter = Math.min(w * 0.45, 470);
+      const ryOuter = Math.min(h * 0.43, 145);
+      const rxInner = rxOuter * 0.64;
+      const ryInner = ryOuter * 0.64;
+
+      const outerCount = ORBIT_LOGOS.filter((l) => l.ring === 1).length;
+      const innerCount = ORBIT_LOGOS.filter((l) => l.ring === 0).length;
+      let oIdx = 0;
+      let iIdx = 0;
+
+      for (let i = 0; i < ORBIT_LOGOS.length; i++) {
+        const item = ORBIT_LOGOS[i];
+        const node = nodeRefs.current[i];
+        if (!node) continue;
+
+        const isOuter = item.ring === 1;
+        const baseAngle = isOuter
+          ? (oIdx++ / outerCount) * Math.PI * 2
+          : (iIdx++ / innerCount) * Math.PI * 2;
+        const theta = baseAngle + (isOuter ? angleRef.current.outer : angleRef.current.inner);
+
+        const rx = isOuter ? rxOuter : rxInner;
+        const ry = isOuter ? ryOuter : ryInner;
+
+        const x = Math.cos(theta) * rx + pointerRef.current.x * (isOuter ? 20 : 12);
+        const y = Math.sin(theta) * ry + pointerRef.current.y * (isOuter ? 12 : 7);
+        const depth = (Math.sin(theta) + 1) / 2;
+        const scale = (isOuter ? 0.78 : 0.72) + depth * 0.38;
+        const opacity = (isOuter ? 0.16 : 0.2) + depth * 0.34;
+        const zIndex = Math.round(depth * 10);
+
+        node.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+        node.style.opacity = opacity.toFixed(2);
+        node.style.zIndex = String(zIndex);
+      }
+    };
+
+    const tick = (now) => {
+      if (!inView || document.hidden) return;
+      const dt = Math.min(48, now - last);
+      last = now;
+      place(dt);
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const hero = wrapRef.current?.parentElement;
+    const onMove = (e) => {
+      const rect = hero?.getBoundingClientRect();
+      if (!rect) return;
+      pointerRef.current.tx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointerRef.current.ty = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+    };
+    const onLeave = () => {
+      pointerRef.current.tx = 0;
+      pointerRef.current.ty = 0;
+    };
+
+    hero?.addEventListener('mousemove', onMove, { passive: true });
+    hero?.addEventListener('mouseleave', onLeave, { passive: true });
+
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        inView = entry.isIntersecting;
+        cancelAnimationFrame(rafId);
+        if (inView && !document.hidden) {
+          last = performance.now();
+          rafId = requestAnimationFrame(tick);
+        }
+      },
+      { threshold: 0.01 }
+    );
+
+    if (wrapRef.current) io.observe(wrapRef.current);
+    place(0);
+    if (!prefersReduced) rafId = requestAnimationFrame(tick);
+
+    const onVis = () => {
+      cancelAnimationFrame(rafId);
+      if (inView && !document.hidden && !prefersReduced) {
+        last = performance.now();
+        rafId = requestAnimationFrame(tick);
+      }
+    };
+    document.addEventListener('visibilitychange', onVis);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      io.disconnect();
+      hero?.removeEventListener('mousemove', onMove);
+      hero?.removeEventListener('mouseleave', onLeave);
+      document.removeEventListener('visibilitychange', onVis);
+    };
+  }, []);
+
+  return (
+    <div ref={wrapRef} className="arena-hero-orbit" aria-hidden="true">
+      {ORBIT_LOGOS.map((item, i) => (
+        <span
+          key={item.id}
+          ref={(el) => {
+            nodeRefs.current[i] = el;
+          }}
+          className="arena-hero-orbit-node"
+        >
+          {item.svg}
+        </span>
+      ))}
+    </div>
+  );
+}
 
 function formatCountdown(startTimeSeconds) {
   if (!startTimeSeconds) return 'Scheduled';
@@ -123,9 +264,10 @@ export default function OverviewDashboard({
 
   return (
     <div className="overview-page">
-      {/* Sarab-Style Editorial Hero */}
+      {/* Sarab-Style Editorial Hero with Smooth GPU-Accelerated Logo Orbit */}
       <section className="overview-hero">
         <div className="overview-hero-bg" aria-hidden="true" />
+        <ArenaHeroOrbit />
         <div className="overview-hero-content">
           <div className="sarab-rating-pill">
             <Star size={12} fill="currentColor" />

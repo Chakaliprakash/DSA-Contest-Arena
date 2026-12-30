@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bell, Flame, Menu, Moon, RefreshCw, Search, Sun } from 'lucide-react';
+import { Bell, Flame, Menu, Moon, Orbit, RefreshCw, Search, Sun } from 'lucide-react';
 
 export default function Topbar({
   tab,
@@ -24,6 +24,7 @@ export default function Topbar({
   onOpenLogin,
   onSignOut,
   onFocusSearch,
+  onOpenOrbit,
   upcomingCount = 0,
   lastSync,
 }) {
@@ -141,6 +142,16 @@ export default function Topbar({
               {hasNotificationAlert && <i className="notif-dot" aria-hidden="true" />}
             </button>
           )}
+
+          <button
+            type="button"
+            className="topbar-btn"
+            onClick={onOpenOrbit}
+            title="Open Logo Orbit landing page"
+          >
+            <Orbit size={14} />
+            <span>Orbit</span>
+          </button>
 
           <button
             type="button"

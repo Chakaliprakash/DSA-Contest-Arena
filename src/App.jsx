@@ -17,6 +17,7 @@ import {
 
 import OverviewDashboard from './components/OverviewDashboard';
 import ContestWorkspace from './components/ContestWorkspace';
+import LogoOrbitLanding from './components/LogoOrbitLanding';
 
 const preloadProblemsPage = () => import('./components/ProblemsPage');
 const ProblemsPage = lazy(preloadProblemsPage);
@@ -357,11 +358,27 @@ export default function App() {
   const [recentAdded, setRecentAdded] = useState(() => readStorage('arena-recent-added-contests', []));
   const [theme, setTheme] = useState(() => {
     try {
-      return localStorage.getItem('arena-theme') === 'dark' ? 'dark' : 'light';
+      const saved = localStorage.getItem('arena-theme');
+      if (saved === 'light' || saved === 'dark') return saved;
+      return 'dark';
     } catch {
-      return 'light';
+      return 'dark';
     }
   });
+  const [showOrbitLanding, setShowOrbitLanding] = useState(() => {
+    try {
+      return sessionStorage.getItem('arena-orbit-seen') !== '1';
+    } catch {
+      return true;
+    }
+  });
+
+  const dismissOrbitLanding = useCallback(() => {
+    try {
+      sessionStorage.setItem('arena-orbit-seen', '1');
+    } catch {}
+    setShowOrbitLanding(false);
+  }, []);
   const [cmdkOpen, setCmdkOpen] = useState(false);
   const [jumpTopic, setJumpTopic] = useState(null);
   const [installPrompt, setInstallPrompt] = useState(null);
@@ -1144,6 +1161,7 @@ export default function App() {
           onOpenLogin={() => setLoginOpen(true)}
           onSignOut={signOut}
           onFocusSearch={focusGlobalSearch}
+          onOpenOrbit={() => setShowOrbitLanding(true)}
           lastSync={lastSync}
         />
 
@@ -1671,6 +1689,30 @@ export default function App() {
             </button>
           </div>
         </div>
+      )}
+
+      {showOrbitLanding && (
+        <LogoOrbitLanding
+          theme={theme}
+          onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+          onEnter={dismissOrbitLanding}
+          onNavigateTab={(targetTab) => {
+            dismissOrbitLanding();
+            changeTab(targetTab);
+          }}
+          onSelectPlatform={(p) => {
+            dismissOrbitLanding();
+            setPlatform(p);
+            changeTab('Past contests');
+          }}
+          onSelectTopic={(topicName) => {
+            dismissOrbitLanding();
+            changeTab('Problems');
+            setJumpTopic(topicName);
+          }}
+          problemsCount={problems.length}
+          contestsCount={contests.length}
+        />
       )}
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
