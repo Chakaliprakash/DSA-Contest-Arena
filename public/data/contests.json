@@ -1,7 +1,17 @@
 {
-  "lastSynced": "2026-12-30T09:13:21.665Z",
+  "lastSynced": "2026-12-31T09:14:31.299Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "contests": [
+    {
+      "id": "lc-biweekly-contest-200",
+      "platform": "LeetCode",
+      "name": "Biweekly Contest 200",
+      "startTimeSeconds": 1800109800,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/biweekly-contest-200/"
+    },
     {
       "id": "2308",
       "platform": "Codeforces",
@@ -11,6 +21,16 @@
       "durationSeconds": 7200,
       "division": "Div. 2",
       "url": "https://codeforces.com/contest/2308"
+    },
+    {
+      "id": "lc-weekly-contest-536",
+      "platform": "LeetCode",
+      "name": "Weekly Contest 536",
+      "startTimeSeconds": 1799548200,
+      "phase": "BEFORE",
+      "durationSeconds": 5400,
+      "division": "",
+      "url": "https://leetcode.com/contest/weekly-contest-536/"
     },
     {
       "id": "2307",
@@ -67,7 +87,7 @@
       "platform": "CodeChef",
       "name": "Starters 271(Rated till 6 Star)",
       "startTimeSeconds": 1798641000,
-      "phase": "BEFORE",
+      "phase": "FINISHED",
       "durationSeconds": 7200,
       "division": "",
       "url": "https://www.codechef.com/START271"
@@ -297,7 +317,7 @@
       "platform": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "startTimeSeconds": 1796727600,
-      "phase": "SYSTEM_TEST",
+      "phase": "FINISHED",
       "durationSeconds": 1209600,
       "division": "",
       "url": "https://codeforces.com/contest/2291"
@@ -1474,9 +1494,9 @@
     }
   ],
   "sourceCounts": {
+    "LeetCode": 37,
     "Codeforces": 55,
-    "CodeChef": 57,
-    "LeetCode": 35
+    "CodeChef": 57
   },
   "sourceErrors": []
 }

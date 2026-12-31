@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-30T09:13:21.665Z",
+  "lastSynced": "2026-12-31T09:14:31.299Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -4151,6 +4151,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/ABSNUM"
+    },
+    {
+      "id": "cc-ABSTWIN",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Abstain to Win",
+      "index": "ABSTWIN",
+      "rating": 1387,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/ABSTWIN"
     },
     {
       "id": "cc-STP1TN",
@@ -23333,6 +23343,16 @@
       "url": "https://www.codechef.com/problems/ACMKANPB"
     },
     {
+      "id": "cc-BONUSQ",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Bonus Question",
+      "index": "BONUSQ",
+      "rating": 1060,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BONUSQ"
+    },
+    {
       "id": "cc-TIE01",
       "platform": "CodeChef",
       "contestId": null,
@@ -23861,6 +23881,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/CAKP07"
+    },
+    {
+      "id": "cc-BNCROBOT",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Bouncing Robot",
+      "index": "BNCROBOT",
+      "rating": 1854,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BNCROBOT"
     },
     {
       "id": "cc-BOUNCEBOMB",
@@ -52583,6 +52613,16 @@
       "url": "https://www.codechef.com/problems/GE03"
     },
     {
+      "id": "cc-CNTAGAIN",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Count Again",
+      "index": "CNTAGAIN",
+      "rating": 1965,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CNTAGAIN"
+    },
+    {
       "id": "cc-COUNTARR343",
       "platform": "CodeChef",
       "contestId": "cc-START120",
@@ -65463,6 +65503,16 @@
       "url": "https://www.codechef.com/problems/DOUBLERENT"
     },
     {
+      "id": "cc-DBLSCAN",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Double Scan",
+      "index": "DBLSCAN",
+      "rating": 613,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/DBLSCAN"
+    },
+    {
       "id": "cc-DOUBLEFLIP",
       "platform": "CodeChef",
       "contestId": "cc-START185",
@@ -71293,6 +71343,16 @@
       "url": "https://www.codechef.com/problems/EVENODDS"
     },
     {
+      "id": "cc-EVENTOUR",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Even Tour",
+      "index": "EVENTOUR",
+      "rating": 1984,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/EVENTOUR"
+    },
+    {
       "id": "cc-ETUP",
       "platform": "CodeChef",
       "contestId": "cc-START6",
@@ -72751,6 +72811,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/KOL16B"
+    },
+    {
+      "id": "cc-EXTRSUMS",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Extreme Sums",
+      "index": "EXTRSUMS",
+      "rating": 1664,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/EXTRSUMS"
     },
     {
       "id": "cc-EXUNPIZZA",
@@ -79121,6 +79191,16 @@
       "rating": null,
       "tags": [],
       "url": "https://www.codechef.com/problems/BVRINSC1P3"
+    },
+    {
+      "id": "cc-CARDFLIP",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Flip Cards",
+      "index": "CARDFLIP",
+      "rating": 1598,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CARDFLIP"
     },
     {
       "id": "cc-FLC",
@@ -173653,6 +173733,16 @@
       "url": "https://www.codechef.com/problems/GGMM"
     },
     {
+      "id": "cc-SHORTYR",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Short Year",
+      "index": "SHORTYR",
+      "rating": 60,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SHORTYR"
+    },
+    {
       "id": "cc-CSIXIEVR",
       "platform": "CodeChef",
       "contestId": null,
@@ -206413,6 +206503,16 @@
       "url": "https://www.codechef.com/problems/TWOLANE"
     },
     {
+      "id": "cc-TWOTONE",
+      "platform": "CodeChef",
+      "contestId": null,
+      "name": "Two-Tone Tree",
+      "index": "TWOTONE",
+      "rating": 1901,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TWOTONE"
+    },
+    {
       "id": "cc-TWOZERO",
       "platform": "CodeChef",
       "contestId": "cc-OCT221",
@@ -219021,7 +219121,8 @@
       "rating": 2700,
       "tags": [
         "data structures",
-        "dp"
+        "dp",
+        "greedy"
       ],
       "url": "https://codeforces.com/problemset/problem/2301/H"
     },
@@ -285180,7 +285281,7 @@
     }
   ],
   "sourceCounts": {
-    "CodeChef": 21773,
+    "CodeChef": 21783,
     "Codeforces": 332,
     "LeetCode": 4157
   }
