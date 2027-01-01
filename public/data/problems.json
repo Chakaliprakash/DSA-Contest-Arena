@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-31T09:14:31.299Z",
+  "lastSynced": "2027-01-01T09:38:03.591Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -10218,7 +10218,7 @@
       "contestId": "cc-START269",
       "name": "Anonymous Badges",
       "index": "BADGEMAX",
-      "rating": 1121,
+      "rating": 1140,
       "tags": [],
       "url": "https://www.codechef.com/problems/BADGEMAX"
     },
@@ -13188,7 +13188,7 @@
       "contestId": "cc-START269",
       "name": "Artist Comebacks",
       "index": "COMEBACKS",
-      "rating": 743,
+      "rating": 779,
       "tags": [],
       "url": "https://www.codechef.com/problems/COMEBACKS"
     },
@@ -16538,7 +16538,7 @@
       "contestId": "cc-START269",
       "name": "Ball Elimination",
       "index": "BALLELIM",
-      "rating": 1853,
+      "rating": 1903,
       "tags": [],
       "url": "https://www.codechef.com/problems/BALLELIM"
     },
@@ -23548,7 +23548,7 @@
       "contestId": "cc-START266",
       "name": "Bookshelf",
       "index": "BOOKSHELF",
-      "rating": 2039,
+      "rating": 2096,
       "tags": [],
       "url": "https://www.codechef.com/problems/BOOKSHELF"
     },
@@ -27628,7 +27628,7 @@
       "contestId": null,
       "name": "Cake Queue",
       "index": "CAKEQUEUE",
-      "rating": 1194,
+      "rating": 1220,
       "tags": [],
       "url": "https://www.codechef.com/problems/CAKEQUEUE"
     },
@@ -35003,16 +35003,6 @@
       "url": "https://www.codechef.com/problems/CHEFGR"
     },
     {
-      "id": "cc-GROUPS",
-      "platform": "CodeChef",
-      "contestId": "cc-MARCH21",
-      "name": "Chef and Groups",
-      "index": "GROUPS",
-      "rating": 1176,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/GROUPS"
-    },
-    {
       "id": "cc-GROFR",
       "platform": "CodeChef",
       "contestId": "cc-DSAMONDAY016",
@@ -35021,6 +35011,16 @@
       "rating": 1176,
       "tags": [],
       "url": "https://www.codechef.com/problems/GROFR"
+    },
+    {
+      "id": "cc-GROUPS",
+      "platform": "CodeChef",
+      "contestId": "cc-MARCH21",
+      "name": "Chef and Groups",
+      "index": "GROUPS",
+      "rating": 1176,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GROUPS"
     },
     {
       "id": "cc-TRICONT",
@@ -46118,7 +46118,7 @@
       "contestId": "cc-START269",
       "name": "Circular Commute",
       "index": "CITYORDER",
-      "rating": 1630,
+      "rating": 1678,
       "tags": [],
       "url": "https://www.codechef.com/problems/CITYORDER"
     },
@@ -59108,7 +59108,7 @@
       "contestId": null,
       "name": "Decreasing Max (Easy)",
       "index": "DECMEX",
-      "rating": 2022,
+      "rating": 2135,
       "tags": [],
       "url": "https://www.codechef.com/problems/DECMEX"
     },
@@ -65388,7 +65388,7 @@
       "contestId": "cc-START266",
       "name": "Double and Drop (Easy)",
       "index": "DBLDROP",
-      "rating": 1042,
+      "rating": 1082,
       "tags": [],
       "url": "https://www.codechef.com/problems/DBLDROP"
     },
@@ -65398,7 +65398,7 @@
       "contestId": "cc-START266",
       "name": "Double and Drop (Hard)",
       "index": "DBLDROP2",
-      "rating": 1725,
+      "rating": 1782,
       "tags": [],
       "url": "https://www.codechef.com/problems/DBLDROP2"
     },
@@ -71678,7 +71678,7 @@
       "contestId": "cc-START266",
       "name": "Exactly K Moves",
       "index": "EXACTKMOVES",
-      "rating": 620,
+      "rating": 687,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXACTKMOVES"
     },
@@ -72558,7 +72558,7 @@
       "contestId": null,
       "name": "Explosives",
       "index": "EXPLOSIVES",
-      "rating": 1594,
+      "rating": 1643,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXPLOSIVES"
     },
@@ -74598,7 +74598,7 @@
       "contestId": "cc-START269",
       "name": "Faster!",
       "index": "WHIPLASH",
-      "rating": 1354,
+      "rating": 1379,
       "tags": [],
       "url": "https://www.codechef.com/problems/WHIPLASH"
     },
@@ -76078,7 +76078,7 @@
       "contestId": "cc-START269",
       "name": "Final Wishlist",
       "index": "FIGHTLIST",
-      "rating": 1796,
+      "rating": 1828,
       "tags": [],
       "url": "https://www.codechef.com/problems/FIGHTLIST"
     },
@@ -78848,7 +78848,7 @@
       "contestId": "cc-START269",
       "name": "Five Setters",
       "index": "FIVESETS",
-      "rating": 424,
+      "rating": 497,
       "tags": [],
       "url": "https://www.codechef.com/problems/FIVESETS"
     },
@@ -98048,7 +98048,7 @@
       "contestId": null,
       "name": "Increasing Max",
       "index": "INCMEX",
-      "rating": 1504,
+      "rating": 1545,
       "tags": [],
       "url": "https://www.codechef.com/problems/INCMEX"
     },
@@ -98128,7 +98128,7 @@
       "contestId": "cc-START269",
       "name": "Increasing Windows (Easy)",
       "index": "GOODRUN3",
-      "rating": 2077,
+      "rating": 2097,
       "tags": [],
       "url": "https://www.codechef.com/problems/GOODRUN3"
     },
@@ -98138,7 +98138,7 @@
       "contestId": "cc-START269",
       "name": "Increasing Windows (Hard)",
       "index": "GOODRUNK",
-      "rating": 2063,
+      "rating": 2107,
       "tags": [],
       "url": "https://www.codechef.com/problems/GOODRUNK"
     },
@@ -116828,7 +116828,7 @@
       "contestId": null,
       "name": "Marble Collection",
       "index": "MARBLECOLL",
-      "rating": 1058,
+      "rating": 1084,
       "tags": [],
       "url": "https://www.codechef.com/problems/MARBLECOLL"
     },
@@ -119238,7 +119238,7 @@
       "contestId": null,
       "name": "Maxima Operation",
       "index": "MAXIMAOP",
-      "rating": 1731,
+      "rating": 1809,
       "tags": [],
       "url": "https://www.codechef.com/problems/MAXIMAOP"
     },
@@ -127933,16 +127933,6 @@
       "url": "https://www.codechef.com/problems/TR004"
     },
     {
-      "id": "cc-MODEFREQ",
-      "platform": "CodeChef",
-      "contestId": "cc-LTIME87",
-      "name": "Mode of Frequencies",
-      "index": "MODEFREQ",
-      "rating": 1234,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/MODEFREQ"
-    },
-    {
       "id": "cc-MDFRQ",
       "platform": "CodeChef",
       "contestId": "cc-DSAMONDAY034",
@@ -127951,6 +127941,16 @@
       "rating": 1234,
       "tags": [],
       "url": "https://www.codechef.com/problems/MDFRQ"
+    },
+    {
+      "id": "cc-MODEFREQ",
+      "platform": "CodeChef",
+      "contestId": "cc-LTIME87",
+      "name": "Mode of Frequencies",
+      "index": "MODEFREQ",
+      "rating": 1234,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MODEFREQ"
     },
     {
       "id": "cc-MODE",
@@ -130878,7 +130878,7 @@
       "contestId": null,
       "name": "Museum Tickets",
       "index": "MUSEUMTICKET",
-      "rating": 704,
+      "rating": 743,
       "tags": [],
       "url": "https://www.codechef.com/problems/MUSEUMTICKET"
     },
@@ -143588,7 +143588,7 @@
       "contestId": "cc-START266",
       "name": "Pawn Rush",
       "index": "PAWNRUSH",
-      "rating": 216,
+      "rating": 341,
       "tags": [],
       "url": "https://www.codechef.com/problems/PAWNRUSH"
     },
@@ -146658,7 +146658,7 @@
       "contestId": "cc-START266",
       "name": "Placing Rooks",
       "index": "PLACEROOKS",
-      "rating": 1631,
+      "rating": 1700,
       "tags": [],
       "url": "https://www.codechef.com/problems/PLACEROOKS"
     },
@@ -149478,7 +149478,7 @@
       "contestId": "cc-START269",
       "name": "Power Fusion",
       "index": "POWFUSE",
-      "rating": 2084,
+      "rating": 2144,
       "tags": [],
       "url": "https://www.codechef.com/problems/POWFUSE"
     },
@@ -166178,7 +166178,7 @@
       "contestId": "cc-START266",
       "name": "Royal Tour",
       "index": "ROYALTOUR",
-      "rating": 1333,
+      "rating": 1374,
       "tags": [],
       "url": "https://www.codechef.com/problems/ROYALTOUR"
     },
@@ -170488,7 +170488,7 @@
       "contestId": "cc-START266",
       "name": "Self-Measured Segments",
       "index": "SELFMEAS",
-      "rating": 1911,
+      "rating": 1971,
       "tags": [],
       "url": "https://www.codechef.com/problems/SELFMEAS"
     },
@@ -202218,7 +202218,7 @@
       "contestId": null,
       "name": "Traffic Light",
       "index": "TRAFFICLIGHT",
-      "rating": 359,
+      "rating": 459,
       "tags": [],
       "url": "https://www.codechef.com/problems/TRAFFICLIGHT"
     },
@@ -217900,7 +217900,7 @@
       "contestId": "2284",
       "name": "15K4JR3B (Hard Version)",
       "index": "A2",
-      "rating": 800,
+      "rating": 900,
       "tags": [
         "greedy",
         "math",
@@ -217914,7 +217914,7 @@
       "contestId": "2253",
       "name": "4-beauty",
       "index": "F",
-      "rating": 2600,
+      "rating": 2700,
       "tags": [
         "bitmasks",
         "dp",
@@ -217986,7 +217986,7 @@
       "contestId": "2302",
       "name": "Acyclic to Acyclic",
       "index": "E",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "constructive algorithms",
         "dsu",
@@ -218016,7 +218016,7 @@
       "contestId": "2297",
       "name": "Add and Protect (hard version)",
       "index": "D2",
-      "rating": 1900,
+      "rating": 2000,
       "tags": [
         "chinese remainder theorem",
         "constructive algorithms",
@@ -218031,7 +218031,7 @@
       "contestId": "2268",
       "name": "AghaBalaSar and Hamed",
       "index": "D",
-      "rating": 2600,
+      "rating": 2700,
       "tags": [
         "data structures",
         "dp",
@@ -218131,7 +218131,7 @@
       "contestId": "2271",
       "name": "Array Emptying",
       "index": "E",
-      "rating": 2100,
+      "rating": 2200,
       "tags": [
         "binary search",
         "data structures",
@@ -218145,7 +218145,7 @@
       "contestId": "2297",
       "name": "Array Generator",
       "index": "E",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "dfs and similar",
         "dsu",
@@ -218175,7 +218175,7 @@
       "contestId": "2300",
       "name": "As for Me, I Like Myself Very Much",
       "index": "D",
-      "rating": 1500,
+      "rating": 1600,
       "tags": [
         "combinatorics",
         "math",
@@ -218189,7 +218189,7 @@
       "contestId": "2273",
       "name": "Aura Battle",
       "index": "D",
-      "rating": 2600,
+      "rating": 2700,
       "tags": [
         "brute force",
         "implementation",
@@ -218276,7 +218276,7 @@
       "contestId": "2299",
       "name": "Bead Necklaces",
       "index": "B",
-      "rating": 1800,
+      "rating": 1900,
       "tags": [
         "constructive algorithms",
         "math"
@@ -218305,7 +218305,7 @@
       "contestId": "2257",
       "name": "Beaver's Jumping Track (Easy Version)",
       "index": "F1",
-      "rating": 2500,
+      "rating": 2600,
       "tags": [
         "data structures",
         "dp",
@@ -218319,7 +218319,7 @@
       "contestId": "2257",
       "name": "Beaver's Jumping Track (Hard Version)",
       "index": "F2",
-      "rating": 2700,
+      "rating": 2800,
       "tags": [
         "data structures",
         "dp",
@@ -218349,7 +218349,7 @@
       "contestId": "2300",
       "name": "Between Neighbors",
       "index": "C",
-      "rating": 1400,
+      "rating": 1500,
       "tags": [
         "binary search",
         "data structures",
@@ -218419,7 +218419,7 @@
       "contestId": "2301",
       "name": "Blackboards",
       "index": "D",
-      "rating": 1200,
+      "rating": 1500,
       "tags": [
         "brute force",
         "math",
@@ -218447,7 +218447,7 @@
       "contestId": "2292",
       "name": "Blush",
       "index": "E",
-      "rating": 1600,
+      "rating": 1700,
       "tags": [
         "binary search",
         "bitmasks",
@@ -218489,7 +218489,7 @@
       "contestId": "2296",
       "name": "Broken Log",
       "index": "B",
-      "rating": 2300,
+      "rating": 2500,
       "tags": [
         "binary search",
         "brute force",
@@ -218565,7 +218565,7 @@
       "contestId": "2258",
       "name": "Carrot Chopdown (Hard Version)",
       "index": "B2",
-      "rating": 1600,
+      "rating": 1800,
       "tags": [
         "brute force",
         "greedy",
@@ -218621,7 +218621,7 @@
       "contestId": "2301",
       "name": "Circular Team Trades",
       "index": "I",
-      "rating": 2300,
+      "rating": 3500,
       "tags": [
         "binary search"
       ],
@@ -218633,7 +218633,7 @@
       "contestId": "2287",
       "name": "Cirno and the Math Problem",
       "index": "C",
-      "rating": 2300,
+      "rating": 2500,
       "tags": [
         "bitmasks",
         "brute force",
@@ -218677,7 +218677,7 @@
       "contestId": "2261",
       "name": "Come Be My Friend, Don't Be So Scared (Hard Version)",
       "index": "D2",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "constructive algorithms",
         "data structures",
@@ -218736,7 +218736,7 @@
       "contestId": "2299",
       "name": "Convex Frogs",
       "index": "N",
-      "rating": 2300,
+      "rating": 3500,
       "tags": [
         "geometry"
       ],
@@ -218823,7 +218823,7 @@
       "contestId": "2300",
       "name": "Dead Explosion Permutation",
       "index": "F",
-      "rating": 2400,
+      "rating": 2700,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -218893,7 +218893,7 @@
       "contestId": "2282",
       "name": "Devices on a Circle",
       "index": "I",
-      "rating": 2700,
+      "rating": 3000,
       "tags": [
         "*special"
       ],
@@ -218905,7 +218905,7 @@
       "contestId": "2296",
       "name": "DevOps Best Practices 2",
       "index": "D",
-      "rating": 1000,
+      "rating": 1200,
       "tags": [
         "data structures"
       ],
@@ -219022,7 +219022,7 @@
       "contestId": "2258",
       "name": "DivMEX",
       "index": "E",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "data structures",
         "math",
@@ -219091,7 +219091,7 @@
       "contestId": "2294",
       "name": "Drama",
       "index": "D",
-      "rating": 1700,
+      "rating": 1800,
       "tags": [
         "bitmasks",
         "brute force",
@@ -219118,7 +219118,7 @@
       "contestId": "2301",
       "name": "Eating Contest II",
       "index": "H",
-      "rating": 2700,
+      "rating": 2900,
       "tags": [
         "data structures",
         "dp",
@@ -219146,7 +219146,7 @@
       "contestId": "2260",
       "name": "Edge Three-Coloring",
       "index": "F",
-      "rating": 2500,
+      "rating": 2600,
       "tags": [
         "brute force",
         "dfs and similar",
@@ -219162,7 +219162,7 @@
       "contestId": "2276",
       "name": "Elimination of Players",
       "index": "G",
-      "rating": 2100,
+      "rating": 2900,
       "tags": [
         "combinatorics",
         "dp",
@@ -219176,7 +219176,7 @@
       "contestId": "2296",
       "name": "Enchanted Typewriter",
       "index": "E",
-      "rating": 1300,
+      "rating": 1500,
       "tags": [
         "strings"
       ],
@@ -219220,7 +219220,7 @@
       "contestId": "2282",
       "name": "Exam Preparation",
       "index": "G",
-      "rating": 2300,
+      "rating": 2500,
       "tags": [
         "*special",
         "greedy",
@@ -219321,7 +219321,7 @@
       "contestId": "2296",
       "name": "Final Answer",
       "index": "F",
-      "rating": 1500,
+      "rating": 1600,
       "tags": [
         "games",
         "math",
@@ -219376,7 +219376,7 @@
       "contestId": "2262",
       "name": "Floor of MEX (Hard Version)",
       "index": "A2",
-      "rating": 1800,
+      "rating": 1900,
       "tags": [
         "dp",
         "implementation",
@@ -219451,7 +219451,7 @@
       "contestId": "2301",
       "name": "GCD Sorting",
       "index": "G",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "constructive algorithms",
         "data structures",
@@ -219483,7 +219483,7 @@
       "contestId": "2252",
       "name": "Generational Triplets",
       "index": "E",
-      "rating": 2100,
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "combinatorics",
@@ -219522,7 +219522,7 @@
       "contestId": "2299",
       "name": "Good Order",
       "index": "E",
-      "rating": 1000,
+      "rating": 1200,
       "tags": [],
       "url": "https://codeforces.com/problemset/problem/2299/E"
     },
@@ -219532,7 +219532,7 @@
       "contestId": "2248",
       "name": "Good Pair Queries",
       "index": "D",
-      "rating": 1400,
+      "rating": 1500,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -219602,7 +219602,7 @@
       "contestId": "2299",
       "name": "Harry Doing Pottery",
       "index": "H",
-      "rating": 2700,
+      "rating": 2800,
       "tags": [
         "data structures"
       ],
@@ -219627,7 +219627,7 @@
       "contestId": "2294",
       "name": "Homecoming",
       "index": "F",
-      "rating": 2600,
+      "rating": 2900,
       "tags": [
         "dfs and similar",
         "dp",
@@ -219656,7 +219656,7 @@
       "contestId": "2255",
       "name": "How Long Until Nothing Remains?",
       "index": "D",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "binary search",
         "bitmasks",
@@ -219673,7 +219673,7 @@
       "contestId": "2253",
       "name": "Hypercarp and Interdimensional Jumps",
       "index": "D",
-      "rating": 1800,
+      "rating": 1900,
       "tags": [
         "binary search",
         "brute force",
@@ -219759,7 +219759,7 @@
       "contestId": "2297",
       "name": "Insert a Number",
       "index": "A",
-      "rating": 800,
+      "rating": 900,
       "tags": [
         "greedy"
       ],
@@ -219785,7 +219785,7 @@
       "contestId": "2296",
       "name": "Janus's Lock",
       "index": "J",
-      "rating": 3100,
+      "rating": 3200,
       "tags": [
         "bitmasks",
         "dp",
@@ -219873,7 +219873,7 @@
       "contestId": "2296",
       "name": "Kirino's Patrol",
       "index": "K",
-      "rating": 3100,
+      "rating": 3200,
       "tags": [
         "data structures",
         "dp",
@@ -219943,7 +219943,7 @@
       "contestId": "2273",
       "name": "Lavencia Oranges",
       "index": "A",
-      "rating": 1300,
+      "rating": 1400,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -220002,7 +220002,7 @@
       "contestId": "2297",
       "name": "Left Right, Right Left...",
       "index": "F",
-      "rating": 2600,
+      "rating": 2800,
       "tags": [
         "data structures",
         "two pointers"
@@ -220031,7 +220031,7 @@
       "contestId": "2296",
       "name": "Library of Infinity",
       "index": "L",
-      "rating": 3100,
+      "rating": 3200,
       "tags": [],
       "url": "https://codeforces.com/problemset/problem/2296/L"
     },
@@ -220080,7 +220080,7 @@
       "contestId": "2258",
       "name": "Magic Tiles",
       "index": "D",
-      "rating": 2500,
+      "rating": 2600,
       "tags": [
         "dp",
         "greedy",
@@ -220094,7 +220094,7 @@
       "contestId": "2294",
       "name": "Magnetic",
       "index": "E",
-      "rating": 2200,
+      "rating": 2400,
       "tags": [
         "constructive algorithms",
         "dfs and similar",
@@ -220163,7 +220163,7 @@
       "contestId": "2296",
       "name": "Matching Skies",
       "index": "M",
-      "rating": 2000,
+      "rating": 2700,
       "tags": [
         "constructive algorithms",
         "graph matchings"
@@ -220202,7 +220202,7 @@
       "contestId": "2273",
       "name": "Matrix Puzzle",
       "index": "C",
-      "rating": 2100,
+      "rating": 2200,
       "tags": [
         "brute force",
         "data structures",
@@ -220234,7 +220234,7 @@
       "contestId": "2272",
       "name": "Maximize One MEX",
       "index": "A",
-      "rating": 800,
+      "rating": 900,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -220301,7 +220301,7 @@
       "contestId": "2299",
       "name": "Messy Candles",
       "index": "A",
-      "rating": 1400,
+      "rating": 1500,
       "tags": [
         "data structures"
       ],
@@ -220407,7 +220407,7 @@
       "contestId": "2283",
       "name": "Minimize the Graph",
       "index": "F",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "brute force",
         "data structures",
@@ -220472,7 +220472,7 @@
       "contestId": "2292",
       "name": "Missed Call",
       "index": "H",
-      "rating": 2200,
+      "rating": 2500,
       "tags": [
         "dp",
         "graphs",
@@ -220517,7 +220517,7 @@
       "contestId": "2295",
       "name": "Monkey Jumps",
       "index": "F",
-      "rating": 1800,
+      "rating": 1900,
       "tags": [
         "binary search",
         "brute force",
@@ -220535,7 +220535,7 @@
       "contestId": "2303",
       "name": "Monkey on Trees (Easy Version)",
       "index": "D1",
-      "rating": 1400,
+      "rating": 1500,
       "tags": [
         "data structures",
         "dp",
@@ -220604,7 +220604,7 @@
       "contestId": "2285",
       "name": "Mooclear Reactor 3",
       "index": "F",
-      "rating": 2600,
+      "rating": 2800,
       "tags": [
         "data structures",
         "divide and conquer",
@@ -220619,7 +220619,7 @@
       "contestId": "2301",
       "name": "Mooclear War",
       "index": "E",
-      "rating": 1600,
+      "rating": 1700,
       "tags": [
         "graphs",
         "shortest paths"
@@ -220632,7 +220632,7 @@
       "contestId": "2284",
       "name": "My Mind Is Going",
       "index": "E",
-      "rating": 2700,
+      "rating": 2800,
       "tags": [
         "binary search",
         "dfs and similar",
@@ -220660,7 +220660,7 @@
       "contestId": "2267",
       "name": "New LRT",
       "index": "G",
-      "rating": 2600,
+      "rating": 2700,
       "tags": [
         "divide and conquer",
         "dp",
@@ -220684,7 +220684,7 @@
       "contestId": "2254",
       "name": "Nightcrawler",
       "index": "G",
-      "rating": 2200,
+      "rating": 2300,
       "tags": [
         "data structures",
         "dfs and similar",
@@ -220733,7 +220733,7 @@
       "contestId": "2277",
       "name": "Number Operating (Easy Version)",
       "index": "D1",
-      "rating": 1700,
+      "rating": 1800,
       "tags": [
         "binary search",
         "bitmasks",
@@ -220748,7 +220748,7 @@
       "contestId": "2277",
       "name": "Number Operating (Hard Version)",
       "index": "D2",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "bitmasks",
         "brute force",
@@ -220806,7 +220806,7 @@
       "contestId": "2303",
       "name": "One-Step Shuffle",
       "index": "C",
-      "rating": 1300,
+      "rating": 1400,
       "tags": [
         "dp"
       ],
@@ -220818,7 +220818,7 @@
       "contestId": "2302",
       "name": "Ooowl",
       "index": "A",
-      "rating": 1100,
+      "rating": 1200,
       "tags": [
         "binary search",
         "greedy",
@@ -220846,7 +220846,7 @@
       "contestId": "2299",
       "name": "Packing Hats",
       "index": "L",
-      "rating": 1600,
+      "rating": 1700,
       "tags": [
         "data structures",
         "greedy"
@@ -220930,7 +220930,7 @@
       "contestId": "2276",
       "name": "Permutation Coloring Game",
       "index": "F",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "brute force",
         "dp",
@@ -220988,7 +220988,7 @@
       "contestId": "2292",
       "name": "Pink-Black",
       "index": "F",
-      "rating": 1900,
+      "rating": 2000,
       "tags": [
         "constructive algorithms",
         "dfs and similar",
@@ -221089,7 +221089,7 @@
       "contestId": "2274",
       "name": "Prefix",
       "index": "B",
-      "rating": 1100,
+      "rating": 1200,
       "tags": [
         "greedy"
       ],
@@ -221156,7 +221156,7 @@
       "contestId": "2289",
       "name": "Problem from Malinovka",
       "index": "F",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "brute force",
         "implementation",
@@ -221171,7 +221171,7 @@
       "contestId": "2289",
       "name": "Problem from Ust-Katav",
       "index": "C",
-      "rating": 1200,
+      "rating": 1300,
       "tags": [
         "binary search",
         "data structures"
@@ -221184,7 +221184,7 @@
       "contestId": "2289",
       "name": "Problem from Yuzhnouralsk",
       "index": "D",
-      "rating": 1700,
+      "rating": 1800,
       "tags": [
         "data structures",
         "greedy",
@@ -221202,7 +221202,8 @@
       "rating": 800,
       "tags": [
         "brute force",
-        "implementation"
+        "implementation",
+        "math"
       ],
       "url": "https://codeforces.com/problemset/problem/2305/A"
     },
@@ -221212,7 +221213,7 @@
       "contestId": "2299",
       "name": "Railway Modernization",
       "index": "C",
-      "rating": 2000,
+      "rating": 2100,
       "tags": [
         "dp",
         "graphs"
@@ -221225,7 +221226,7 @@
       "contestId": "2272",
       "name": "Ranges",
       "index": "G",
-      "rating": 2400,
+      "rating": 2500,
       "tags": [
         "data structures",
         "divide and conquer",
@@ -221348,7 +221349,7 @@
       "contestId": "2302",
       "name": "Reversing Tree Edges",
       "index": "G",
-      "rating": 3300,
+      "rating": 3400,
       "tags": [
         "dp",
         "sortings",
@@ -221404,7 +221405,7 @@
       "contestId": "2273",
       "name": "Robot Championship",
       "index": "B",
-      "rating": 1900,
+      "rating": 2000,
       "tags": [
         "constructive algorithms",
         "math"
@@ -221471,7 +221472,7 @@
       "contestId": "2279",
       "name": "Save Me!",
       "index": "E",
-      "rating": 2800,
+      "rating": 3000,
       "tags": [
         "brute force",
         "dfs and similar",
@@ -221486,7 +221487,7 @@
       "contestId": "2302",
       "name": "Scales Game",
       "index": "H",
-      "rating": 3400,
+      "rating": 3500,
       "tags": [
         "data structures",
         "dp",
@@ -221660,7 +221661,7 @@
       "contestId": "2273",
       "name": "Six-Seven Bags",
       "index": "E",
-      "rating": 2900,
+      "rating": 3000,
       "tags": [
         "brute force",
         "greedy",
@@ -221674,7 +221675,7 @@
       "contestId": "2292",
       "name": "Soft Memories",
       "index": "G",
-      "rating": 1900,
+      "rating": 2000,
       "tags": [
         "greedy",
         "sortings"
@@ -221702,7 +221703,7 @@
       "contestId": "2252",
       "name": "Spectral Components",
       "index": "F",
-      "rating": 2600,
+      "rating": 2700,
       "tags": [
         "dfs and similar",
         "dp",
@@ -221802,7 +221803,7 @@
       "contestId": "2282",
       "name": "Subscription Extensions",
       "index": "B",
-      "rating": 1300,
+      "rating": 1600,
       "tags": [
         "*special",
         "implementation"
@@ -221815,7 +221816,7 @@
       "contestId": "2293",
       "name": "Subsegment Inversion",
       "index": "E",
-      "rating": 2200,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "divide and conquer",
@@ -221875,7 +221876,7 @@
       "contestId": "2278",
       "name": "Swap and Negate",
       "index": "E",
-      "rating": 1400,
+      "rating": 1500,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -221972,7 +221973,7 @@
       "contestId": "2289",
       "name": "The Problem from Silach",
       "index": "E",
-      "rating": 2000,
+      "rating": 2100,
       "tags": [
         "brute force",
         "data structures",
@@ -222005,7 +222006,7 @@
       "contestId": "2279",
       "name": "The Stones of Nim",
       "index": "F",
-      "rating": 3400,
+      "rating": 3500,
       "tags": [
         "bitmasks",
         "graphs",
@@ -222019,7 +222020,7 @@
       "contestId": "2284",
       "name": "The Theorem of Two Cans",
       "index": "D",
-      "rating": 2000,
+      "rating": 2100,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -222105,7 +222106,7 @@
       "contestId": "2305",
       "name": "Tool Rental",
       "index": "H",
-      "rating": 2200,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "combinatorics",
@@ -222165,7 +222166,7 @@
       "contestId": "2259",
       "name": "Treasure Map Destruction (Counting Version)",
       "index": "H",
-      "rating": 2200,
+      "rating": 2300,
       "tags": [
         "dfs and similar",
         "dp",
@@ -222195,7 +222196,7 @@
       "contestId": "2272",
       "name": "Tree Reduction Game",
       "index": "F",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "dfs and similar",
         "dp",
@@ -222223,7 +222224,7 @@
       "contestId": "2292",
       "name": "Unexpected Precipitation",
       "index": "D",
-      "rating": 1200,
+      "rating": 1300,
       "tags": [
         "dp",
         "games"
@@ -222236,7 +222237,7 @@
       "contestId": "2302",
       "name": "Unique Bid Auction (Easy Version)",
       "index": "F1",
-      "rating": 2900,
+      "rating": 3000,
       "tags": [
         "constructive algorithms",
         "graph matchings"
@@ -222276,7 +222277,7 @@
       "contestId": "2290",
       "name": "Value Counters",
       "index": "F",
-      "rating": 1600,
+      "rating": 1700,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -222417,7 +222418,7 @@
       "contestId": "2255",
       "name": "Who Will Witness the End?",
       "index": "F",
-      "rating": 3100,
+      "rating": 3300,
       "tags": [
         "fft",
         "math"
@@ -222461,7 +222462,7 @@
       "contestId": "2267",
       "name": "XOR Transformations (Hard Version)",
       "index": "F2",
-      "rating": 2300,
+      "rating": 2400,
       "tags": [
         "bitmasks",
         "brute force",
@@ -222481,7 +222482,7 @@
       "contestId": "2272",
       "name": "Yet Another Black Cell Problem",
       "index": "C",
-      "rating": 1300,
+      "rating": 1400,
       "tags": [
         "binary search",
         "constructive algorithms",
