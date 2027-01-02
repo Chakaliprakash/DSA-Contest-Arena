@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2027-01-01T09:38:03.591Z",
+  "lastSynced": "2027-01-02T08:59:14.620Z",
   "rangeStart": "2026-08-01T00:00:00Z",
   "problems": [
     {
@@ -4158,7 +4158,7 @@
       "contestId": null,
       "name": "Abstain to Win",
       "index": "ABSTWIN",
-      "rating": 1387,
+      "rating": 1394,
       "tags": [],
       "url": "https://www.codechef.com/problems/ABSTWIN"
     },
@@ -23348,7 +23348,7 @@
       "contestId": null,
       "name": "Bonus Question",
       "index": "BONUSQ",
-      "rating": 1060,
+      "rating": 1066,
       "tags": [],
       "url": "https://www.codechef.com/problems/BONUSQ"
     },
@@ -23888,7 +23888,7 @@
       "contestId": null,
       "name": "Bouncing Robot",
       "index": "BNCROBOT",
-      "rating": 1854,
+      "rating": 1873,
       "tags": [],
       "url": "https://www.codechef.com/problems/BNCROBOT"
     },
@@ -25098,7 +25098,7 @@
       "contestId": "cc-START270",
       "name": "Broken Keys",
       "index": "BROKENKEYS",
-      "rating": 1280,
+      "rating": 1292,
       "tags": [],
       "url": "https://www.codechef.com/problems/BROKENKEYS"
     },
@@ -29258,7 +29258,7 @@
       "contestId": "cc-START270",
       "name": "Card Reinsertion",
       "index": "CARDREINS",
-      "rating": 1762,
+      "rating": 1797,
       "tags": [],
       "url": "https://www.codechef.com/problems/CARDREINS"
     },
@@ -52618,7 +52618,7 @@
       "contestId": null,
       "name": "Count Again",
       "index": "CNTAGAIN",
-      "rating": 1965,
+      "rating": 1976,
       "tags": [],
       "url": "https://www.codechef.com/problems/CNTAGAIN"
     },
@@ -65508,7 +65508,7 @@
       "contestId": null,
       "name": "Double Scan",
       "index": "DBLSCAN",
-      "rating": 613,
+      "rating": 625,
       "tags": [],
       "url": "https://www.codechef.com/problems/DBLSCAN"
     },
@@ -70278,7 +70278,7 @@
       "contestId": "cc-START270",
       "name": "Erase Blocks",
       "index": "ERASEBLOCKS",
-      "rating": 1563,
+      "rating": 1582,
       "tags": [],
       "url": "https://www.codechef.com/problems/ERASEBLOCKS"
     },
@@ -71348,7 +71348,7 @@
       "contestId": null,
       "name": "Even Tour",
       "index": "EVENTOUR",
-      "rating": 1984,
+      "rating": 2015,
       "tags": [],
       "url": "https://www.codechef.com/problems/EVENTOUR"
     },
@@ -72818,7 +72818,7 @@
       "contestId": null,
       "name": "Extreme Sums",
       "index": "EXTRSUMS",
-      "rating": 1664,
+      "rating": 1674,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXTRSUMS"
     },
@@ -79198,7 +79198,7 @@
       "contestId": null,
       "name": "Flip Cards",
       "index": "CARDFLIP",
-      "rating": 1598,
+      "rating": 1607,
       "tags": [],
       "url": "https://www.codechef.com/problems/CARDFLIP"
     },
@@ -107008,7 +107008,7 @@
       "contestId": "cc-START270",
       "name": "Lamp Buttons",
       "index": "LAMPBUTTONS",
-      "rating": 1890,
+      "rating": 1940,
       "tags": [],
       "url": "https://www.codechef.com/problems/LAMPBUTTONS"
     },
@@ -127933,16 +127933,6 @@
       "url": "https://www.codechef.com/problems/TR004"
     },
     {
-      "id": "cc-MDFRQ",
-      "platform": "CodeChef",
-      "contestId": "cc-DSAMONDAY034",
-      "name": "Mode of Frequencies",
-      "index": "MDFRQ",
-      "rating": 1234,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/MDFRQ"
-    },
-    {
       "id": "cc-MODEFREQ",
       "platform": "CodeChef",
       "contestId": "cc-LTIME87",
@@ -127951,6 +127941,16 @@
       "rating": 1234,
       "tags": [],
       "url": "https://www.codechef.com/problems/MODEFREQ"
+    },
+    {
+      "id": "cc-MDFRQ",
+      "platform": "CodeChef",
+      "contestId": "cc-DSAMONDAY034",
+      "name": "Mode of Frequencies",
+      "index": "MDFRQ",
+      "rating": 1234,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MDFRQ"
     },
     {
       "id": "cc-MODE",
@@ -144778,7 +144778,7 @@
       "contestId": "cc-START270",
       "name": "Permutation Grid",
       "index": "PERMGRID",
-      "rating": 2277,
+      "rating": 2341,
       "tags": [],
       "url": "https://www.codechef.com/problems/PERMGRID"
     },
@@ -173458,7 +173458,7 @@
       "contestId": "cc-START270",
       "name": "Shooting Streak",
       "index": "SHOOTSTREAK",
-      "rating": 651,
+      "rating": 676,
       "tags": [],
       "url": "https://www.codechef.com/problems/SHOOTSTREAK"
     },
@@ -173738,7 +173738,7 @@
       "contestId": null,
       "name": "Short Year",
       "index": "SHORTYR",
-      "rating": 60,
+      "rating": 128,
       "tags": [],
       "url": "https://www.codechef.com/problems/SHORTYR"
     },
@@ -186218,7 +186218,7 @@
       "contestId": "cc-START270",
       "name": "Sum of Distances",
       "index": "SUMOFDIST",
-      "rating": 1035,
+      "rating": 1048,
       "tags": [],
       "url": "https://www.codechef.com/problems/SUMOFDIST"
     },
@@ -206088,7 +206088,7 @@
       "contestId": "cc-START270",
       "name": "Two Coupons",
       "index": "TWOCOUPONS",
-      "rating": 153,
+      "rating": 253,
       "tags": [],
       "url": "https://www.codechef.com/problems/TWOCOUPONS"
     },
@@ -206508,7 +206508,7 @@
       "contestId": null,
       "name": "Two-Tone Tree",
       "index": "TWOTONE",
-      "rating": 1901,
+      "rating": 1921,
       "tags": [],
       "url": "https://www.codechef.com/problems/TWOTONE"
     },
